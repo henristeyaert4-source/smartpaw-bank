@@ -214,8 +214,11 @@
   },
   {
    "maand": "2026-11",
+   "Widem (fulfilment, vracht, invoer)": -2961.64,
+   "Omzet webshop (Shopify)": 13552.79,
+   "Voorraad (verpakking & giveaways)": -544.5,
+   "Personeel (student)": -307.96,
    "Verzekering": -19.05,
-   "Omzet webshop (Shopify)": 13351.49,
    "Voorraad (fabriek)": -6960.98,
    "Te bekijken": 2089.36,
    "Verzending & retours (overig)": -75.53,
@@ -321,5 +324,5 @@
    "mededeling": "7CATS2026111102"
   }
  ],
- "bijgewerkt": "2026-11-30T08:46:00+00:00"
+ "bijgewerkt": "2026-11-30T13:27:25+00:00"
 }

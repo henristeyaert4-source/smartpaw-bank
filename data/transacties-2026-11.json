@@ -1,5 +1,77 @@
 [
  {
+  "id": "ponto-ac2087cb-fa06-487a-805b-a3dbb23c9c0e",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-29",
+  "bedrag": -1740.23,
+  "munt": "EUR",
+  "tegenpartij": "Widem Logistics NV",
+  "tegenrekening": "BE84285025756559",
+  "mededeling": "002601749558",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-a3ebfd27-528e-40d0-a754-8e51ba638917",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-29",
+  "bedrag": 201.3,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
+  "id": "ponto-92b27574-d1a3-4e96-9fcb-71b554fb7b99",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-29",
+  "bedrag": -544.5,
+  "munt": "EUR",
+  "tegenpartij": "Suppy",
+  "tegenrekening": "BE31363233577555",
+  "mededeling": "295578573283",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-63774ef0-1e72-4620-846f-385ed88d6b97",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-29",
+  "bedrag": -158.95,
+  "munt": "EUR",
+  "tegenpartij": "Findajob bv",
+  "tegenrekening": "BE28736038650120",
+  "mededeling": "001260071123",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-2d8215f2-044e-4ed2-b2c9-769c68340e40",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-29",
+  "bedrag": -149.01,
+  "munt": "EUR",
+  "tegenpartij": "Findajob bv",
+  "tegenrekening": "BE28736038650120",
+  "mededeling": "001260070113",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-2bf84ed9-c588-4c19-a080-dc91c5ad7f87",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-29",
+  "bedrag": -1221.41,
+  "munt": "EUR",
+  "tegenpartij": "Widem Logistics NV",
+  "tegenrekening": "BE84285025756559",
+  "mededeling": "002601693378",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
   "id": "ponto-b153444e-c393-48b7-8f5c-132f2294fbd4",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
