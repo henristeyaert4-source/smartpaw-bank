@@ -1,16 +1,16 @@
 {
- "_bron": "Shopify Analytics, opgehaald 30/11/2026, 1/10 t/m 29/11 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway)",
+ "_bron": "Shopify Analytics, opgehaald 01/12/2026, 1/10 t/m 30/11 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway)",
  "per_land": [
   {
    "land": "België",
-   "orders": 320,
-   "bruto": 29679.1,
-   "korting": -5362.54,
+   "orders": 327,
+   "bruto": 30887.21,
+   "korting": -5833.57,
    "retours": -1194.1,
-   "netto": 23122.46,
+   "netto": 23859.54,
    "verzending": 138.96,
-   "btw": 4875.38,
-   "totaal": 28136.8
+   "btw": 5030.15,
+   "totaal": 29028.65
   },
   {
    "land": "(geen land ingevuld)",
@@ -25,14 +25,14 @@
   },
   {
    "land": "Nederland",
-   "orders": 22,
-   "bruto": 1867.81,
-   "korting": -243.63,
+   "orders": 23,
+   "bruto": 2101.44,
+   "korting": -288.73,
    "retours": -565.88,
-   "netto": 1058.3,
+   "netto": 1246.83,
    "verzending": 14.88,
-   "btw": 253.75,
-   "totaal": 1326.93
+   "btw": 293.34,
+   "totaal": 1555.05
   },
   {
    "land": "Portugal",
@@ -49,9 +49,9 @@
  "per_betaalwijze": [
   {
    "betaalwijze": "Shopify Payments (kaart, Bancontact, Klarna, …)",
-   "bruto": 31041.15,
+   "bruto": 32161.12,
    "terugbetaald": -1546.44,
-   "netto": 29494.71
+   "netto": 30614.68
   },
   {
    "betaalwijze": "Manueel",
@@ -62,8 +62,8 @@
  ],
  "shopify_payments_fees": {
   "2026-10": 256.77,
-  "2026-11": 334.77,
-  "_bron": "TrueProfit transactionFees (okt volledig); nov 2,5% van total_sales t/m 29/11 (TrueProfit opgezegd)"
+  "2026-11": 362.77,
+  "_bron": "TrueProfit transactionFees (okt volledig); nov 2,5% van total_sales (TrueProfit opgezegd)"
  },
  "oss_eu_b2c": {
   "_uitleg": "Netto verkoop excl. btw aan klanten in andere EU-landen (Shopify, factuurland). bol.com niet inbegrepen (land per bestelling onbekend).",
@@ -83,10 +83,10 @@
    "08": 83.61,
    "09": 3257.23,
    "10": 866.08,
-   "11": 192.22
+   "11": 380.75
   },
-  "2026 (t/m 29/11)": {
-   "Nederland": 6405.73,
+  "2026 (t/m 30/11)": {
+   "Nederland": 6594.26,
    "Frankrijk": 13.08,
    "Luxemburg": 117.54,
    "Portugal": 19.82
