@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 43,
   "te boeken": 13,
-  "factuur ontbreekt": 2
+  "factuur ontbreekt": 4
  },
  "bedrag": {
   "in Yuki": 32627.8,
   "te boeken": 5677.73,
-  "factuur ontbreekt": 133.11
+  "factuur ontbreekt": 286.98
  },
  "per_rekening": [
   {
@@ -70,6 +70,13 @@
    "btw": 0.0
   },
   {
+   "rekening": "611200",
+   "naam": "Klein materiaal",
+   "aantal": 2,
+   "maatstaf": 112.01,
+   "btw": 23.52
+  },
+  {
    "rekening": "611030",
    "naam": "PORTKOSTEN",
    "aantal": 11,
@@ -77,18 +84,18 @@
    "btw": 17.08
   },
   {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 1,
+   "maatstaf": 59.18,
+   "btw": 0.0
+  },
+  {
    "rekening": "613210",
    "naam": "BURGERLIJKE AANSPRAKELIJKHEID",
    "aantal": 2,
    "maatstaf": 37.52,
    "btw": 0.0
-  },
-  {
-   "rekening": "611200",
-   "naam": "Klein materiaal",
-   "aantal": 1,
-   "maatstaf": 33.75,
-   "btw": 7.09
   }
  ],
  "lijnen": [
@@ -307,6 +314,58 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-11-06)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "ponto-0c9d5ea9-ea41-4eeb-9468-b3457152498e",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-11-30",
+   "betaald_op": "2026-11-30",
+   "leverancier": "Le Roux Verpakkingen e NL9403DR ASSEN Betaling met",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Le Roux Verpakkingen e NL9403DR ASSEN Betaling met KBC-Debetkaart Busi",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 59.18,
+   "maatstaf": 59.18,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
+  },
+  {
+   "id": "ponto-070398d2-0653-4741-9571-b5c2c05d3046",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-11-30",
+   "betaald_op": "2026-11-30",
+   "leverancier": "Printdealbe BV BE2000 Antwerpen Betaling met KBC-D",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Printdealbe BV BE2000 Antwerpen Betaling met KBC-Debetkaart Business v",
+   "rekening": "611200",
+   "rekening_naam": "Klein materiaal",
+   "rekening_bron": "Yuki: Klein materiaal",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 94.69,
+   "maatstaf": 78.26,
+   "btw": 16.43,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": false
   },
   {
    "id": "ponto-ac2087cb-fa06-487a-805b-a3dbb23c9c0e",

@@ -1,5 +1,41 @@
 [
  {
+  "id": "ponto-36e2bbf8-6a76-4c35-9944-959cd7dff30b",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-30",
+  "bedrag": 434.18,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
+  "id": "ponto-0c9d5ea9-ea41-4eeb-9468-b3457152498e",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-30",
+  "bedrag": -59.18,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "Le Roux Verpakkingen e NL9403DR ASSEN Betaling met KBC-Debetkaart Business via Bancontact 01-12-2026 om 13.56 uur 5559 20XX XXXX 6896 GIELEN KAYDEE Info van de handelaar: 2263268244 by Multisafepay",
+  "soort": "PMNT-CCRD-POSD"
+ },
+ {
+  "id": "ponto-070398d2-0653-4741-9571-b5c2c05d3046",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-11-30",
+  "bedrag": -94.69,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "Printdealbe BV BE2000 Antwerpen Betaling met KBC-Debetkaart Business via Bancontact 01-12-2026 om 08.56 uur 5559 20XX XXXX 6896 GIELEN KAYDEE Info van de handelaar: printdealbeorder16020952",
+  "soort": "PMNT-CCRD-POSD"
+ },
+ {
   "id": "ponto-ac2087cb-fa06-487a-805b-a3dbb23c9c0e",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
