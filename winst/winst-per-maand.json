@@ -649,20 +649,51 @@
    "brutomarge": 4630.1,
    "ads_meta": 4966.19,
    "ads_google": 42.4,
-   "vaste_kosten": 1341.88,
+   "vaste_kosten": 1436.57,
    "vaste_detail": {
     "Software & abonnementen": 78.32,
     "Bankkosten": 35.0,
     "Verzekering": 19.05,
     "Rente KBC-krediet": 58.63,
     "Personeel (student)": 254.51,
-    "Marketing & content": 173.95,
+    "Marketing & content": 268.64,
     "Verzending & retours (overig)": 62.42,
     "Voorraad (verpakking & giveaways)": 450.0,
     "Widem opslag + admin (raming, tot de factuur er is)": 210.0
    },
-   "resultaat": -1720.37,
+   "resultaat": -1815.06,
    "roas": 2.9,
+   "trueprofit": null,
+   "verschil_tp": null
+  },
+  {
+   "maand": "2026-12",
+   "orders": 2,
+   "stuks": 9,
+   "omzet_shopify": 212.9,
+   "omzet_bol": 0.0,
+   "bol": {
+    "bron": "raming uit bankuitbetalingen",
+    "omzet_netto": 0.0,
+    "kostprijs_fulfilment": 0.0,
+    "bijdrage": 0.0
+   },
+   "korting": 0,
+   "retours": 0,
+   "kostprijs": 64.94,
+   "fulfilment": 24.86,
+   "fulfilment_bron": "raming: tarieven × 0.799 (gekalibreerd op de laatste Widem-facturen); opslag en admin bij de vaste kosten",
+   "fulfilment_widem": null,
+   "betaalkosten": 6.44,
+   "brutomarge": 116.66,
+   "ads_meta": 211.34,
+   "ads_google": 0,
+   "vaste_kosten": 210.0,
+   "vaste_detail": {
+    "Widem opslag + admin (raming, tot de factuur er is)": 210.0
+   },
+   "resultaat": -304.68,
+   "roas": 1.22,
    "trueprofit": null,
    "verschil_tp": null
   }
@@ -670,29 +701,29 @@
  "lijnen": [
   {
    "lijn": "FurVac",
-   "stuks": 1607,
-   "omzet": 72589.51,
-   "kostprijs": 24946.61,
-   "fulfilment": 7847.21,
-   "betaalkosten": 3010.96,
-   "marge_voor_ads": 36784.73,
-   "ads": 40830.14,
-   "na_ads": -4045.41,
+   "stuks": 1608,
+   "omzet": 72721.12,
+   "kostprijs": 24987.41,
+   "fulfilment": 7856.3,
+   "betaalkosten": 3014.94,
+   "marge_voor_ads": 36862.47,
+   "ads": 40945.01,
+   "na_ads": -4082.54,
    "roas_nodig": 2.39,
    "roas": 2.15
   },
   {
    "lijn": "Fonteinen",
-   "stuks": 2006,
-   "omzet": 27725.16,
-   "kostprijs": 10018.45,
-   "fulfilment": 6164.75,
-   "betaalkosten": 1014.93,
-   "marge_voor_ads": 10527.03,
-   "ads": 12449.12,
-   "na_ads": -1922.09,
-   "roas_nodig": 3.19,
-   "roas": 2.69
+   "stuks": 2011,
+   "omzet": 27806.45,
+   "kostprijs": 10042.59,
+   "fulfilment": 6177.58,
+   "betaalkosten": 1017.39,
+   "marge_voor_ads": 10568.9,
+   "ads": 12545.59,
+   "na_ads": -1976.7,
+   "roas_nodig": 3.18,
+   "roas": 2.68
   },
   {
    "lijn": "Voerbakken",
@@ -709,14 +740,14 @@
   },
   {
    "lijn": "Overig",
-   "stuks": 102,
+   "stuks": 105,
    "omzet": 31.07,
    "kostprijs": 408.0,
-   "fulfilment": 100.24,
+   "fulfilment": 103.19,
    "betaalkosten": 2.02,
-   "marge_voor_ads": -479.2,
+   "marge_voor_ads": -482.14,
    "ads": 4.34,
-   "na_ads": -483.53,
+   "na_ads": -486.48,
    "roas_nodig": null,
    "roas": 8.67
   }
@@ -724,10 +755,10 @@
  "producten": [
   {
    "sku": "Furvac",
-   "stuks": 401,
-   "omzet": 45908.6,
-   "kostprijs": 17365.0,
-   "marge_voor_fulfilment": 28543.6
+   "stuks": 402,
+   "omzet": 46040.21,
+   "kostprijs": 17405.8,
+   "marge_voor_fulfilment": 28634.41
   },
   {
    "sku": "BaseUnit",
@@ -738,10 +769,10 @@
   },
   {
    "sku": "TK-WF119L",
-   "stuks": 159,
-   "omzet": 6301.42,
-   "kostprijs": 2147.04,
-   "marge_voor_fulfilment": 4154.38
+   "stuks": 160,
+   "omzet": 6346.21,
+   "kostprijs": 2160.9,
+   "marge_voor_fulfilment": 4185.31
   },
   {
    "sku": "(oud, zonder SKU)",
@@ -822,10 +853,10 @@
   },
   {
    "sku": "FF009L",
-   "stuks": 389,
-   "omzet": 1756.37,
-   "kostprijs": 989.33,
-   "marge_voor_fulfilment": 767.04
+   "stuks": 393,
+   "omzet": 1792.87,
+   "kostprijs": 999.61,
+   "marge_voor_fulfilment": 793.26
   },
   {
    "sku": "PF07 black",
@@ -1008,9 +1039,26 @@
    "omzet": 4.95,
    "kostprijs": 0.89,
    "marge_voor_fulfilment": 4.06
+  },
+  {
+   "sku": "FANTAIL-BOT",
+   "stuks": 2,
+   "omzet": 0.0,
+   "kostprijs": 0.0,
+   "marge_voor_fulfilment": 0.0
+  },
+  {
+   "sku": "FANTAIL-DEKEN",
+   "stuks": 1,
+   "omzet": 0.0,
+   "kostprijs": 0.0,
+   "marge_voor_fulfilment": 0.0
   }
  ],
- "ontbrekende_kostprijs": [],
+ "ontbrekende_kostprijs": [
+  "FANTAIL-BOT",
+  "FANTAIL-DEKEN"
+ ],
  "aannames": [
   "Fulfilment = echte Widem-maandfactuur (verbruiksmateriaal, pick & pack, pakjes, labeling) waar die er is; anders Widem-tarieven (€1.23/stuk, €1.53/order, doos+DPD €8.37/€8.62) × 0.799. Opslag en admin van Widem staan bij de vaste kosten (gelijk per dag; raming tot de factuur er is, daarna gecorrigeerd).",
   "Oude producten zonder SKU (feeders okt 2025–feb 2026): kostprijs 50% van de omzet.",

@@ -1,44 +1,44 @@
 {
- "_bron": "Shopify Analytics, opgehaald 01/12/2026, 1/10 t/m 30/11 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway)",
+ "_bron": "Shopify Analytics, opgehaald 02/12/2026, 1/10 t/m 1/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway)",
  "per_land": [
   {
    "land": "België",
-   "orders": 327,
-   "bruto": 30887.21,
+   "orders": 328,
+   "bruto": 31018.82,
    "korting": -5833.57,
    "retours": -1194.1,
-   "netto": 23859.54,
+   "netto": 23991.15,
    "verzending": 138.96,
-   "btw": 5030.15,
-   "totaal": 29028.65
+   "btw": 5057.79,
+   "totaal": 29187.9
   },
   {
    "land": "(geen land ingevuld)",
    "orders": 129,
    "bruto": 10762.66,
    "korting": -10719.72,
-   "retours": 0,
+   "retours": 0.0,
    "netto": 42.94,
-   "verzending": 0,
+   "verzending": 0.0,
    "btw": 9.02,
    "totaal": 51.96
   },
   {
    "land": "Nederland",
-   "orders": 23,
-   "bruto": 2101.44,
+   "orders": 24,
+   "bruto": 2182.73,
    "korting": -288.73,
    "retours": -565.88,
-   "netto": 1246.83,
+   "netto": 1328.12,
    "verzending": 14.88,
-   "btw": 293.34,
-   "totaal": 1555.05
+   "btw": 310.4,
+   "totaal": 1653.4
   },
   {
    "land": "Portugal",
    "orders": 1,
    "bruto": 39.64,
-   "korting": 0,
+   "korting": 0.0,
    "retours": -19.82,
    "netto": 19.82,
    "verzending": 5.79,
@@ -49,9 +49,9 @@
  "per_betaalwijze": [
   {
    "betaalwijze": "Shopify Payments (kaart, Bancontact, Klarna, …)",
-   "bruto": 32161.12,
+   "bruto": 32418.72,
    "terugbetaald": -1546.44,
-   "netto": 30614.68
+   "netto": 30872.28
   },
   {
    "betaalwijze": "Manueel",
@@ -63,7 +63,8 @@
  "shopify_payments_fees": {
   "2026-10": 256.77,
   "2026-11": 362.77,
-  "_bron": "TrueProfit transactionFees (okt volledig); nov 2,5% van total_sales (TrueProfit opgezegd)"
+  "_bron": "TrueProfit transactionFees (okt volledig); nov en dec 2,5% van total_sales (TrueProfit opgezegd)",
+  "2026-12": 6.44
  },
  "oss_eu_b2c": {
   "_uitleg": "Netto verkoop excl. btw aan klanten in andere EU-landen (Shopify, factuurland). bol.com niet inbegrepen (land per bestelling onbekend).",
@@ -83,10 +84,11 @@
    "08": 83.61,
    "09": 3257.23,
    "10": 866.08,
-   "11": 380.75
+   "11": 380.75,
+   "12": 81.29
   },
-  "2026 (t/m 30/11)": {
-   "Nederland": 6594.26,
+  "2026 (t/m 1/12)": {
+   "Nederland": 6675.55,
    "Frankrijk": 13.08,
    "Luxemburg": 117.54,
    "Portugal": 19.82
