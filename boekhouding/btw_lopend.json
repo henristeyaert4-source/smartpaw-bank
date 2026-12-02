@@ -6,12 +6,12 @@
  "verschuldigd_verkopen": 5481.96,
  "waarvan_shopify": 5382.58,
  "waarvan_bol": 99.38,
- "aftrekbaar": 1095.79,
+ "aftrekbaar": 1181.14,
  "aftrekbaar_betaald": 648.22,
- "aftrekbaar_open_facturen": 447.57,
+ "aftrekbaar_open_facturen": 532.92,
  "aftrekbaar_zonder_factuur": 16.43,
- "te_betalen_tot_nu": 4386.18,
- "prognose_einde_kwartaal": 6725.09,
+ "te_betalen_tot_nu": 4300.83,
+ "prognose_einde_kwartaal": 6639.74,
  "uitleg": "Btw die klanten betaalden min btw op Belgische aankopen. Buitenlandse diensten en invoer zijn verlegd (netto 0). Aftrek mag enkel met factuur.",
  "bijgewerkt": "2026-12-02"
 }
