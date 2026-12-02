@@ -3,12 +3,12 @@
  "van": "2026-10-01",
  "tot": "2026-12-31",
  "telling": {
-  "in Yuki": 43,
+  "in Yuki": 44,
   "te boeken": 13,
   "factuur ontbreekt": 4
  },
  "bedrag": {
-  "in Yuki": 32627.8,
+  "in Yuki": 33101.41,
   "te boeken": 5677.73,
   "factuur ontbreekt": 286.98
  },
@@ -49,18 +49,18 @@
    "btw": 15.24
   },
   {
+   "rekening": "617000",
+   "naam": "Uitzendkrachten",
+   "aantal": 3,
+   "maatstaf": 645.92,
+   "btw": 135.65
+  },
+  {
    "rekening": "615200",
    "naam": "Erelonen boekhouders en accountants",
    "aantal": 3,
    "maatstaf": 600.0,
    "btw": 126.0
-  },
-  {
-   "rekening": "617000",
-   "naam": "Uitzendkrachten",
-   "aantal": 2,
-   "maatstaf": 254.51,
-   "btw": 53.45
   },
   {
    "rekening": "616501",
@@ -99,6 +99,33 @@
   }
  ],
  "lijnen": [
+  {
+   "id": "yuki-8d416bb7-726f-416c-b64d-3237101c7c4b",
+   "status": "in Yuki",
+   "yuki_id": "8d416bb7-726f-416c-b64d-3237101c7c4b",
+   "factuurdatum": "2026-11-30",
+   "betaald_op": "",
+   "leverancier": "Findajob",
+   "btw_nummer": "",
+   "factuurnummer": "F001/202600871",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
+   "rekening": "617000",
+   "rekening_naam": "Uitzendkrachten",
+   "rekening_bron": "Yuki: Findajob = Uitzendkrachten",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 473.61,
+   "maatstaf": 391.41,
+   "btw": 82.2,
+   "verlegde_btw": 0.0,
+   "betaald_via": "",
+   "betaald_via_naam": "nog te betalen (vervalt 2026-12-08)",
+   "nakijken": false,
+   "onbetaald": true
+  },
   {
    "id": "yuki-93bbc7e5-967d-4da7-841b-ed6ce6939fc9",
    "status": "in Yuki",
@@ -370,13 +397,13 @@
   {
    "id": "ponto-ac2087cb-fa06-487a-805b-a3dbb23c9c0e",
    "status": "in Yuki",
-   "yuki_id": "5bb5cdf2-b46a-4c78-9c99-6f095ff2a3f7",
+   "yuki_id": "311c399f-b0f5-45b9-8d3e-2c0da0ca33de",
    "factuurdatum": "2026-11-29",
    "betaald_op": "2026-11-29",
    "leverancier": "Widem Logistics NV",
    "btw_nummer": "",
-   "factuurnummer": "2026-09-30",
-   "document": "in Yuki: Widem Logistics (2026-09-30)",
+   "factuurnummer": "2026-11-30",
+   "document": "in Yuki: Widem Logistics (2026-11-30)",
    "asset_id": null,
    "omschrijving": "002601749558",
    "rekening": "612730",
@@ -396,13 +423,13 @@
   {
    "id": "ponto-92b27574-d1a3-4e96-9fcb-71b554fb7b99",
    "status": "in Yuki",
-   "yuki_id": "ab0f657a-65f0-4114-b4d8-fbb8325307d9",
+   "yuki_id": "2759347e-f6d1-4860-8c9a-60103dfa29b9",
    "factuurdatum": "2026-11-29",
    "betaald_op": "2026-11-29",
    "leverancier": "Suppy",
    "btw_nummer": "",
-   "factuurnummer": "2026-11-12",
-   "document": "in Yuki: Suppy (2026-11-12)",
+   "factuurnummer": "2026-11-30",
+   "document": "in Yuki: Suppy (2026-11-30)",
    "asset_id": null,
    "omschrijving": "295578573283",
    "rekening": "611080",
@@ -422,13 +449,13 @@
   {
    "id": "ponto-63774ef0-1e72-4620-846f-385ed88d6b97",
    "status": "in Yuki",
-   "yuki_id": "e0fc5a91-31b9-49b8-9d53-4cdbe7940a6e",
+   "yuki_id": "4fe8ba25-8dfc-4068-aa45-96df1cb7ffbc",
    "factuurdatum": "2026-11-29",
    "betaald_op": "2026-11-29",
    "leverancier": "Findajob bv",
    "btw_nummer": "",
-   "factuurnummer": "2026-09-30",
-   "document": "in Yuki: Findajob (2026-09-30)",
+   "factuurnummer": "2026-11-30",
+   "document": "in Yuki: Findajob (2026-11-30)",
    "asset_id": null,
    "omschrijving": "001260071123",
    "rekening": "617000",
@@ -448,13 +475,13 @@
   {
    "id": "ponto-2d8215f2-044e-4ed2-b2c9-769c68340e40",
    "status": "in Yuki",
-   "yuki_id": "e358b076-7c26-4046-813d-e602892bfba3",
+   "yuki_id": "bb7a1847-0458-4887-80ac-d68c3e419643",
    "factuurdatum": "2026-11-29",
    "betaald_op": "2026-11-29",
    "leverancier": "Findajob bv",
    "btw_nummer": "",
-   "factuurnummer": "2026-09-29",
-   "document": "in Yuki: Findajob (2026-09-29)",
+   "factuurnummer": "2026-11-30",
+   "document": "in Yuki: Findajob (2026-11-30)",
    "asset_id": null,
    "omschrijving": "001260070113",
    "rekening": "617000",
@@ -474,13 +501,13 @@
   {
    "id": "ponto-2bf84ed9-c588-4c19-a080-dc91c5ad7f87",
    "status": "in Yuki",
-   "yuki_id": "3a4c5a2e-39b6-4b4b-a52c-1f1d0ca3f17f",
+   "yuki_id": "69b0f5a1-a56a-416c-83db-b9142ce4d204",
    "factuurdatum": "2026-11-29",
    "betaald_op": "2026-11-29",
    "leverancier": "Widem Logistics NV",
    "btw_nummer": "",
-   "factuurnummer": "2026-09-24",
-   "document": "in Yuki: Widem Logistics (2026-09-24)",
+   "factuurnummer": "2026-11-30",
+   "document": "in Yuki: Widem Logistics (2026-11-30)",
    "asset_id": null,
    "omschrijving": "002601693378",
    "rekening": "612730",
@@ -1668,7 +1695,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-01",
+ "yuki_opgehaald": "2026-12-02",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-01"
+ "bijgewerkt": "2026-12-02"
 }

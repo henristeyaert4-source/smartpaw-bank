@@ -374,5 +374,29 @@
   "bedrag": 40.84,
   "datum": "2026-11-17",
   "yuki_document": "7cf22378-1e95-4314-bbc9-9d09db6a0b6c"
+ },
+ "2603993296": {
+  "contact": "KBC Bank",
+  "iban": null,
+  "ogm": null,
+  "bedrag": 1.22,
+  "datum": "2026-11-30",
+  "yuki_document": "e799ecad-9e59-4764-bb1f-d7b14701b165"
+ },
+ "F001/202600871": {
+  "contact": "Findajob",
+  "iban": "BE28736038650120",
+  "ogm": "001260087186",
+  "bedrag": 473.61,
+  "datum": "2026-11-30",
+  "yuki_document": "57728768-bcf7-448d-8d25-eb6d34414b32"
+ },
+ "466552": {
+  "contact": "Yuki works",
+  "iban": null,
+  "ogm": null,
+  "bedrag": 18.15,
+  "datum": "2026-12-02",
+  "yuki_document": "2c637c70-ec77-47ed-ad36-0e2bbf6e2f40"
  }
 }

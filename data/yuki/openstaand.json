@@ -1,6 +1,6 @@
 {
  "fouten": [],
- "opgehaald": "2026-12-01",
+ "opgehaald": "2026-12-02",
  "crediteuren": [
   {
    "id": "4d9b547c-7975-4294-9410-22fa5fec7d58",
@@ -157,50 +157,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "3a4c5a2e-39b6-4b4b-a52c-1f1d0ca3f17f",
-   "datum": "2026-09-24",
-   "vervaldag": "2026-10-24",
-   "contact": "Widem Logistics",
-   "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
-   "referentie": "26016933",
-   "open": 1221.41,
-   "origineel": 1221.41,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "e358b076-7c26-4046-813d-e602892bfba3",
-   "datum": "2026-09-29",
-   "vervaldag": "2026-10-07",
-   "contact": "Findajob",
-   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
-   "referentie": "F001/202600701",
-   "open": 149.01,
-   "origineel": 149.01,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "e0fc5a91-31b9-49b8-9d53-4cdbe7940a6e",
-   "datum": "2026-09-30",
-   "vervaldag": "2026-10-08",
-   "contact": "Findajob",
-   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
-   "referentie": "F001/202600711",
-   "open": 158.95,
-   "origineel": 158.95,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "5bb5cdf2-b46a-4c78-9c99-6f095ff2a3f7",
-   "datum": "2026-09-30",
-   "vervaldag": "2026-10-30",
-   "contact": "Widem Logistics",
-   "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
-   "referentie": "26017495",
-   "open": 1740.23,
-   "origineel": 1740.23,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "152fc4ba-f8e4-449e-a796-4865e08d4a48",
    "datum": "2026-09-30",
    "vervaldag": "",
@@ -333,17 +289,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "ab0f657a-65f0-4114-b4d8-fbb8325307d9",
-   "datum": "2026-11-12",
-   "vervaldag": "2026-12-12",
-   "contact": "Suppy",
-   "omschrijving": "Factuur van Suppy, Aankopen van handelsgoederen",
-   "referentie": "2026-0736",
-   "open": 544.5,
-   "origineel": 544.5,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "93bbc7e5-967d-4da7-841b-ed6ce6939fc9",
    "datum": "2026-11-17",
    "vervaldag": "2026-12-01",
@@ -352,6 +297,39 @@
    "referentie": "27B0044083",
    "open": 40.84,
    "origineel": 40.84,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "159724be-c32d-4773-8887-b32508f50b79",
+   "datum": "2026-11-30",
+   "vervaldag": "",
+   "contact": "KBC Bank",
+   "omschrijving": "Factuur van KBC Bank, Bankkosten",
+   "referentie": "2603993296",
+   "open": 1.22,
+   "origineel": 1.22,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "8d416bb7-726f-416c-b64d-3237101c7c4b",
+   "datum": "2026-11-30",
+   "vervaldag": "2026-12-08",
+   "contact": "Findajob",
+   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
+   "referentie": "F001/202600871",
+   "open": 473.61,
+   "origineel": 473.61,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "ce7834ba-d001-45bf-ba35-df4873c9e0ba",
+   "datum": "2026-12-02",
+   "vervaldag": "2027-01-01",
+   "contact": "Yuki works",
+   "omschrijving": "Factuur van Yuki works, KOSTEN DIGITALISERING",
+   "referentie": "466552",
+   "open": 18.15,
+   "origineel": 18.15,
    "betaalwijze": "Overschrijving"
   }
  ],
@@ -3550,6 +3528,62 @@
    "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 75,000 : | Overschrijving of storting met een gestructureerde mededeling: 226220477872 | Thomas More Mechelen-Antwerpen vzw",
    "bedrag": 75.0,
    "contact": "Thomas More Mechelen-Antwerpen"
+  },
+  {
+   "id": "8d416bb7-726f-416c-b64d-3237101c7c4b",
+   "datum": "2026-11-30",
+   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
+   "bedrag": -473.61,
+   "contact": "Findajob"
+  },
+  {
+   "id": "4fe8ba25-8dfc-4068-aa45-96df1cb7ffbc",
+   "datum": "2026-11-30",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 158,950 : | Overschrijving of storting met een gestructureerde mededeling: 001260071123 | Findajob bv",
+   "bedrag": 158.95,
+   "contact": "Findajob"
+  },
+  {
+   "id": "bb7a1847-0458-4887-80ac-d68c3e419643",
+   "datum": "2026-11-30",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 149,010 : Overschrijving of storting met een gestructureerde mededeling: 001260070113 | Findajob bv",
+   "bedrag": 149.01,
+   "contact": "Findajob"
+  },
+  {
+   "id": "159724be-c32d-4773-8887-b32508f50b79",
+   "datum": "2026-11-30",
+   "omschrijving": "Factuur van KBC Bank, Bankkosten",
+   "bedrag": -1.22,
+   "contact": "KBC Bank"
+  },
+  {
+   "id": "2759347e-f6d1-4860-8c9a-60103dfa29b9",
+   "datum": "2026-11-30",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 544,500 : | Overschrijving of storting met een gestructureerde mededeling: 295578573283 | Suppy",
+   "bedrag": 544.5,
+   "contact": "Suppy"
+  },
+  {
+   "id": "311c399f-b0f5-45b9-8d3e-2c0da0ca33de",
+   "datum": "2026-11-30",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 1740,230 : | Overschrijving of storting met een gestructureerde mededeling: 002601749558 | Widem Logistics NV",
+   "bedrag": 1740.23,
+   "contact": "Widem Logistics"
+  },
+  {
+   "id": "69b0f5a1-a56a-416c-83db-b9142ce4d204",
+   "datum": "2026-11-30",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 1221,410 : | Overschrijving of storting met een gestructureerde mededeling: 002601693378 | Widem Logistics NV",
+   "bedrag": 1221.41,
+   "contact": "Widem Logistics"
+  },
+  {
+   "id": "ce7834ba-d001-45bf-ba35-df4873c9e0ba",
+   "datum": "2026-12-02",
+   "omschrijving": "Factuur van Yuki works, KOSTEN DIGITALISERING",
+   "bedrag": -18.15,
+   "contact": "Yuki works"
   }
  ],
  "leveranciers_van": "2026-04-01",
