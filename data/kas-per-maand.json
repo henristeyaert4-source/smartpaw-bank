@@ -228,6 +228,11 @@
    "Omzet bol.com": 291.94,
    "Bankkosten": -35.0,
    "Software & abonnementen": -78.32
+  },
+  {
+   "maand": "2026-12",
+   "Software & abonnementen": -94.05,
+   "Omzet webshop (Shopify)": 403.45
   }
  ],
  "groepen": {
@@ -331,5 +336,5 @@
    "mededeling": "7CATS2026111102"
   }
  ],
- "bijgewerkt": "2026-12-02T04:56:14+00:00"
+ "bijgewerkt": "2026-12-03T02:03:48+00:00"
 }

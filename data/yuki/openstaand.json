@@ -1,6 +1,6 @@
 {
  "fouten": [],
- "opgehaald": "2026-12-02",
+ "opgehaald": "2026-12-03",
  "crediteuren": [
   {
    "id": "4d9b547c-7975-4294-9410-22fa5fec7d58",
@@ -896,14 +896,25 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "de6dc360-aaea-466e-bc20-4707754bbd8e",
+   "id": "528894db-a196-4b2c-916f-4704da8d84c6",
    "datum": "2026-10-30",
    "vervaldag": "2026-11-13",
-   "contact": "Bart Kalenga",
-   "omschrijving": "Bestelling 2525",
-   "referentie": "2525",
-   "open": 83.62,
-   "origineel": 83.62,
+   "contact": "Kilian Lietaert",
+   "omschrijving": "Bestelling 2528",
+   "referentie": "2528",
+   "open": 144.59,
+   "origineel": 144.59,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "9d7cd98f-a9bf-460c-a907-b9cf2374fd7d",
+   "datum": "2026-10-30",
+   "vervaldag": "2026-11-13",
+   "contact": "Delphine Van de Velde",
+   "omschrijving": "Bestelling 2530",
+   "referentie": "2530",
+   "open": 36.33,
+   "origineel": 36.33,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -940,56 +951,23 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "528894db-a196-4b2c-916f-4704da8d84c6",
+   "id": "de6dc360-aaea-466e-bc20-4707754bbd8e",
    "datum": "2026-10-30",
    "vervaldag": "2026-11-13",
-   "contact": "Kilian Lietaert",
-   "omschrijving": "Bestelling 2528",
-   "referentie": "2528",
-   "open": 144.59,
-   "origineel": 144.59,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "9d7cd98f-a9bf-460c-a907-b9cf2374fd7d",
-   "datum": "2026-10-30",
-   "vervaldag": "2026-11-13",
-   "contact": "Delphine Van de Velde",
-   "omschrijving": "Bestelling 2530",
-   "referentie": "2530",
-   "open": 36.33,
-   "origineel": 36.33,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "7fa58304-6bd8-4005-9917-a249c687cf2c",
-   "datum": "2026-10-31",
-   "vervaldag": "2026-11-14",
-   "contact": "Hilde De Vos",
-   "omschrijving": "Bestelling 2545",
-   "referentie": "2545",
-   "open": 67.15,
-   "origineel": 67.15,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "6c2321d2-b878-4636-9bce-a5f4ae19723b",
-   "datum": "2026-10-31",
-   "vervaldag": "2026-11-14",
-   "contact": "Ann Tempels",
-   "omschrijving": "Bestelling 2541",
-   "referentie": "2541",
+   "contact": "Bart Kalenga",
+   "omschrijving": "Bestelling 2525",
+   "referentie": "2525",
    "open": 83.62,
    "origineel": 83.62,
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "031611fd-d825-460d-a5f8-c2f87ecc87d9",
+   "id": "f5af1e13-f4b9-4287-adf5-85af755ee54e",
    "datum": "2026-10-31",
    "vervaldag": "2026-11-14",
-   "contact": "Heidi Selleslagh",
-   "omschrijving": "Bestelling 2537",
-   "referentie": "2537",
+   "contact": "Jasper Verrelst",
+   "omschrijving": "Bestelling 2539",
+   "referentie": "2539",
    "open": 67.15,
    "origineel": 67.15,
    "betaalwijze": "Overschrijving"
@@ -1028,12 +1006,34 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "f5af1e13-f4b9-4287-adf5-85af755ee54e",
+   "id": "7fa58304-6bd8-4005-9917-a249c687cf2c",
    "datum": "2026-10-31",
    "vervaldag": "2026-11-14",
-   "contact": "Jasper Verrelst",
-   "omschrijving": "Bestelling 2539",
-   "referentie": "2539",
+   "contact": "Hilde De Vos",
+   "omschrijving": "Bestelling 2545",
+   "referentie": "2545",
+   "open": 67.15,
+   "origineel": 67.15,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "6c2321d2-b878-4636-9bce-a5f4ae19723b",
+   "datum": "2026-10-31",
+   "vervaldag": "2026-11-14",
+   "contact": "Ann Tempels",
+   "omschrijving": "Bestelling 2541",
+   "referentie": "2541",
+   "open": 83.62,
+   "origineel": 83.62,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "031611fd-d825-460d-a5f8-c2f87ecc87d9",
+   "datum": "2026-10-31",
+   "vervaldag": "2026-11-14",
+   "contact": "Heidi Selleslagh",
+   "omschrijving": "Bestelling 2537",
+   "referentie": "2537",
    "open": 67.15,
    "origineel": 67.15,
    "betaalwijze": "Overschrijving"
