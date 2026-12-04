@@ -231,8 +231,10 @@
   },
   {
    "maand": "2026-12",
+   "Verzending & retours (overig)": -8.1,
+   "Omzet webshop (Shopify)": 3578.94,
    "Software & abonnementen": -94.05,
-   "Omzet webshop (Shopify)": 403.45
+   "Te bekijken": -1905.0
   }
  ],
  "groepen": {
@@ -334,7 +336,14 @@
    "bedrag": -47.24,
    "tegenpartij": "",
    "mededeling": "7CATS2026111102"
+  },
+  {
+   "datum": "2026-12-02",
+   "bron": "KBC",
+   "bedrag": -1905.0,
+   "tegenpartij": "Jef Vanwezemael",
+   "mededeling": "Jef Vanwezemael Instantoverschrijving BE20 7360 1491 7856 BIC: KREDBEBBXXX Kwitantie 2026-01 SmartPaw 10.10 uur KBC Mobile"
   }
  ],
- "bijgewerkt": "2026-12-03T04:56:29+00:00"
+ "bijgewerkt": "2026-12-04T04:09:11+00:00"
 }

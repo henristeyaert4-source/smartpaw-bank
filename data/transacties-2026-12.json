@@ -1,5 +1,29 @@
 [
  {
+  "id": "ponto-09c168f3-cf46-43fd-a299-aa18dcb613df",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-03",
+  "bedrag": -8.1,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Bancontact 03-12-2026 om 17.17 uur 5559 20XX XXXX 6896 GIELEN KAYDEE Info van de handelaar: 331886495157 by Multisafepay",
+  "soort": "PMNT-CCRD-POSD"
+ },
+ {
+  "id": "ponto-fba15084-8524-48fd-a240-dd702de094dc",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-02",
+  "bedrag": 3175.49,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
   "id": "ponto-4927d9fd-4df6-40d2-a92b-6921c76a3a15",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
@@ -10,6 +34,18 @@
   "tegenrekening": "",
   "mededeling": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Betaling met KBC-Debetkaart Business via Debit Mastercard 01-12-2026 om 13.45 uur 5559 20XX XXXX 6564 STEYAERT HENRI",
   "soort": "PMNT-CCRD-POSD"
+ },
+ {
+  "id": "ponto-03057efc-af82-4b12-bd82-dc67e4e67a73",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-02",
+  "bedrag": -1905.0,
+  "munt": "EUR",
+  "tegenpartij": "Jef Vanwezemael",
+  "tegenrekening": "BE20736014917856",
+  "mededeling": "Jef Vanwezemael Instantoverschrijving BE20 7360 1491 7856 BIC: KREDBEBBXXX Kwitantie 2026-01 SmartPaw 10.10 uur KBC Mobile",
+  "soort": "PMNT-IRCT-ESCT"
  },
  {
   "id": "ponto-cac3660d-bd01-45a4-86fa-a8565c6c6776",

@@ -398,5 +398,29 @@
   "bedrag": 18.15,
   "datum": "2026-12-02",
   "yuki_document": "2c637c70-ec77-47ed-ad36-0e2bbf6e2f40"
+ },
+ "26021549": {
+  "contact": "Widem Logistics",
+  "iban": null,
+  "ogm": null,
+  "bedrag": 3312.98,
+  "datum": "2026-11-30",
+  "yuki_document": "179f33f7-24bd-491f-903c-24ba09b33d2e"
+ },
+ "27B0050404": {
+  "contact": "Printdeal.be",
+  "iban": null,
+  "ogm": null,
+  "bedrag": 94.69,
+  "datum": "2026-12-03",
+  "yuki_document": "462c78e5-f1c5-4978-9db2-4eee6b4b2582"
+ },
+ "267024380": {
+  "contact": "Bpost",
+  "iban": "BE50000400000718",
+  "ogm": null,
+  "bedrag": 75.54,
+  "datum": "2026-11-30",
+  "yuki_document": "34de0aad-4f69-4dff-9776-16eb1fc4c544"
  }
 }

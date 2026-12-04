@@ -3,14 +3,14 @@
  "van": "2026-10-01",
  "tot": "2026-12-31",
  "telling": {
-  "in Yuki": 46,
+  "in Yuki": 49,
   "te boeken": 13,
-  "factuur ontbreekt": 4
+  "factuur ontbreekt": 5
  },
  "bedrag": {
-  "in Yuki": 33195.46,
+  "in Yuki": 36678.67,
   "te boeken": 5677.73,
-  "factuur ontbreekt": 286.98
+  "factuur ontbreekt": 2105.39
  },
  "per_rekening": [
   {
@@ -19,6 +19,13 @@
    "aantal": 5,
    "maatstaf": 15428.82,
    "btw": 2022.08
+  },
+  {
+   "rekening": "612730",
+   "naam": "TRANSPORTEN AAN DERDEN",
+   "aantal": 4,
+   "maatstaf": 7116.85,
+   "btw": 1494.53
   },
   {
    "rekening": "406000",
@@ -35,18 +42,18 @@
    "btw": 0.0
   },
   {
-   "rekening": "612730",
-   "naam": "TRANSPORTEN AAN DERDEN",
-   "aantal": 3,
-   "maatstaf": 4378.85,
-   "btw": 919.55
+   "rekening": null,
+   "naam": "?",
+   "aantal": 2,
+   "maatstaf": 1964.18,
+   "btw": 0.0
   },
   {
    "rekening": "611080",
    "naam": "ABONNEMENTEN",
-   "aantal": 18,
-   "maatstaf": 1602.0,
-   "btw": 18.39
+   "aantal": 19,
+   "maatstaf": 1680.26,
+   "btw": 34.82
   },
   {
    "rekening": "617000",
@@ -70,25 +77,11 @@
    "btw": 0.0
   },
   {
-   "rekening": "611200",
-   "naam": "Klein materiaal",
-   "aantal": 2,
-   "maatstaf": 112.01,
-   "btw": 23.52
-  },
-  {
    "rekening": "611030",
    "naam": "PORTKOSTEN",
-   "aantal": 11,
-   "maatstaf": 89.21,
-   "btw": 17.08
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 1,
-   "maatstaf": 59.18,
-   "btw": 0.0
+   "aantal": 13,
+   "maatstaf": 158.33,
+   "btw": 31.6
   },
   {
    "rekening": "613210",
@@ -96,9 +89,70 @@
    "aantal": 2,
    "maatstaf": 37.52,
    "btw": 0.0
+  },
+  {
+   "rekening": "611200",
+   "naam": "Klein materiaal",
+   "aantal": 1,
+   "maatstaf": 33.75,
+   "btw": 7.09
   }
  ],
  "lijnen": [
+  {
+   "id": "yuki-37e9be59-175d-492d-8f94-a22fe5b487d2",
+   "status": "in Yuki",
+   "yuki_id": "37e9be59-175d-492d-8f94-a22fe5b487d2",
+   "factuurdatum": "2026-11-30",
+   "betaald_op": "",
+   "leverancier": "Widem Logistics",
+   "btw_nummer": "",
+   "factuurnummer": "26021549",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
+   "rekening": "612730",
+   "rekening_naam": "TRANSPORTEN AAN DERDEN",
+   "rekening_bron": "Yuki: Widem = TRANSPORTEN AAN DERDEN",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 3312.98,
+   "maatstaf": 2738.0,
+   "btw": 574.98,
+   "verlegde_btw": 0.0,
+   "betaald_via": "",
+   "betaald_via_naam": "nog te betalen (vervalt 2026-12-30)",
+   "nakijken": false,
+   "onbetaald": true
+  },
+  {
+   "id": "yuki-ac239ce1-cb0e-460f-9012-73439241f7e9",
+   "status": "in Yuki",
+   "yuki_id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
+   "factuurdatum": "2026-11-30",
+   "betaald_op": "",
+   "leverancier": "Bpost",
+   "btw_nummer": "",
+   "factuurnummer": "267024380",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Factuur van Bpost, Portkosten",
+   "rekening": "611030",
+   "rekening_naam": "PORTKOSTEN",
+   "rekening_bron": "Yuki: bpost = PORTKOSTEN",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 75.54,
+   "maatstaf": 62.43,
+   "btw": 13.11,
+   "verlegde_btw": 0.0,
+   "betaald_via": "",
+   "betaald_via_naam": "nog te betalen (vervalt 2026-12-30)",
+   "nakijken": false,
+   "onbetaald": true
+  },
   {
    "id": "yuki-8d416bb7-726f-416c-b64d-3237101c7c4b",
    "status": "in Yuki",
@@ -343,6 +397,32 @@
    "onbetaald": true
   },
   {
+   "id": "ponto-09c168f3-cf46-43fd-a299-aa18dcb613df",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-03",
+   "betaald_op": "2026-12-03",
+   "leverancier": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetka",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Ban",
+   "rekening": "611030",
+   "rekening_naam": "PORTKOSTEN",
+   "rekening_bron": "Yuki: bpost = PORTKOSTEN",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 8.1,
+   "maatstaf": 6.69,
+   "btw": 1.41,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": false
+  },
+  {
    "id": "ponto-4927d9fd-4df6-40d2-a92b-6921c76a3a15",
    "status": "in Yuki",
    "yuki_id": "e12e2408-6029-4595-bdf7-08ee7dee87b7",
@@ -367,6 +447,32 @@
    "betaald_via": "550000",
    "betaald_via_naam": "KBC zichtrekening",
    "nakijken": false
+  },
+  {
+   "id": "ponto-03057efc-af82-4b12-bd82-dc67e4e67a73",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-02",
+   "betaald_op": "2026-12-02",
+   "leverancier": "Jef Vanwezemael",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Jef Vanwezemael Instantoverschrijving BE20 7360 1491 7856 BIC: KREDBEB",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 1905.0,
+   "maatstaf": 1905.0,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
   },
   {
    "id": "ponto-cac3660d-bd01-45a4-86fa-a8565c6c6776",
@@ -422,19 +528,19 @@
   },
   {
    "id": "ponto-070398d2-0653-4741-9571-b5c2c05d3046",
-   "status": "factuur ontbreekt",
-   "yuki_id": null,
+   "status": "in Yuki",
+   "yuki_id": "169a530b-b90c-4c00-bdd3-a96154786826",
    "factuurdatum": "2026-11-30",
    "betaald_op": "2026-11-30",
    "leverancier": "Printdealbe BV BE2000 Antwerpen Betaling met KBC-D",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "2026-12-03",
+   "document": "in Yuki: Printdeal.be (2026-12-03)",
    "asset_id": null,
    "omschrijving": "Printdealbe BV BE2000 Antwerpen Betaling met KBC-Debetkaart Business v",
-   "rekening": "611200",
-   "rekening_naam": "Klein materiaal",
-   "rekening_bron": "Yuki: Klein materiaal",
+   "rekening": "611080",
+   "rekening_naam": "ABONNEMENTEN",
+   "rekening_bron": "Yuki: Yuki works = ABONNEMENTEN",
    "btw_code": "BE21",
    "btw_uitleg": "Yuki: 21%",
    "roosters": "82 · 59",
@@ -1747,7 +1853,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-03",
+ "yuki_opgehaald": "2026-12-04",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-03"
+ "bijgewerkt": "2026-12-04"
 }
