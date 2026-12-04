@@ -4,13 +4,13 @@
  "tot": "2026-12-31",
  "telling": {
   "in Yuki": 49,
-  "te boeken": 13,
-  "factuur ontbreekt": 5
+  "te boeken": 15,
+  "factuur ontbreekt": 3
  },
  "bedrag": {
   "in Yuki": 36678.67,
-  "te boeken": 5677.73,
-  "factuur ontbreekt": 2105.39
+  "te boeken": 7590.83,
+  "factuur ontbreekt": 192.29
  },
  "per_rekening": [
   {
@@ -19,6 +19,13 @@
    "aantal": 5,
    "maatstaf": 15428.82,
    "btw": 2022.08
+  },
+  {
+   "rekening": "616502",
+   "naam": "RECLAME MET MERK",
+   "aantal": 9,
+   "maatstaf": 7743.6,
+   "btw": 0.0
   },
   {
    "rekening": "612730",
@@ -32,20 +39,6 @@
    "naam": "Vooruitbetalingen",
    "aantal": 4,
    "maatstaf": 6878.09,
-   "btw": 0.0
-  },
-  {
-   "rekening": "616502",
-   "naam": "RECLAME MET MERK",
-   "aantal": 8,
-   "maatstaf": 5838.6,
-   "btw": 0.0
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 2,
-   "maatstaf": 1964.18,
    "btw": 0.0
   },
   {
@@ -80,8 +73,15 @@
    "rekening": "611030",
    "naam": "PORTKOSTEN",
    "aantal": 13,
-   "maatstaf": 158.33,
-   "btw": 31.6
+   "maatstaf": 159.74,
+   "btw": 30.19
+  },
+  {
+   "rekening": "601000",
+   "naam": "Aankopen van hulpstoffen",
+   "aantal": 1,
+   "maatstaf": 59.18,
+   "btw": 0.0
   },
   {
    "rekening": "613210",
@@ -398,14 +398,14 @@
   },
   {
    "id": "ponto-09c168f3-cf46-43fd-a299-aa18dcb613df",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
    "factuurdatum": "2026-12-03",
    "betaald_op": "2026-12-03",
-   "leverancier": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetka",
+   "leverancier": "bpost",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "13196346",
+   "document": "bpost-bestelling 13196346 (03/12) – pakje BE 0-2 kg",
    "asset_id": null,
    "omschrijving": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Ban",
    "rekening": "611030",
@@ -415,8 +415,8 @@
    "btw_uitleg": "Yuki: 21%",
    "roosters": "82 · 59",
    "incl": 8.1,
-   "maatstaf": 6.69,
-   "btw": 1.41,
+   "maatstaf": 8.1,
+   "btw": 0.0,
    "verlegde_btw": 0.0,
    "betaald_via": "550000",
    "betaald_via_naam": "KBC zichtrekening",
@@ -450,18 +450,18 @@
   },
   {
    "id": "ponto-03057efc-af82-4b12-bd82-dc67e4e67a73",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
-   "factuurdatum": "2026-12-02",
+   "factuurdatum": "2026-12-01",
    "betaald_op": "2026-12-02",
    "leverancier": "Jef Vanwezemael",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
-   "asset_id": null,
-   "omschrijving": "Jef Vanwezemael Instantoverschrijving BE20 7360 1491 7856 BIC: KREDBEB",
-   "rekening": null,
-   "rekening_naam": "?",
+   "factuurnummer": "2026-01",
+   "document": "2026-12-01_JefVanwezemael_1905.00.jpg",
+   "asset_id": "db7f09e91dc63868c3abb91d9e144c6c",
+   "omschrijving": "Occasionele prestatie particulier (editing video's social media, november 2026, forfait), geen btw. Fiche 281.50 nodig v",
+   "rekening": "616502",
+   "rekening_naam": "RECLAME MET MERK",
    "rekening_bron": "volgens platformcategorie",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",
@@ -512,8 +512,8 @@
    "document": "",
    "asset_id": null,
    "omschrijving": "Le Roux Verpakkingen e NL9403DR ASSEN Betaling met KBC-Debetkaart Busi",
-   "rekening": null,
-   "rekening_naam": "?",
+   "rekening": "601000",
+   "rekening_naam": "Aankopen van hulpstoffen",
    "rekening_bron": "volgens platformcategorie",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",

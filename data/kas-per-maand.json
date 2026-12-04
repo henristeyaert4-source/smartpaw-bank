@@ -215,13 +215,13 @@
   {
    "maand": "2026-11",
    "Omzet webshop (Shopify)": 13986.97,
-   "Te bekijken": 2030.18,
+   "Voorraad (verpakking & giveaways)": -603.68,
    "Marketing & content": -268.64,
    "Widem (fulfilment, vracht, invoer)": -2961.64,
-   "Voorraad (verpakking & giveaways)": -544.5,
    "Personeel (student)": -307.96,
    "Verzekering": -19.05,
    "Voorraad (fabriek)": -6960.98,
+   "Te bekijken": 2089.36,
    "Verzending & retours (overig)": -75.53,
    "Aflossing KBC-krediet": -530.24,
    "Rente KBC-krediet": -58.63,
@@ -234,7 +234,7 @@
    "Verzending & retours (overig)": -8.1,
    "Omzet webshop (Shopify)": 3578.94,
    "Software & abonnementen": -94.05,
-   "Te bekijken": -1905.0
+   "Marketing & content": -1905.0
   }
  ],
  "groepen": {
@@ -274,13 +274,6 @@
   "Rente KBC-krediet": "Werking"
  },
  "onbekend": [
-  {
-   "datum": "2026-11-30",
-   "bron": "KBC",
-   "bedrag": -59.18,
-   "tegenpartij": "",
-   "mededeling": "Le Roux Verpakkingen e NL9403DR ASSEN Betaling met KBC-Debetkaart Business via Bancontact 01-12-2026 om 13.56 uur 5559 20XX XXXX 6896 GIELEN KAYDEE Info van de handelaar: 2263268244 by Multisafepay"
-  },
   {
    "datum": "2026-11-23",
    "bron": "Revolut",
@@ -336,14 +329,7 @@
    "bedrag": -47.24,
    "tegenpartij": "",
    "mededeling": "7CATS2026111102"
-  },
-  {
-   "datum": "2026-12-02",
-   "bron": "KBC",
-   "bedrag": -1905.0,
-   "tegenpartij": "Jef Vanwezemael",
-   "mededeling": "Jef Vanwezemael Instantoverschrijving BE20 7360 1491 7856 BIC: KREDBEBBXXX Kwitantie 2026-01 SmartPaw 10.10 uur KBC Mobile"
   }
  ],
- "bijgewerkt": "2026-12-04T04:56:00+00:00"
+ "bijgewerkt": "2026-12-04T04:57:06+00:00"
 }

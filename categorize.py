@@ -33,14 +33,14 @@ REGELS = [
     (r"BTW-ONTVANGSTEN", "Btw"),
     # voorraad
     (r"FURVAC|PET20\d{8}|PRODUCT70%|^1618 6196|ALIBABA", "Voorraad (fabriek)"),
-    (r"PACKAGINGDISCOUNTER|SUPPY", "Voorraad (verpakking & giveaways)"),
+    (r"PACKAGINGDISCOUNTER|SUPPY|LE ROUX VERPAKKINGEN", "Voorraad (verpakking & giveaways)"),
     # fulfilment
     (r"WIDEM", "Widem (fulfilment, vracht, invoer)"),
     (r"BPOST|POSTNL|RETURNGO", "Verzending & retours (overig)"),
     # marketing
     (r"FACEBK|METAPAY|FB\.ME", "Ads Meta"),
     (r"GOOGLE ADS|GOOGLE\s*\*?ADS", "Ads Google"),
-    (r"ADVANCEMEDIA|DIGITAL LEADER|FIVERR|HIGGSFIELD|DRUKBEDRIJF|PRINTDEAL|HOLO AI", "Marketing & content"),
+    (r"ADVANCEMEDIA|DIGITAL LEADER|FIVERR|HIGGSFIELD|DRUKBEDRIJF|PRINTDEAL|HOLO AI|VANWEZEMAEL", "Marketing & content"),
     (r"FINDAJOB", "Personeel (student)"),
     # software & admin
     (r"SHOPIFY HARDWARE", "Materiaal"),

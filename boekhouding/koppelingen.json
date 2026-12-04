@@ -834,5 +834,26 @@
   "soort": "uitleg",
   "label": "Meta-kaartverificatie €0,00 (19/11)",
   "uitleg": "Verificatie van de Revolut-kaart door Meta, bedrag €0; geen kost, geen factuur nodig."
+ },
+ "ponto-03057efc-af82-4b12-bd82-dc67e4e67a73": {
+  "soort": "upload",
+  "asset_id": "db7f09e91dc63868c3abb91d9e144c6c",
+  "label": "Kwitantie 2026-01 Jef Vanwezemael (1/12) – video-editing november",
+  "bestand": "2026-12-01_JefVanwezemael_1905.00.jpg",
+  "leverancier": "Jef Vanwezemael",
+  "datum": "2026-12-01",
+  "bedrag": -1905.0,
+  "btw": 0,
+  "btw_nummer": null,
+  "uitleg": "Occasionele prestatie particulier (editing video's social media, november 2026, forfait), geen btw. Fiche 281.50 nodig voor inkomstenjaar 2026."
+ },
+ "ponto-09c168f3-cf46-43fd-a299-aa18dcb613df": {
+  "soort": "mail",
+  "label": "bpost-bestelling 13196346 (03/12) – pakje BE 0-2 kg",
+  "mail": "notify@bpost.be · Bevestiging van je bestelling · 2026-12-03",
+  "leverancier": "bpost",
+  "datum": "2026-12-03",
+  "bedrag": -8.1,
+  "btw": 0.0
  }
 }
