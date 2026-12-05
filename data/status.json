@@ -1,7 +1,7 @@
 {
- "opgehaald": "2026-12-05T04:56:04+00:00",
- "vanaf": "2026-11-30",
- "nieuwe_verrichtingen": 1,
+ "opgehaald": "2026-12-05T11:49:42+00:00",
+ "vanaf": "2026-11-25",
+ "nieuwe_verrichtingen": 0,
  "saldi": [
   {
    "bron": "KBC (Ponto)",
@@ -45,14 +45,14 @@
    "rekening": "PayPal",
    "saldo": 86.91,
    "munt": "EUR",
-   "bijgewerkt_bank": "2026-12-05T02:29:59Z"
+   "bijgewerkt_bank": "2026-12-05T09:29:59Z"
   },
   {
    "bron": "PayPal",
    "rekening": "PayPal",
    "saldo": 0.0,
    "munt": "USD",
-   "bijgewerkt_bank": "2026-12-05T02:29:59Z"
+   "bijgewerkt_bank": "2026-12-05T09:29:59Z"
   }
  ],
  "fouten": []
