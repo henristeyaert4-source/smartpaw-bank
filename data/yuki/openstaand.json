@@ -1,6 +1,6 @@
 {
  "fouten": [],
- "opgehaald": "2026-12-04",
+ "opgehaald": "2026-12-05",
  "crediteuren": [
   {
    "id": "4d9b547c-7975-4294-9410-22fa5fec7d58",
@@ -533,17 +533,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "6604ba5b-b91d-491a-ada2-9279c7528ac7",
-   "datum": "2026-05-22",
-   "vervaldag": "2026-05-22",
-   "contact": "part",
-   "omschrijving": "Factuur voor Particulier",
-   "referentie": "1730 Karolien Tutenel",
-   "open": 150.0,
-   "origineel": 150.0,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "a9c23ed9-54e7-4c16-9df7-751cb9bd7975",
    "datum": "2026-05-22",
    "vervaldag": "2026-05-22",
@@ -552,6 +541,17 @@
    "referentie": "1728 Greet Hostyn",
    "open": 135.0,
    "origineel": 270.0,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "6604ba5b-b91d-491a-ada2-9279c7528ac7",
+   "datum": "2026-05-22",
+   "vervaldag": "2026-05-22",
+   "contact": "part",
+   "omschrijving": "Factuur voor Particulier",
+   "referentie": "1730 Karolien Tutenel",
+   "open": 150.0,
+   "origineel": 150.0,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -808,6 +808,17 @@
    "betaalwijze": "Overschrijving"
   },
   {
+   "id": "5bd5b10d-e94d-436c-ad83-ad678bc22d69",
+   "datum": "2026-09-30",
+   "vervaldag": "",
+   "contact": "part",
+   "omschrijving": "Factuur 1773 - Stefanie Bourguinon 05/06",
+   "referentie": "",
+   "open": -109.14,
+   "origineel": -109.14,
+   "betaalwijze": ""
+  },
+  {
    "id": "9074f32d-6400-4dd5-a64c-5976cf0af9b3",
    "datum": "2026-09-30",
    "vervaldag": "",
@@ -827,17 +838,6 @@
    "referentie": "",
    "open": -39.95,
    "origineel": -39.95,
-   "betaalwijze": ""
-  },
-  {
-   "id": "5bd5b10d-e94d-436c-ad83-ad678bc22d69",
-   "datum": "2026-09-30",
-   "vervaldag": "",
-   "contact": "part",
-   "omschrijving": "Factuur 1773 - Stefanie Bourguinon 05/06",
-   "referentie": "",
-   "open": -109.14,
-   "origineel": -109.14,
    "betaalwijze": ""
   },
   {
@@ -3646,6 +3646,34 @@
    "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
    "bedrag": -3312.98,
    "contact": "Widem Logistics"
+  },
+  {
+   "id": "c8c109bd-d474-4ec5-82b6-8616953f976e",
+   "datum": "2026-12-02",
+   "omschrijving": "Kaarten : Betaling met debetkaart binnen eurozone | Netto bedrag: 75,900 : | Debet ATM/POS - Gemaskeerde PAN of kaartnummer: 5559200000006564 - Kaartschema: TINA - Terminalnummer: 000000 - Volgnummer verrichting: 215636 - Datum verrichting: 01-12-26 - Uur",
+   "bedrag": 75.9,
+   "contact": "Google Ireland Limited"
+  },
+  {
+   "id": "0e395343-7f1b-467b-966b-a388fbf7c00b",
+   "datum": "2026-12-02",
+   "omschrijving": "Kaarten : Afrekening kredietkaarten | Netto bedrag: 2359,320 : | Nummer kredietkaart - Gemaskeerde PAN of kaartnummer: 5478350000006682     - Uitgevende instelling:  - Factuurnummer: 327          - Identificatienummer:                 - Datum: |",
+   "bedrag": 2359.32,
+   "contact": "Mastercard"
+  },
+  {
+   "id": "8cfc3bb4-9a64-47bd-95f2-d0ddf82020f7",
+   "datum": "2026-12-02",
+   "omschrijving": "Kaarten : Afrekening kredietkaarten | Netto bedrag: 2469,330 : Nummer kredietkaart - Gemaskeerde PAN of kaartnummer: 5478350000002103     - Uitgevende instelling:  - Factuurnummer: 327          - Identificatienummer:                 - Datum: |",
+   "bedrag": 2469.33,
+   "contact": "Mastercard"
+  },
+  {
+   "id": "cab8b1ef-d93c-4a37-b9e6-d4213d714a13",
+   "datum": "2026-12-02",
+   "omschrijving": "Domiciliëringen - Direct debit : Betaling | Netto bedrag: 18,150 : | Europese domiciliëring - Datum: 02-12-26 - Type domiciliëring: recurrent - Schema domiciliëring: SEPA core - Betaling: betaald - Identificatiecode van de schuldeiser: NL08ZZZ502057730000",
+   "bedrag": 18.15,
+   "contact": "Yuki works"
   },
   {
    "id": "ce7834ba-d001-45bf-ba35-df4873c9e0ba",

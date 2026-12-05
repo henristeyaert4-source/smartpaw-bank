@@ -425,13 +425,13 @@
   {
    "id": "ponto-4927d9fd-4df6-40d2-a92b-6921c76a3a15",
    "status": "in Yuki",
-   "yuki_id": "e12e2408-6029-4595-bdf7-08ee7dee87b7",
+   "yuki_id": "c8c109bd-d474-4ec5-82b6-8616953f976e",
    "factuurdatum": "2026-12-02",
    "betaald_op": "2026-12-02",
    "leverancier": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Be",
    "btw_nummer": "",
-   "factuurnummer": "2026-11-02",
-   "document": "in Yuki: Google Ireland Limited (2026-11-02)",
+   "factuurnummer": "2026-12-02",
+   "document": "in Yuki: Google Ireland Limited (2026-12-02)",
    "asset_id": null,
    "omschrijving": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Betaling met KBC-Debet",
    "rekening": "616501",
@@ -477,7 +477,7 @@
   {
    "id": "ponto-cac3660d-bd01-45a4-86fa-a8565c6c6776",
    "status": "in Yuki",
-   "yuki_id": "ce7834ba-d001-45bf-ba35-df4873c9e0ba",
+   "yuki_id": "cab8b1ef-d93c-4a37-b9e6-d4213d714a13",
    "factuurdatum": "2026-12-01",
    "betaald_op": "2026-12-01",
    "leverancier": "Yuki Works NV via Mollie",
@@ -1127,13 +1127,13 @@
   {
    "id": "ponto-d80140c5-843c-4880-8ea2-fe2d57937434",
    "status": "in Yuki",
-   "yuki_id": "e1e290e5-c783-4d0e-9b1e-67899fbf3713",
+   "yuki_id": "e12e2408-6029-4595-bdf7-08ee7dee87b7",
    "factuurdatum": "2026-11-01",
    "betaald_op": "2026-11-01",
    "leverancier": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Be",
    "btw_nummer": "",
-   "factuurnummer": "2026-10-02",
-   "document": "in Yuki: Google Ireland Limited (2026-10-02)",
+   "factuurnummer": "2026-11-02",
+   "document": "in Yuki: Google Ireland Limited (2026-11-02)",
    "asset_id": null,
    "omschrijving": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Betaling met KBC-Debet",
    "rekening": "616501",
@@ -1803,13 +1803,13 @@
   {
    "id": "ponto-bcd14b78-c08a-4312-87d1-81caed99a8d5",
    "status": "in Yuki",
-   "yuki_id": "9859f2e7-d77e-46bd-ad9a-f290da9220cc",
+   "yuki_id": "e1e290e5-c783-4d0e-9b1e-67899fbf3713",
    "factuurdatum": "2026-10-01",
    "betaald_op": "2026-10-01",
    "leverancier": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Be",
    "btw_nummer": "",
-   "factuurnummer": "2026-09-02",
-   "document": "in Yuki: Google Ireland Limited (2026-09-02)",
+   "factuurnummer": "2026-10-02",
+   "document": "in Yuki: Google Ireland Limited (2026-10-02)",
    "asset_id": null,
    "omschrijving": "GOOGLE*WORKSPACE SMART IED02 R296 CC GOOGLE.COM Betaling met KBC-Debet",
    "rekening": "616501",
@@ -1853,7 +1853,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-04",
+ "yuki_opgehaald": "2026-12-05",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-04"
+ "bijgewerkt": "2026-12-05"
 }
