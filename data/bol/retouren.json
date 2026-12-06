@@ -298,32 +298,5 @@
     ]
    }
   ]
- },
- {
-  "returnId": "101664754",
-  "registrationDateTime": "2025-12-05T15:36:55+01:00",
-  "fulfilmentMethod": "FBR",
-  "returnItems": [
-   {
-    "rmaId": "139031508",
-    "orderId": "A000C9EUKW",
-    "ean": "5419980391155",
-    "expectedQuantity": 1,
-    "returnReason": {
-     "mainReason": "Anders",
-     "detailedReason": "Anders, namelijk",
-     "customerComments": "Verbinding met wifi wil niet en daardoor kan ik de app niet gebruiken. Hierdoor product onbruikbaar."
-    },
-    "handled": true,
-    "processingResults": [
-     {
-      "quantity": 1,
-      "processingResult": "ACCEPTED",
-      "handlingResult": "RETURN_RECEIVED",
-      "processingDateTime": "2025-12-19T09:26:07+01:00"
-     }
-    ]
-   }
-  ]
  }
 ]
