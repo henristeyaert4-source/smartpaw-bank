@@ -1,5 +1,5 @@
 {
- "_bron": "Shopify Analytics, Meta API — opgehaald 05/12/2026: dec t/m 4/12 (enkel Online Store; 106 pre-orderverzendingen van €0 via de Claude Connector niet meegeteld) (ads_google = bank 'Ads Google' dec, betaalkosten 2,5% van total_sales, zonder TrueProfit). nov volledig. Nov zonder TrueProfit (opgezegd, afgelopen 19/11): orders = 153 (TrueProfit t/m 17/11: 67; 18/11 geen betaalde orders; 19/11: 11 betaalde orders + 1 order van €0; 20/11: 8; 21/11: 6; 22/11: 8; 23/11: 8; 24/11: 3; 25/11: 5; 26/11: 5; 27/11: 5; 28/11: 6; 29/11: 13; 30/11: 8) — Shopify telt 94 herberekende pre-orders op 9/11 en 44 omgezette FurVac-pre-orders van €0 op 18/11; betaalkosten 2,5% van total_sales, ads_google = laatste TrueProfit-stand (kaartexport nov ontbreekt), trueprofit_netto leeg. SKU-rijen nov zonder de €0-omzettingen van 18/11 (anders dubbele kostprijs).",
+ "_bron": "Shopify Analytics, Meta API — opgehaald 06/12/2026: dec t/m 5/12 (enkel Online Store; 106 pre-orderverzendingen van €0 via de Claude Connector niet meegeteld) (ads_google = bank 'Ads Google' dec, betaalkosten 2,5% van total_sales, zonder TrueProfit). nov volledig. Nov zonder TrueProfit (opgezegd, afgelopen 19/11): orders = 153 (TrueProfit t/m 17/11: 67; 18/11 geen betaalde orders; 19/11: 11 betaalde orders + 1 order van €0; 20/11: 8; 21/11: 6; 22/11: 8; 23/11: 8; 24/11: 3; 25/11: 5; 26/11: 5; 27/11: 5; 28/11: 6; 29/11: 13; 30/11: 8) — Shopify telt 94 herberekende pre-orders op 9/11 en 44 omgezette FurVac-pre-orders van €0 op 18/11; betaalkosten 2,5% van total_sales, ads_google = laatste TrueProfit-stand (kaartexport nov ontbreekt), trueprofit_netto leeg. SKU-rijen nov zonder de €0-omzettingen van 18/11 (anders dubbele kostprijs).",
  "maanden": [
   "2025-10",
   "2025-11",
@@ -32,7 +32,7 @@
   134,
   192,
   153,
-  15
+  19
  ],
  "gross_sales": [
   3272.49,
@@ -49,7 +49,7 @@
   15753.29,
   16744.05,
   27046.9,
-  1385.28
+  1862.74
  ],
  "discounts": [
   -248.33,
@@ -66,7 +66,7 @@
   -3732.7,
   -2549.2,
   -14292.82,
-  -102.98
+  -107.1
  ],
  "returns": [
   0,
@@ -83,7 +83,7 @@
   -223.53,
   -944.24,
   -835.56,
-  7.99
+  -2.01
  ],
  "net_sales": [
   3024.16,
@@ -100,7 +100,7 @@
   11797.06,
   13250.61,
   11918.52,
-  1290.29
+  1753.63
  ],
  "shipping": [
   53.65,
@@ -134,7 +134,7 @@
   2489.99,
   2803.57,
   2534.31,
-  263.75
+  363.13
  ],
  "total_sales": [
   3719.31,
@@ -151,7 +151,7 @@
   14346.6,
   16155.91,
   14510.73,
-  1565.62
+  2128.34
  ],
  "ads_meta": [
   4055.56,
@@ -168,7 +168,7 @@
   7406.09,
   7350.54,
   4966.75,
-  744.5
+  956.43
  ],
  "ads_google": [
   134.23,
@@ -202,7 +202,7 @@
   240.57,
   256.77,
   362.77,
-  39.14
+  53.21
  ],
  "trueprofit_netto": [
   -2933.39,
