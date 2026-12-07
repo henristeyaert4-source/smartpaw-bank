@@ -422,5 +422,13 @@
   "bedrag": 75.54,
   "datum": "2026-11-30",
   "yuki_document": "34de0aad-4f69-4dff-9776-16eb1fc4c544"
+ },
+ "271062": {
+  "contact": "Pro-Count",
+  "iban": "BE28068907201520",
+  "ogm": "260101062147",
+  "bedrag": 242.0,
+  "datum": "2026-12-07",
+  "yuki_document": "0973e88b-dc88-46ba-91c6-7ae59f3c71b9"
  }
 }
