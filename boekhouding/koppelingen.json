@@ -661,6 +661,25 @@
     "tot": "2026-12-05"
    },
    "uitleg": "Maandpremie 27/11 – 26/12 (nieuw bedrag €19,05)"
+  },
+  {
+   "soort": "upload",
+   "leverancier": "Gentrepreneur (BE0633.692.189)",
+   "btw": 18.9,
+   "btw_type": "BE21",
+   "btw_nummer": "BE0633692189",
+   "asset_id": "0ca11509b1dcda687d94fd9f310c016f",
+   "bestand": "2026-11-24_Gentrepreneur_F-2026-00030_108.90.pdf",
+   "label": "Gentrepreneur F/2026/00030 – standplaats pop-up Wintercircus 12-13/12",
+   "datum": "2026-11-24",
+   "bedrag": -108.9,
+   "match": {
+    "tegenpartij": "GENTREPRENEUR",
+    "bedrag": -108.9,
+    "van": "2026-12-01",
+    "tot": "2027-01-15"
+   },
+   "uitleg": "Standgeld markt (2 dagen × €45 excl. btw). OGM +++000/0005/31880+++. Komt wellicht ook via Peppol in Yuki: zelfde factuur, niet opnieuw opladen."
   }
  ],
  "kaart-2103-2026-10-23-FACEBK *CNGZB8S7A4--621.34": {
