@@ -14,6 +14,20 @@
   "bedrag_eur": 312.47
  },
  {
+  "id": "ponto-2ab36b08-8a1a-4c7b-b5ca-ca1f61aa2d49",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-06",
+  "bedrag": -45.58,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "Reprobel SC BE1050 Bruxelles Betaling met KBC-Debetkaart Business via Bancontact 07-12-2026 om 16.53 uur 5559 20XX XXXX 6564 STEYAERT HENRI",
+  "soort": "PMNT-CCRD-POSD",
+  "categorie": "Te bekijken",
+  "bedrag_eur": -45.58
+ },
+ {
   "id": "ponto-3c898033-292e-4099-acfb-62fa9ad521b2",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",

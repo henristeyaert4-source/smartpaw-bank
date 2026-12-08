@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 50,
   "te boeken": 15,
-  "factuur ontbreekt": 3
+  "factuur ontbreekt": 4
  },
  "bedrag": {
   "in Yuki": 36920.67,
   "te boeken": 7590.83,
-  "factuur ontbreekt": 192.29
+  "factuur ontbreekt": 237.87
  },
  "per_rekening": [
   {
@@ -81,6 +81,13 @@
    "naam": "Aankopen van hulpstoffen",
    "aantal": 1,
    "maatstaf": 59.18,
+   "btw": 0.0
+  },
+  {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 1,
+   "maatstaf": 45.58,
    "btw": 0.0
   },
   {
@@ -422,6 +429,32 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-11-06)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "ponto-2ab36b08-8a1a-4c7b-b5ca-ca1f61aa2d49",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-06",
+   "betaald_op": "2026-12-06",
+   "leverancier": "Reprobel SC BE1050 Bruxelles Betaling met KBC-Debe",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Reprobel SC BE1050 Bruxelles Betaling met KBC-Debetkaart Business via ",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 45.58,
+   "maatstaf": 45.58,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
   },
   {
    "id": "ponto-09c168f3-cf46-43fd-a299-aa18dcb613df",
@@ -1880,7 +1913,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-07",
+ "yuki_opgehaald": "2026-12-08",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-07"
+ "bijgewerkt": "2026-12-08"
 }
