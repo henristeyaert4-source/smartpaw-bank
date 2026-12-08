@@ -1,0 +1,284 @@
+{
+ "_bron": "Widem Logistics 'Transport 2026' DPD-tarieven (foto 12/08/2026, doorgestuurd 08/12/2026). Excl. btw, excl. brandstoftoeslag en andere DPD-toeslagen (afgelegen zones, piek, zwaar). Ophaling: +€10 admin per order. Klein = max 3 kg, L+2H+2B ≤111 cm, lengte ≤50 cm. Volume- of echt gewicht, het hoogste (L×B×H/5000).",
+ "tarieven": [
+  {
+   "land": "AT",
+   "naam": "Oostenrijk",
+   "thuis_klein_3kg": 9.83,
+   "thuis_groot_20kg": 12.94,
+   "afhaalpunt_20kg": 14.08,
+   "retour_via_shop": 8.07,
+   "ophaling": 23.18
+  },
+  {
+   "land": "BA",
+   "naam": "Bosnië en Herzegovina",
+   "thuis_klein_3kg": 24.63,
+   "thuis_groot_20kg": 27.84,
+   "afhaalpunt_20kg": 27.53,
+   "retour_via_shop": null,
+   "ophaling": null
+  },
+  {
+   "land": "BE",
+   "naam": "België",
+   "thuis_klein_3kg": 5.59,
+   "thuis_groot_20kg": 5.8,
+   "afhaalpunt_20kg": 6.0,
+   "retour_via_shop": 4.66,
+   "ophaling": 12.63
+  },
+  {
+   "land": "BG",
+   "naam": "Bulgarije",
+   "thuis_klein_3kg": 15.01,
+   "thuis_groot_20kg": 21.74,
+   "afhaalpunt_20kg": 21.42,
+   "retour_via_shop": null,
+   "ophaling": 44.92
+  },
+  {
+   "land": "CH",
+   "naam": "Zwitserland",
+   "thuis_klein_3kg": 12.94,
+   "thuis_groot_20kg": 16.56,
+   "afhaalpunt_20kg": 16.25,
+   "retour_via_shop": 10.35,
+   "ophaling": 25.88
+  },
+  {
+   "land": "CZ",
+   "naam": "Tsjechië",
+   "thuis_klein_3kg": 9.83,
+   "thuis_groot_20kg": 13.25,
+   "afhaalpunt_20kg": 13.14,
+   "retour_via_shop": 8.9,
+   "ophaling": 30.95
+  },
+  {
+   "land": "DE",
+   "naam": "Duitsland",
+   "thuis_klein_3kg": 7.56,
+   "thuis_groot_20kg": 8.18,
+   "afhaalpunt_20kg": 8.59,
+   "retour_via_shop": 6.93,
+   "ophaling": 13.97
+  },
+  {
+   "land": "DK",
+   "naam": "Denemarken",
+   "thuis_klein_3kg": 10.25,
+   "thuis_groot_20kg": 11.18,
+   "afhaalpunt_20kg": 13.97,
+   "retour_via_shop": 9.72,
+   "ophaling": 18.53
+  },
+  {
+   "land": "EE",
+   "naam": "Estland",
+   "thuis_klein_3kg": 16.56,
+   "thuis_groot_20kg": 17.6,
+   "afhaalpunt_20kg": 24.74,
+   "retour_via_shop": 12.01,
+   "ophaling": 35.5
+  },
+  {
+   "land": "ES",
+   "naam": "Spanje",
+   "thuis_klein_3kg": 11.9,
+   "thuis_groot_20kg": 14.7,
+   "afhaalpunt_20kg": 20.39,
+   "retour_via_shop": 11.39,
+   "ophaling": 37.57
+  },
+  {
+   "land": "FI",
+   "naam": "Finland",
+   "thuis_klein_3kg": 18.11,
+   "thuis_groot_20kg": 23.81,
+   "afhaalpunt_20kg": 23.7,
+   "retour_via_shop": 16.77,
+   "ophaling": 28.26
+  },
+  {
+   "land": "FR",
+   "naam": "Frankrijk",
+   "thuis_klein_3kg": 10.25,
+   "thuis_groot_20kg": 12.01,
+   "afhaalpunt_20kg": 11.39,
+   "retour_via_shop": 9.11,
+   "ophaling": 18.53
+  },
+  {
+   "land": "GB",
+   "naam": "Verenigd Koninkrijk",
+   "thuis_klein_3kg": 18.63,
+   "thuis_groot_20kg": 24.84,
+   "afhaalpunt_20kg": 23.81,
+   "retour_via_shop": 17.6,
+   "ophaling": 22.56
+  },
+  {
+   "land": "GR",
+   "naam": "Griekenland",
+   "thuis_klein_3kg": 21.01,
+   "thuis_groot_20kg": 23.81,
+   "afhaalpunt_20kg": 23.08,
+   "retour_via_shop": null,
+   "ophaling": null
+  },
+  {
+   "land": "HR",
+   "naam": "Kroatië",
+   "thuis_klein_3kg": 11.9,
+   "thuis_groot_20kg": 20.7,
+   "afhaalpunt_20kg": 20.7,
+   "retour_via_shop": 10.25,
+   "ophaling": 44.92
+  },
+  {
+   "land": "HU",
+   "naam": "Hongarije",
+   "thuis_klein_3kg": 11.9,
+   "thuis_groot_20kg": 13.46,
+   "afhaalpunt_20kg": 13.14,
+   "retour_via_shop": 9.52,
+   "ophaling": 30.95
+  },
+  {
+   "land": "IE",
+   "naam": "Ierland",
+   "thuis_klein_3kg": 11.8,
+   "thuis_groot_20kg": 16.56,
+   "afhaalpunt_20kg": 17.6,
+   "retour_via_shop": 10.87,
+   "ophaling": 28.57
+  },
+  {
+   "land": "IS",
+   "naam": "IJsland",
+   "thuis_klein_3kg": 42.02,
+   "thuis_groot_20kg": 55.79,
+   "afhaalpunt_20kg": 55.48,
+   "retour_via_shop": null,
+   "ophaling": null
+  },
+  {
+   "land": "IT",
+   "naam": "Italië",
+   "thuis_klein_3kg": 10.25,
+   "thuis_groot_20kg": 18.63,
+   "afhaalpunt_20kg": 19.67,
+   "retour_via_shop": 11.28,
+   "ophaling": 30.02
+  },
+  {
+   "land": "LT",
+   "naam": "Litouwen",
+   "thuis_klein_3kg": 11.07,
+   "thuis_groot_20kg": 14.9,
+   "afhaalpunt_20kg": 14.49,
+   "retour_via_shop": 9.63,
+   "ophaling": 35.5
+  },
+  {
+   "land": "LU",
+   "naam": "Luxemburg",
+   "thuis_klein_3kg": 6.73,
+   "thuis_groot_20kg": 7.76,
+   "afhaalpunt_20kg": 7.56,
+   "retour_via_shop": 6.73,
+   "ophaling": 14.8
+  },
+  {
+   "land": "LV",
+   "naam": "Letland",
+   "thuis_klein_3kg": 16.56,
+   "thuis_groot_20kg": 19.67,
+   "afhaalpunt_20kg": 17.6,
+   "retour_via_shop": 10.87,
+   "ophaling": 35.5
+  },
+  {
+   "land": "NL",
+   "naam": "Nederland",
+   "thuis_klein_3kg": 6.73,
+   "thuis_groot_20kg": 7.76,
+   "afhaalpunt_20kg": 7.56,
+   "retour_via_shop": 6.73,
+   "ophaling": 13.97
+  },
+  {
+   "land": "NO",
+   "naam": "Noorwegen",
+   "thuis_klein_3kg": 20.8,
+   "thuis_groot_20kg": 30.02,
+   "afhaalpunt_20kg": 24.32,
+   "retour_via_shop": 23.39,
+   "ophaling": null
+  },
+  {
+   "land": "PL",
+   "naam": "Polen",
+   "thuis_klein_3kg": 9.83,
+   "thuis_groot_20kg": 13.25,
+   "afhaalpunt_20kg": 13.14,
+   "retour_via_shop": 8.07,
+   "ophaling": 30.95
+  },
+  {
+   "land": "PT",
+   "naam": "Portugal",
+   "thuis_klein_3kg": 11.9,
+   "thuis_groot_20kg": 14.9,
+   "afhaalpunt_20kg": 15.53,
+   "retour_via_shop": 11.8,
+   "ophaling": 38.71
+  },
+  {
+   "land": "RO",
+   "naam": "Roemenië",
+   "thuis_klein_3kg": 14.39,
+   "thuis_groot_20kg": 25.25,
+   "afhaalpunt_20kg": 24.94,
+   "retour_via_shop": null,
+   "ophaling": 50.92
+  },
+  {
+   "land": "RS",
+   "naam": "Servië",
+   "thuis_klein_3kg": 24.94,
+   "thuis_groot_20kg": 29.08,
+   "afhaalpunt_20kg": 28.77,
+   "retour_via_shop": null,
+   "ophaling": 50.92
+  },
+  {
+   "land": "SE",
+   "naam": "Zweden",
+   "thuis_klein_3kg": 13.77,
+   "thuis_groot_20kg": 15.63,
+   "afhaalpunt_20kg": 15.32,
+   "retour_via_shop": 11.39,
+   "ophaling": 21.63
+  },
+  {
+   "land": "SI",
+   "naam": "Slovenië",
+   "thuis_klein_3kg": 11.9,
+   "thuis_groot_20kg": 13.46,
+   "afhaalpunt_20kg": 13.46,
+   "retour_via_shop": 8.8,
+   "ophaling": 30.95
+  },
+  {
+   "land": "SK",
+   "naam": "Slowakije",
+   "thuis_klein_3kg": 11.9,
+   "thuis_groot_20kg": 13.46,
+   "afhaalpunt_20kg": 13.46,
+   "retour_via_shop": 8.59,
+   "ophaling": 30.95
+  }
+ ]
+}
