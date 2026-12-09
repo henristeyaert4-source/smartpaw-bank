@@ -1,6 +1,6 @@
 {
  "fouten": [],
- "opgehaald": "2026-12-08",
+ "opgehaald": "2026-12-09",
  "crediteuren": [
   {
    "id": "4d9b547c-7975-4294-9410-22fa5fec7d58",
@@ -102,17 +102,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "11aaea71-1be7-497f-a7fe-6ea49add087f",
-   "datum": "2026-08-31",
-   "vervaldag": "",
-   "contact": "KBC Bank",
-   "omschrijving": "Factuur van KBC Bank, Bankkosten",
-   "referentie": "2602870191",
-   "open": 0.61,
-   "origineel": 0.61,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "ade34d62-5b3d-464a-bb44-726603f54e59",
    "datum": "2026-08-31",
    "vervaldag": "2026-09-30",
@@ -121,6 +110,17 @@
    "referentie": "268559657",
    "open": 6.78,
    "origineel": 6.78,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "11aaea71-1be7-497f-a7fe-6ea49add087f",
+   "datum": "2026-08-31",
+   "vervaldag": "",
+   "contact": "KBC Bank",
+   "omschrijving": "Factuur van KBC Bank, Bankkosten",
+   "referentie": "2602870191",
+   "open": 0.61,
+   "origineel": 0.61,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -311,6 +311,17 @@
    "betaalwijze": "Overschrijving"
   },
   {
+   "id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
+   "datum": "2026-11-30",
+   "vervaldag": "2026-12-30",
+   "contact": "Bpost",
+   "omschrijving": "Factuur van Bpost, Portkosten",
+   "referentie": "267024380",
+   "open": 75.54,
+   "origineel": 75.54,
+   "betaalwijze": "Overschrijving"
+  },
+  {
    "id": "37e9be59-175d-492d-8f94-a22fe5b487d2",
    "datum": "2026-11-30",
    "vervaldag": "2026-12-30",
@@ -330,17 +341,6 @@
    "referentie": "2603993296",
    "open": 1.22,
    "origineel": 1.22,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
-   "datum": "2026-11-30",
-   "vervaldag": "2026-12-30",
-   "contact": "Bpost",
-   "omschrijving": "Factuur van Bpost, Portkosten",
-   "referentie": "267024380",
-   "open": 75.54,
-   "origineel": 75.54,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -374,6 +374,17 @@
    "referentie": "271062",
    "open": 242.0,
    "origineel": 242.0,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "bae681ec-0301-41bb-80a8-632dcffcd425",
+   "datum": "2026-12-07",
+   "vervaldag": "2027-01-06",
+   "contact": "Widem Logistics",
+   "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
+   "referentie": "26711098",
+   "open": -61.63,
+   "origineel": -61.63,
    "betaalwijze": "Overschrijving"
   }
  ],
@@ -3706,6 +3717,13 @@
    "omschrijving": "Factuur van Pro-Count, Erelonen boekhouders en accountants",
    "bedrag": -242.0,
    "contact": "Pro-Count"
+  },
+  {
+   "id": "bae681ec-0301-41bb-80a8-632dcffcd425",
+   "datum": "2026-12-07",
+   "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
+   "bedrag": 61.63,
+   "contact": "Widem Logistics"
   }
  ],
  "leveranciers_van": "2026-04-01",

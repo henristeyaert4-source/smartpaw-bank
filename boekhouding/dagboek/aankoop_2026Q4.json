@@ -4,12 +4,12 @@
  "tot": "2026-12-31",
  "telling": {
   "in Yuki": 50,
-  "te boeken": 15,
+  "te boeken": 16,
   "factuur ontbreekt": 4
  },
  "bedrag": {
   "in Yuki": 36920.67,
-  "te boeken": 7590.83,
+  "te boeken": 7699.73,
   "factuur ontbreekt": 237.87
  },
  "per_rekening": [
@@ -77,17 +77,17 @@
    "btw": 30.19
   },
   {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 2,
+   "maatstaf": 154.48,
+   "btw": 0.0
+  },
+  {
    "rekening": "601000",
    "naam": "Aankopen van hulpstoffen",
    "aantal": 1,
    "maatstaf": 59.18,
-   "btw": 0.0
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 1,
-   "maatstaf": 45.58,
    "btw": 0.0
   },
   {
@@ -134,33 +134,6 @@
    "onbetaald": true
   },
   {
-   "id": "yuki-ac239ce1-cb0e-460f-9012-73439241f7e9",
-   "status": "in Yuki",
-   "yuki_id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
-   "factuurdatum": "2026-11-30",
-   "betaald_op": "",
-   "leverancier": "Bpost",
-   "btw_nummer": "",
-   "factuurnummer": "267024380",
-   "document": "",
-   "asset_id": null,
-   "omschrijving": "Factuur van Bpost, Portkosten",
-   "rekening": "611030",
-   "rekening_naam": "PORTKOSTEN",
-   "rekening_bron": "Yuki: bpost = PORTKOSTEN",
-   "btw_code": "BE21",
-   "btw_uitleg": "Yuki: 21%",
-   "roosters": "82 · 59",
-   "incl": 75.54,
-   "maatstaf": 62.43,
-   "btw": 13.11,
-   "verlegde_btw": 0.0,
-   "betaald_via": "",
-   "betaald_via_naam": "nog te betalen (vervalt 2026-12-30)",
-   "nakijken": false,
-   "onbetaald": true
-  },
-  {
    "id": "yuki-37e9be59-175d-492d-8f94-a22fe5b487d2",
    "status": "in Yuki",
    "yuki_id": "37e9be59-175d-492d-8f94-a22fe5b487d2",
@@ -181,6 +154,33 @@
    "incl": 3312.98,
    "maatstaf": 2738.0,
    "btw": 574.98,
+   "verlegde_btw": 0.0,
+   "betaald_via": "",
+   "betaald_via_naam": "nog te betalen (vervalt 2026-12-30)",
+   "nakijken": false,
+   "onbetaald": true
+  },
+  {
+   "id": "yuki-ac239ce1-cb0e-460f-9012-73439241f7e9",
+   "status": "in Yuki",
+   "yuki_id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
+   "factuurdatum": "2026-11-30",
+   "betaald_op": "",
+   "leverancier": "Bpost",
+   "btw_nummer": "",
+   "factuurnummer": "267024380",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Factuur van Bpost, Portkosten",
+   "rekening": "611030",
+   "rekening_naam": "PORTKOSTEN",
+   "rekening_bron": "Yuki: bpost = PORTKOSTEN",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 75.54,
+   "maatstaf": 62.43,
+   "btw": 13.11,
    "verlegde_btw": 0.0,
    "betaald_via": "",
    "betaald_via_naam": "nog te betalen (vervalt 2026-12-30)",
@@ -429,6 +429,32 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-11-06)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "ponto-60931dbd-0598-4dbb-9021-178bfa26c537",
+   "status": "te boeken",
+   "yuki_id": null,
+   "factuurdatum": "2026-11-24",
+   "betaald_op": "2026-12-07",
+   "leverancier": "Gentrepreneur (BE0633.692.189)",
+   "btw_nummer": "BE0633692189",
+   "factuurnummer": "2026/00030",
+   "document": "2026-11-24_Gentrepreneur_F-2026-00030_108.90.pdf",
+   "asset_id": "0ca11509b1dcda687d94fd9f310c016f",
+   "omschrijving": "Standgeld markt (2 dagen × €45 excl. btw). OGM +++000/0005/31880+++. Komt wellicht ook via Peppol in Yuki: zelfde factuu",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 108.9,
+   "maatstaf": 108.9,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
   },
   {
    "id": "ponto-2ab36b08-8a1a-4c7b-b5ca-ca1f61aa2d49",
@@ -1913,7 +1939,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-08",
+ "yuki_opgehaald": "2026-12-09",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-08"
+ "bijgewerkt": "2026-12-09"
 }

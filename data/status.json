@@ -1,14 +1,14 @@
 {
- "opgehaald": "2026-12-08T14:15:36+00:00",
- "vanaf": "2026-11-28",
- "nieuwe_verrichtingen": 4,
+ "opgehaald": "2026-12-09T04:55:56+00:00",
+ "vanaf": "2026-12-04",
+ "nieuwe_verrichtingen": 1,
  "saldi": [
   {
    "bron": "KBC (Ponto)",
    "rekening": "SMARTPAW VOF",
    "iban": "BE84731070760259",
-   "saldo": -200.02,
-   "beschikbaar": -200.02,
+   "saldo": -308.92,
+   "beschikbaar": -308.92,
    "munt": "EUR",
    "bijgewerkt_bank": null
   },
@@ -45,14 +45,14 @@
    "rekening": "PayPal",
    "saldo": 86.91,
    "munt": "EUR",
-   "bijgewerkt_bank": "2026-12-08T11:59:59Z"
+   "bijgewerkt_bank": "2026-12-09T02:59:59Z"
   },
   {
    "bron": "PayPal",
    "rekening": "PayPal",
    "saldo": 0.0,
    "munt": "USD",
-   "bijgewerkt_bank": "2026-12-08T11:59:59Z"
+   "bijgewerkt_bank": "2026-12-09T02:59:59Z"
   }
  ],
  "fouten": []

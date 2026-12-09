@@ -45,6 +45,20 @@
   "bedrag_eur": -35.0
  },
  {
+  "id": "ponto-60931dbd-0598-4dbb-9021-178bfa26c537",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-07",
+  "bedrag": -108.9,
+  "munt": "EUR",
+  "tegenpartij": "Gentrepreneur",
+  "tegenrekening": "BE06068930278022",
+  "mededeling": "000000531880",
+  "soort": "PMNT-IRCT-ESCT",
+  "categorie": "Te bekijken",
+  "bedrag_eur": -108.9
+ },
+ {
   "id": "ponto-439965e1-c8c4-4a42-ae94-e024606c98dd",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
