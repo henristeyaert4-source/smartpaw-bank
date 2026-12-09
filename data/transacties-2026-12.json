@@ -39,6 +39,30 @@
   "status": "completed"
  },
  {
+  "id": "ponto-b9281f19-98dc-4f2e-ab76-de960d4eb1a6",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-08",
+  "bedrag": -64.26,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Bancontact 09-12-2026 om 09.55 uur 5559 20XX XXXX 6564 STEYAERT HENRI Info van de handelaar: 331889001191 by Multisafepay",
+  "soort": "PMNT-CCRD-POSD"
+ },
+ {
+  "id": "ponto-2bc09a85-c0e0-47b8-8d08-52983355f3b8",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-08",
+  "bedrag": 217.15,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
   "id": "ponto-60931dbd-0598-4dbb-9021-178bfa26c537",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",

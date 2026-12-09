@@ -232,10 +232,10 @@
   {
    "maand": "2026-12",
    "Bankkosten": -35.0,
+   "Verzending & retours (overig)": -72.36,
+   "Omzet webshop (Shopify)": 5114.75,
    "Markten & events": -108.9,
-   "Omzet webshop (Shopify)": 4897.6,
    "Administratie & lidmaatschappen": -45.58,
-   "Verzending & retours (overig)": -8.1,
    "Software & abonnementen": -94.05,
    "Marketing & content": -1905.0
   }
@@ -334,5 +334,5 @@
    "mededeling": "7CATS2026111102"
   }
  ],
- "bijgewerkt": "2026-12-09T04:57:19+00:00"
+ "bijgewerkt": "2026-12-09T16:29:41+00:00"
 }
