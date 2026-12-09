@@ -77,10 +77,10 @@
    "btw": 30.19
   },
   {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 2,
-   "maatstaf": 154.48,
+   "rekening": "616620",
+   "naam": "Beurzen en tentoonstellingen",
+   "aantal": 1,
+   "maatstaf": 108.9,
    "btw": 0.0
   },
   {
@@ -88,6 +88,13 @@
    "naam": "Aankopen van hulpstoffen",
    "aantal": 1,
    "maatstaf": 59.18,
+   "btw": 0.0
+  },
+  {
+   "rekening": "616650",
+   "naam": "Contributies en abonnementen",
+   "aantal": 1,
+   "maatstaf": 45.58,
    "btw": 0.0
   },
   {
@@ -442,8 +449,8 @@
    "document": "2026-11-24_Gentrepreneur_F-2026-00030_108.90.pdf",
    "asset_id": "0ca11509b1dcda687d94fd9f310c016f",
    "omschrijving": "Standgeld markt (2 dagen × €45 excl. btw). OGM +++000/0005/31880+++. Komt wellicht ook via Peppol in Yuki: zelfde factuu",
-   "rekening": null,
-   "rekening_naam": "?",
+   "rekening": "616620",
+   "rekening_naam": "Beurzen en tentoonstellingen",
    "rekening_bron": "volgens platformcategorie",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",
@@ -468,8 +475,8 @@
    "document": "",
    "asset_id": null,
    "omschrijving": "Reprobel SC BE1050 Bruxelles Betaling met KBC-Debetkaart Business via ",
-   "rekening": null,
-   "rekening_naam": "?",
+   "rekening": "616650",
+   "rekening_naam": "Contributies en abonnementen",
    "rekening_bron": "volgens platformcategorie",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",

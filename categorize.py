@@ -50,8 +50,8 @@ REGELS = [
     (r"KBC VERZEKERINGEN", "Verzekering"),
     (r"ACERTA", "Sociale bijdragen vennoten"),
     (r"HENRI STEYAERT", "Terugbetaling kosten aan Henri"),
-    (r"GS1|PEVA|POM-OOSTV", "Administratie & lidmaatschappen"),
-    (r"AMBULANTE ZELFSTANDIGEN", "Markten & events"),
+    (r"GS1|PEVA|POM-OOSTV|REPROBEL", "Administratie & lidmaatschappen"),
+    (r"AMBULANTE ZELFSTANDIGEN|GENTREPRENEUR", "Markten & events"),
     (r"COOLBLUE|ACTION|SD WORKWEAR|PLUS GENT|ALBERT HEIJN|Q WASH", "Materiaal"),
     (r"HADDOK|SANTIBAL|YAKI|BORZE|CHARLATAN|NENUPHAR|BOOKING|PARKING|PAY\*PATRON|BANCONTACT PAYCONIQ", "Representatie & reizen"),
 ]

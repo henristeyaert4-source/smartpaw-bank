@@ -1,16 +1,16 @@
 {
- "_bron": "Shopify Analytics, opgehaald 08/12/2026, 1/10 t/m 7/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway). '(geen land ingevuld)' = vooral kassaverkopen (Point of Sale, 6/12) en €0-pre-orderverzendingen.",
+ "_bron": "Shopify Analytics, opgehaald 09/12/2026, 1/10 t/m 8/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway). '(geen land ingevuld)' = vooral kassaverkopen (Point of Sale, 6/12) en €0-pre-orderverzendingen.",
  "per_land": [
   {
    "land": "België",
-   "orders": 364,
-   "bruto": 34907.72,
-   "korting": -7028.16,
+   "orders": 368,
+   "bruto": 35352.92,
+   "korting": -7036.42,
    "retours": -1196.11,
-   "netto": 26683.45,
+   "netto": 27120.39,
    "verzending": 150.54,
-   "btw": 5618.01,
-   "totaal": 32452.0
+   "btw": 5709.77,
+   "totaal": 32980.7
   },
   {
    "land": "(geen land ingevuld)",
@@ -49,9 +49,9 @@
  "per_betaalwijze": [
   {
    "betaalwijze": "Shopify Payments (kaart, Bancontact, Klarna, …)",
-   "bruto": 36705.75,
+   "bruto": 37234.45,
    "terugbetaald": -1563.44,
-   "netto": 35142.31
+   "netto": 35671.01
   },
   {
    "betaalwijze": "Contant (kassa)",
@@ -70,7 +70,7 @@
   "2026-10": 256.77,
   "2026-11": 362.77,
   "_bron": "TrueProfit transactionFees (okt volledig); nov en dec 2,5% van total_sales (TrueProfit opgezegd)",
-  "2026-12": 118.78
+  "2026-12": 132.0
  },
  "oss_eu_b2c": {
   "_uitleg": "Netto verkoop excl. btw aan klanten in andere EU-landen (Shopify, factuurland). bol.com niet inbegrepen (land per bestelling onbekend).",
@@ -93,7 +93,7 @@
    "11": 380.75,
    "12": 81.29
   },
-  "2026 (t/m 7/12)": {
+  "2026 (t/m 8/12)": {
    "Nederland": 6675.55,
    "Frankrijk": 13.08,
    "Luxemburg": 117.54,

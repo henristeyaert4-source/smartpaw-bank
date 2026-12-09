@@ -232,8 +232,9 @@
   {
    "maand": "2026-12",
    "Bankkosten": -35.0,
-   "Te bekijken": -154.48,
+   "Markten & events": -108.9,
    "Omzet webshop (Shopify)": 4897.6,
+   "Administratie & lidmaatschappen": -45.58,
    "Verzending & retours (overig)": -8.1,
    "Software & abonnementen": -94.05,
    "Marketing & content": -1905.0
@@ -331,21 +332,7 @@
    "bedrag": -47.24,
    "tegenpartij": "",
    "mededeling": "7CATS2026111102"
-  },
-  {
-   "datum": "2026-12-07",
-   "bron": "KBC",
-   "bedrag": -108.9,
-   "tegenpartij": "Gentrepreneur",
-   "mededeling": "000000531880"
-  },
-  {
-   "datum": "2026-12-06",
-   "bron": "KBC",
-   "bedrag": -45.58,
-   "tegenpartij": "",
-   "mededeling": "Reprobel SC BE1050 Bruxelles Betaling met KBC-Debetkaart Business via Bancontact 07-12-2026 om 16.53 uur 5559 20XX XXXX 6564 STEYAERT HENRI"
   }
  ],
- "bijgewerkt": "2026-12-09T04:56:03+00:00"
+ "bijgewerkt": "2026-12-09T04:57:19+00:00"
 }
