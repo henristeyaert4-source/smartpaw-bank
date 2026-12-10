@@ -1,6 +1,6 @@
 {
  "fouten": [],
- "opgehaald": "2026-12-09",
+ "opgehaald": "2026-12-10",
  "crediteuren": [
   {
    "id": "4d9b547c-7975-4294-9410-22fa5fec7d58",
@@ -808,17 +808,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "fb7ab88c-ba32-430c-98a8-99d9e896107a",
-   "datum": "2026-09-30",
-   "vervaldag": "",
-   "contact": "Particulier",
-   "omschrijving": "Factuur voor Particulier",
-   "referentie": "2352 - Jan Hus",
-   "open": 98.35,
-   "origineel": 98.35,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "20666b11-bcfd-43aa-936c-d10167cbe85a",
    "datum": "2026-09-30",
    "vervaldag": "",
@@ -830,14 +819,25 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "5bd5b10d-e94d-436c-ad83-ad678bc22d69",
+   "id": "fb7ab88c-ba32-430c-98a8-99d9e896107a",
    "datum": "2026-09-30",
    "vervaldag": "",
-   "contact": "part",
-   "omschrijving": "Factuur 1773 - Stefanie Bourguinon 05/06",
+   "contact": "Particulier",
+   "omschrijving": "Factuur voor Particulier",
+   "referentie": "2352 - Jan Hus",
+   "open": 98.35,
+   "origineel": 98.35,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "e57d76fb-abc3-4e0a-8f0e-415cec190c59",
+   "datum": "2026-09-30",
+   "vervaldag": "",
+   "contact": "Eric Soetens",
+   "omschrijving": "Factuur 1519 - refund geboekt, factuur niet - Eric soetens",
    "referentie": "",
-   "open": -109.14,
-   "origineel": -109.14,
+   "open": -39.95,
+   "origineel": -39.95,
    "betaalwijze": ""
   },
   {
@@ -852,14 +852,14 @@
    "betaalwijze": ""
   },
   {
-   "id": "e57d76fb-abc3-4e0a-8f0e-415cec190c59",
+   "id": "5bd5b10d-e94d-436c-ad83-ad678bc22d69",
    "datum": "2026-09-30",
    "vervaldag": "",
-   "contact": "Eric Soetens",
-   "omschrijving": "Factuur 1519 - refund geboekt, factuur niet - Eric soetens",
+   "contact": "part",
+   "omschrijving": "Factuur 1773 - Stefanie Bourguinon 05/06",
    "referentie": "",
-   "open": -39.95,
-   "origineel": -39.95,
+   "open": -109.14,
+   "origineel": -109.14,
    "betaalwijze": ""
   },
   {
@@ -874,6 +874,17 @@
    "betaalwijze": ""
   },
   {
+   "id": "b2f1fbe5-6410-4a4d-95f6-6b7957132ffd",
+   "datum": "2026-10-29",
+   "vervaldag": "2026-11-12",
+   "contact": "Noortje Fory",
+   "omschrijving": "Bestelling 2519",
+   "referentie": "2519",
+   "open": 32.5,
+   "origineel": 32.5,
+   "betaalwijze": "Overschrijving"
+  },
+  {
    "id": "941974a6-9bf6-47c2-837c-cf46073af0c4",
    "datum": "2026-10-29",
    "vervaldag": "2026-11-12",
@@ -885,14 +896,14 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "b2f1fbe5-6410-4a4d-95f6-6b7957132ffd",
+   "id": "918b629e-48a4-4ddd-8612-dff9fab73d09",
    "datum": "2026-10-29",
    "vervaldag": "2026-11-12",
-   "contact": "Noortje Fory",
-   "omschrijving": "Bestelling 2519",
-   "referentie": "2519",
-   "open": 32.5,
-   "origineel": 32.5,
+   "contact": "Hilde Lambrighs",
+   "omschrijving": "Bestelling 2520",
+   "referentie": "2520",
+   "open": 98.35,
+   "origineel": 98.35,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -918,14 +929,14 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "918b629e-48a4-4ddd-8612-dff9fab73d09",
-   "datum": "2026-10-29",
-   "vervaldag": "2026-11-12",
-   "contact": "Hilde Lambrighs",
-   "omschrijving": "Bestelling 2520",
-   "referentie": "2520",
-   "open": 98.35,
-   "origineel": 98.35,
+   "id": "de61b06f-a28f-4c92-a5cf-50c619ae2244",
+   "datum": "2026-10-30",
+   "vervaldag": "2026-11-13",
+   "contact": "Marchand bv",
+   "omschrijving": "Bestelling 2523",
+   "referentie": "2523",
+   "open": 104.76,
+   "origineel": 104.76,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -937,17 +948,6 @@
    "referentie": "2529",
    "open": 83.62,
    "origineel": 83.62,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "de61b06f-a28f-4c92-a5cf-50c619ae2244",
-   "datum": "2026-10-30",
-   "vervaldag": "2026-11-13",
-   "contact": "Marchand bv",
-   "omschrijving": "Bestelling 2523",
-   "referentie": "2523",
-   "open": 104.76,
-   "origineel": 104.76,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -970,6 +970,17 @@
    "referentie": "2530",
    "open": 36.33,
    "origineel": 36.33,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "de6dc360-aaea-466e-bc20-4707754bbd8e",
+   "datum": "2026-10-30",
+   "vervaldag": "2026-11-13",
+   "contact": "Bart Kalenga",
+   "omschrijving": "Bestelling 2525",
+   "referentie": "2525",
+   "open": 83.62,
+   "origineel": 83.62,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -1003,28 +1014,6 @@
    "referentie": "2526",
    "open": 83.62,
    "origineel": 83.62,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "de6dc360-aaea-466e-bc20-4707754bbd8e",
-   "datum": "2026-10-30",
-   "vervaldag": "2026-11-13",
-   "contact": "Bart Kalenga",
-   "omschrijving": "Bestelling 2525",
-   "referentie": "2525",
-   "open": 83.62,
-   "origineel": 83.62,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "f5af1e13-f4b9-4287-adf5-85af755ee54e",
-   "datum": "2026-10-31",
-   "vervaldag": "2026-11-14",
-   "contact": "Jasper Verrelst",
-   "omschrijving": "Bestelling 2539",
-   "referentie": "2539",
-   "open": 67.15,
-   "origineel": 67.15,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -1089,6 +1078,17 @@
    "contact": "Heidi Selleslagh",
    "omschrijving": "Bestelling 2537",
    "referentie": "2537",
+   "open": 67.15,
+   "origineel": 67.15,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "f5af1e13-f4b9-4287-adf5-85af755ee54e",
+   "datum": "2026-10-31",
+   "vervaldag": "2026-11-14",
+   "contact": "Jasper Verrelst",
+   "omschrijving": "Bestelling 2539",
+   "referentie": "2539",
    "open": 67.15,
    "origineel": 67.15,
    "betaalwijze": "Overschrijving"
