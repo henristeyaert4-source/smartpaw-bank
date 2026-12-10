@@ -4,13 +4,13 @@
  "tot": "2026-12-31",
  "telling": {
   "in Yuki": 50,
-  "te boeken": 16,
-  "factuur ontbreekt": 5
+  "te boeken": 17,
+  "factuur ontbreekt": 4
  },
  "bedrag": {
   "in Yuki": 36920.67,
-  "te boeken": 7699.73,
-  "factuur ontbreekt": 302.13
+  "te boeken": 7763.99,
+  "factuur ontbreekt": 237.87
  },
  "per_rekening": [
   {
@@ -73,8 +73,8 @@
    "rekening": "611030",
    "naam": "PORTKOSTEN",
    "aantal": 14,
-   "maatstaf": 212.85,
-   "btw": 41.34
+   "maatstaf": 212.84,
+   "btw": 41.35
   },
   {
    "rekening": "616620",
@@ -439,14 +439,14 @@
   },
   {
    "id": "ponto-b9281f19-98dc-4f2e-ab76-de960d4eb1a6",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
-   "factuurdatum": "2026-12-08",
+   "factuurdatum": "2026-12-09",
    "betaald_op": "2026-12-08",
-   "leverancier": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetka",
+   "leverancier": "bpost",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "13241125",
+   "document": "bpost-bestelling 13241125 (09/12) – 6 verzendetiketten",
    "asset_id": null,
    "omschrijving": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Ban",
    "rekening": "611030",
@@ -456,8 +456,8 @@
    "btw_uitleg": "Yuki: 21%",
    "roosters": "82 · 59",
    "incl": 64.26,
-   "maatstaf": 53.11,
-   "btw": 11.15,
+   "maatstaf": 53.1,
+   "btw": 11.16,
    "verlegde_btw": 0.0,
    "betaald_via": "550000",
    "betaald_via_naam": "KBC zichtrekening",

@@ -874,5 +874,14 @@
   "datum": "2026-12-03",
   "bedrag": -8.1,
   "btw": 0.0
+ },
+ "ponto-b9281f19-98dc-4f2e-ab76-de960d4eb1a6": {
+  "soort": "mail",
+  "label": "bpost-bestelling 13241125 (09/12) – 6 verzendetiketten",
+  "mail": "notify@bpost.be · Bevestiging van je bestelling · 2026-12-09",
+  "leverancier": "bpost",
+  "datum": "2026-12-09",
+  "bedrag": -64.26,
+  "btw": 11.16
  }
 }
