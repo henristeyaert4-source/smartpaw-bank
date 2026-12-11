@@ -668,9 +668,9 @@
   },
   {
    "maand": "2026-12",
-   "orders": 51,
-   "stuks": 220,
-   "omzet_shopify": 5025.79,
+   "orders": 58,
+   "stuks": 239,
+   "omzet_shopify": 5738.66,
    "omzet_bol": 0.0,
    "bol": {
     "bron": "raming uit bankuitbetalingen",
@@ -678,15 +678,15 @@
     "kostprijs_fulfilment": 0.0,
     "bijdrage": 0.0
    },
-   "korting": 284.27,
-   "retours": 2.01,
-   "kostprijs": 1481.86,
-   "fulfilment": 625.82,
+   "korting": 332.91,
+   "retours": -22.52,
+   "kostprijs": 1729.34,
+   "fulfilment": 700.66,
    "fulfilment_bron": "raming: tarieven × 0.799 (gekalibreerd op de laatste Widem-facturen); opslag en admin bij de vaste kosten",
    "fulfilment_widem": null,
-   "betaalkosten": 151.9,
-   "brutomarge": 2766.21,
-   "ads_meta": 1675.24,
+   "betaalkosten": 172.72,
+   "brutomarge": 3135.94,
+   "ads_meta": 1785.73,
    "ads_google": 0,
    "vaste_kosten": 2439.43,
    "vaste_detail": {
@@ -698,8 +698,8 @@
     "Verzending & retours (overig)": 59.8,
     "Widem opslag + admin (raming, tot de factuur er is)": 210.0
    },
-   "resultaat": -1348.46,
-   "roas": 3.63,
+   "resultaat": -1089.22,
+   "roas": 3.87,
    "trueprofit": null,
    "verschil_tp": null
   }
@@ -707,53 +707,53 @@
  "lijnen": [
   {
    "lijn": "FurVac",
-   "stuks": 1695,
-   "omzet": 76190.3,
-   "kostprijs": 26010.02,
-   "fulfilment": 8176.98,
-   "betaalkosten": 3120.0,
-   "marge_voor_ads": 38883.3,
-   "ads": 41803.43,
-   "na_ads": -2920.13,
+   "stuks": 1698,
+   "omzet": 76576.87,
+   "kostprijs": 26132.42,
+   "fulfilment": 8204.26,
+   "betaalkosten": 3131.17,
+   "marge_voor_ads": 39109.02,
+   "ads": 41913.92,
+   "na_ads": -2804.9,
    "roas_nodig": 2.37,
    "roas": 2.21
   },
   {
    "lijn": "Fonteinen",
-   "stuks": 2083,
-   "omzet": 29080.57,
-   "kostprijs": 10406.89,
-   "fulfilment": 6398.63,
-   "betaalkosten": 1055.97,
-   "marge_voor_ads": 11219.08,
-   "ads": 13121.8,
-   "na_ads": -1902.72,
-   "roas_nodig": 3.14,
-   "roas": 2.68
+   "stuks": 2091,
+   "omzet": 29265.57,
+   "kostprijs": 10461.32,
+   "fulfilment": 6430.22,
+   "betaalkosten": 1061.37,
+   "marge_voor_ads": 11312.66,
+   "ads": 13070.43,
+   "na_ads": -1757.77,
+   "roas_nodig": 3.13,
+   "roas": 2.71
   },
   {
    "lijn": "Voerbakken",
-   "stuks": 398,
-   "omzet": 11733.07,
-   "kostprijs": 6248.11,
-   "fulfilment": 2817.66,
-   "betaalkosten": 576.2,
-   "marge_voor_ads": 2091.1,
-   "ads": 4448.1,
-   "na_ads": -2357.0,
-   "roas_nodig": 6.79,
+   "stuks": 399,
+   "omzet": 11874.37,
+   "kostprijs": 6318.76,
+   "fulfilment": 2826.75,
+   "betaalkosten": 580.46,
+   "marge_voor_ads": 2148.4,
+   "ads": 4499.48,
+   "na_ads": -2351.07,
+   "roas_nodig": 6.69,
    "roas": 3.19
   },
   {
    "lijn": "Overig",
-   "stuks": 156,
+   "stuks": 163,
    "omzet": 31.07,
    "kostprijs": 408.0,
-   "fulfilment": 153.31,
+   "fulfilment": 160.19,
    "betaalkosten": 2.02,
-   "marge_voor_ads": -532.27,
+   "marge_voor_ads": -539.15,
    "ads": 4.34,
-   "na_ads": -536.6,
+   "na_ads": -543.48,
    "roas_nodig": null,
    "roas": 8.67
   }
@@ -761,10 +761,10 @@
  "producten": [
   {
    "sku": "Furvac",
-   "stuks": 418,
-   "omzet": 48121.69,
-   "kostprijs": 18058.6,
-   "marge_voor_fulfilment": 30063.09
+   "stuks": 421,
+   "omzet": 48508.26,
+   "kostprijs": 18181.0,
+   "marge_voor_fulfilment": 30327.26
   },
   {
    "sku": "BaseUnit",
@@ -775,17 +775,17 @@
   },
   {
    "sku": "TK-WF119L",
-   "stuks": 167,
-   "omzet": 6712.97,
-   "kostprijs": 2257.92,
-   "marge_voor_fulfilment": 4455.05
+   "stuks": 170,
+   "omzet": 6851.44,
+   "kostprijs": 2299.5,
+   "marge_voor_fulfilment": 4551.94
   },
   {
    "sku": "(oud, zonder SKU)",
-   "stuks": 213,
-   "omzet": 6037.64,
-   "kostprijs": 3203.43,
-   "marge_voor_fulfilment": 2834.21
+   "stuks": 214,
+   "omzet": 6178.94,
+   "kostprijs": 3274.08,
+   "marge_voor_fulfilment": 2904.86
   },
   {
    "sku": "TK-WF007L",
@@ -830,18 +830,18 @@
    "marge_voor_fulfilment": 1684.58
   },
   {
+   "sku": "FF009L",
+   "stuks": 439,
+   "omzet": 2246.64,
+   "kostprijs": 1117.83,
+   "marge_voor_fulfilment": 1128.81
+  },
+  {
    "sku": "FF007",
    "stuks": 374,
    "omzet": 2227.76,
    "kostprijs": 770.97,
    "marge_voor_fulfilment": 1456.79
-  },
-  {
-   "sku": "FF009L",
-   "stuks": 434,
-   "omzet": 2200.11,
-   "kostprijs": 1104.98,
-   "marge_voor_fulfilment": 1095.13
   },
   {
    "sku": "FF009L-PRE",
@@ -1048,14 +1048,14 @@
   },
   {
    "sku": "FANTAIL-BOT",
-   "stuks": 34,
+   "stuks": 38,
    "omzet": 0.0,
    "kostprijs": 0.0,
    "marge_voor_fulfilment": 0.0
   },
   {
    "sku": "FANTAIL-DEKEN",
-   "stuks": 20,
+   "stuks": 23,
    "omzet": 0.0,
    "kostprijs": 0.0,
    "marge_voor_fulfilment": 0.0
