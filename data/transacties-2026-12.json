@@ -1,5 +1,77 @@
 [
  {
+  "id": "ponto-9764646e-3062-4a34-8d21-87b6c2fe8997",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-10",
+  "bedrag": -242.0,
+  "munt": "EUR",
+  "tegenpartij": "Pro-Count",
+  "tegenrekening": "BE28068907201520",
+  "mededeling": "260100710119",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-93fc7621-d217-4cc8-87d5-a10609d6b92a",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-10",
+  "bedrag": -242.0,
+  "munt": "EUR",
+  "tegenpartij": "Pro-Count",
+  "tegenrekening": "BE28068907201520",
+  "mededeling": "260100345155",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-48d5177c-a5ab-46b2-9342-61437670d51c",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-10",
+  "bedrag": 518.87,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
+  "id": "ponto-41711294-7774-4666-b111-4c9cbda4f16c",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-10",
+  "bedrag": -557.97,
+  "munt": "EUR",
+  "tegenpartij": "Pro-Count",
+  "tegenrekening": "BE28068907201520",
+  "mededeling": "Pro-Count Instantoverschrijving BE28 0689 0720 1520 BIC: GKCCBEBBXXX 20244190 10.08 uur KBC Mobile",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-1f57b515-a4be-4a3c-8bfa-4508219c2bc5",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-10",
+  "bedrag": -304.0,
+  "munt": "EUR",
+  "tegenpartij": "Pro-Count",
+  "tegenrekening": "BE28068907201520",
+  "mededeling": "250102496147",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
+  "id": "ponto-058d3887-25da-4e35-bd1d-a2836c6bec2c",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-10",
+  "bedrag": -473.61,
+  "munt": "EUR",
+  "tegenpartij": "Findajob",
+  "tegenrekening": "BE28736038650120",
+  "mededeling": "001260087186",
+  "soort": "PMNT-IRCT-ESCT"
+ },
+ {
   "id": "ponto-c26c6d3f-8d71-4b54-9df6-030304d005a4",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",

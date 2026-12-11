@@ -231,7 +231,9 @@
   },
   {
    "maand": "2026-12",
-   "Omzet webshop (Shopify)": 8042.86,
+   "Boekhouder": -1345.97,
+   "Omzet webshop (Shopify)": 8561.73,
+   "Personeel (student)": -473.61,
    "Bankkosten": -35.0,
    "Verzending & retours (overig)": -72.36,
    "Markten & events": -108.9,
@@ -334,5 +336,5 @@
    "mededeling": "7CATS2026111102"
   }
  ],
- "bijgewerkt": "2026-12-11T04:55:59+00:00"
+ "bijgewerkt": "2026-12-11T19:23:34+00:00"
 }
