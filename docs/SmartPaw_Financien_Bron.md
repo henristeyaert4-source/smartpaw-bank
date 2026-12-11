@@ -141,3 +141,19 @@ De oude "open" posten in Yuki (37 stuks, €4.851, vooral kaartbetalingen eind 2
 - Nieuwe regel voor elke Yuki-crediteur: als data/yuki/betaalgegevens.json een OGM heeft, geldt de factuur pas als betaald als die OGM (cijfers) in een bankmededeling staat. Zonder OGM: bedrag + leverancier en een datum NA de factuurdatum (niet 7 dagen ervoor). Leveranciers met vaste maandbedragen (Pro-Count, Yuki, KBC-polis): altijd op OGM/factuurnummer.
 - De 120-dagengrens geldt niet meer voor facturen waarvan de OGM nergens in de bank voorkomt en die betaalwijze "Overschrijving" hebben: die blijven in Te betalen.
 - Aanmaning Pro-Count 11/12 (8 dagen): 20244190 (1/10/2025, €485,19 + €72,78), 262496 (€242 + €62), 270345 (€242), 270710 (€242) = €1.345,97. 20244190 staat niet in Yuki (van vóór de Yuki-start) en ook niet op KBC (data vanaf okt 2025). Alle vier toegevoegd/bijgewerkt in Te betalen. 271062 (7/12, €242, vervalt 6/1) staat er apart.
+
+## Volledige controle leveranciers én klanten, elke ochtend (afspraak Kaydee 11/12)
+Doel: niets dat we moeten betalen of moeten krijgen mag nog tussen de mazen glippen.
+1. **Leveranciers (crediteuren):** elke open factuur in data/yuki/openstaand.json.crediteuren staat in fin/balans.te_betalen, TENZIJ:
+   - ze aantoonbaar betaald is: de OGM of het factuurnummer staat in een bankmededeling, of het exacte bedrag ging per kaart/domiciliëring naar die leverancier, ná de factuurdatum;
+   - het een leverancier is die per kaart of automatisch afrekent (Meta, Google, Amazon, Klaviyo, Shopify, GoDaddy, Holo, Alibaba, KBC-bankkosten). Dan is hoogstens de koppeling in Yuki nodig;
+   - het een creditnota is (negatief bedrag). Dat is een tegoed: melden in fin/ochtend.
+   Geen leeftijdsgrens meer. Twijfel (geen betaling, geen kaartleverancier) → wél in Te betalen of als aandachtspunt "wat is dit?". Nooit stil laten vallen.
+2. **Aanmaningen en herinneringen in de mail** (info@, henristeyaert@, iCloud SmartPaw, kaydeegielen@): elke factuur die erin genoemd wordt, moet in Te betalen staan. Ontbreekt er een, toevoegen (met eventuele kosten) en melden.
+3. **Klanten (debiteuren):** B2B-verkoopfacturen (Becrazy/SmartPaw: SP…-nummers, bedrijven zoals Duponzoo, Creazy, De Snoeck) uit Yuki.debiteuren en fin verkoopfacturen. Vervallen en geen ontvangst op de bank → aandachtspunt in fin/ochtend met kort "Te ontvangen: <klant> €<bedrag> sinds <datum>". Een conceptherinnering mag klaargezet worden, nooit zelf versturen. Webshoporders ("Particulier", ordernummers) negeren: die betalen via Shopify/Stripe/Klarna. Dat is opkuis voor Pro-count, geen echte vordering.
+4. **Elke ochtend een tegencontrole:** aantal open Yuki-crediteuren = in Te betalen + bewezen betaald + kaartleverancier + creditnota. Klopt de som niet, dan meldt de ochtendcheck welke ontbreken.
+Stand 11/12 (eerste volledige controle):
+- Crediteuren: Pro-Count ×3 + aanmaning 20244190 toegevoegd. Al de rest is betaald of een kaartleverancier.
+- Nog uit te klaren: jacqueline waldraff €120 (22/12/2025, "abonnementen") staat open in Yuki en er is geen betaling.
+- Widem 26711098 is een creditnota (−€61,63, tegoed).
+- Debiteuren: Duponzoo Kuurne SP0100 €331,54 − CN €66,55 = €264,99 open sinds nov 2025. Gielen Kaydee SP0102 €2.275 (okt 2025, inbreng?). De Snoeck SP260001 €765,39 en Creazy SP260002 €260,82 (vervallen 2/1/2027, nog niet te laat).
