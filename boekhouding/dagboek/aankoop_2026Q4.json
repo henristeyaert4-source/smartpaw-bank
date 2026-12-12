@@ -4,13 +4,13 @@
  "tot": "2026-12-31",
  "telling": {
   "in Yuki": 50,
-  "te boeken": 17,
-  "factuur ontbreekt": 6
+  "te boeken": 18,
+  "factuur ontbreekt": 5
  },
  "bedrag": {
   "in Yuki": 36920.67,
-  "te boeken": 7763.99,
-  "factuur ontbreekt": 1099.84
+  "te boeken": 8067.99,
+  "factuur ontbreekt": 795.84
  },
  "per_rekening": [
   {
@@ -436,16 +436,16 @@
   },
   {
    "id": "ponto-1f57b515-a4be-4a3c-8bfa-4508219c2bc5",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
    "factuurdatum": "2026-12-10",
    "betaald_op": "2026-12-10",
    "leverancier": "Pro-Count",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "262496",
+   "document": "Pro-count factuur 262496 (€242, in Yuki) + €62 schadevergoeding (aanmaning 11/12)",
    "asset_id": null,
-   "omschrijving": "250102496147",
+   "omschrijving": "Betaling met OGM +++250/1024/96147+++ van factuur 262496 (6/7/2026, €242, staat in Yuki) plus de forfaitaire schadevergo",
    "rekening": "615200",
    "rekening_naam": "Erelonen boekhouders en accountants",
    "rekening_bron": "Yuki: Pro-count = Erelonen boekhouders",

@@ -883,5 +883,10 @@
   "datum": "2026-12-09",
   "bedrag": -64.26,
   "btw": 11.16
+ },
+ "ponto-1f57b515-a4be-4a3c-8bfa-4508219c2bc5": {
+  "soort": "uitleg",
+  "label": "Pro-count factuur 262496 (€242, in Yuki) + €62 schadevergoeding (aanmaning 11/12)",
+  "uitleg": "Betaling met OGM +++250/1024/96147+++ van factuur 262496 (6/7/2026, €242, staat in Yuki) plus de forfaitaire schadevergoeding van €62 uit de aanmaning van 11/12. Factuur zit al in Yuki; de €62 is een nalatigheidsvergoeding zonder btw."
  }
 }
