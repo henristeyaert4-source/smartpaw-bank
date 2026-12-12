@@ -102,17 +102,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "ade34d62-5b3d-464a-bb44-726603f54e59",
-   "datum": "2026-08-31",
-   "vervaldag": "2026-09-30",
-   "contact": "Bpost",
-   "omschrijving": "Factuur van Bpost, Portkosten",
-   "referentie": "268559657",
-   "open": 6.78,
-   "origineel": 6.78,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "11aaea71-1be7-497f-a7fe-6ea49add087f",
    "datum": "2026-08-31",
    "vervaldag": "",
@@ -121,6 +110,17 @@
    "referentie": "2602870191",
    "open": 0.61,
    "origineel": 0.61,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "ade34d62-5b3d-464a-bb44-726603f54e59",
+   "datum": "2026-08-31",
+   "vervaldag": "2026-09-30",
+   "contact": "Bpost",
+   "omschrijving": "Factuur van Bpost, Portkosten",
+   "referentie": "268559657",
+   "open": 6.78,
+   "origineel": 6.78,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -168,17 +168,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "e158ec7d-30ad-4234-97b7-7debb223c1c4",
-   "datum": "2026-10-07",
-   "vervaldag": "2026-11-06",
-   "contact": "Pro-Count",
-   "omschrijving": "Factuur van Pro-Count, Erelonen boekhouders en accountants",
-   "referentie": "270345",
-   "open": 242.0,
-   "origineel": 242.0,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "ec5b10d4-8df8-4d44-9281-e68dd46fa786",
    "datum": "2026-10-08",
    "vervaldag": "2026-10-08",
@@ -187,6 +176,17 @@
    "referentie": "HOLO-202610-DB395",
    "open": 42.12,
    "origineel": 42.12,
+   "betaalwijze": "Creditcard"
+  },
+  {
+   "id": "34d58ed0-444d-4015-b2be-92bdd3253546",
+   "datum": "2026-10-10",
+   "vervaldag": "",
+   "contact": "GoDaddy Europe Limited",
+   "omschrijving": "Factuur van GoDaddy Europe Limited, SOFTWARE KOSTEN",
+   "referentie": "7038004865",
+   "open": 167.76,
+   "origineel": 167.76,
    "betaalwijze": "Creditcard"
   },
   {
@@ -199,17 +199,6 @@
    "open": 62.47,
    "origineel": 62.47,
    "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "34d58ed0-444d-4015-b2be-92bdd3253546",
-   "datum": "2026-10-10",
-   "vervaldag": "",
-   "contact": "GoDaddy Europe Limited",
-   "omschrijving": "Factuur van GoDaddy Europe Limited, SOFTWARE KOSTEN",
-   "referentie": "7038004865",
-   "open": 167.76,
-   "origineel": 167.76,
-   "betaalwijze": "Creditcard"
   },
   {
    "id": "55e05e1b-5d50-4439-847d-01d66777f9cc",
@@ -278,17 +267,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "0e7bbd87-b53a-453d-a80e-02b18d52496c",
-   "datum": "2026-11-06",
-   "vervaldag": "2026-12-06",
-   "contact": "Pro-Count",
-   "omschrijving": "Factuur van Pro-Count, Erelonen boekhouders en accountants",
-   "referentie": "270710",
-   "open": 242.0,
-   "origineel": 242.0,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "93bbc7e5-967d-4da7-841b-ed6ce6939fc9",
    "datum": "2026-11-17",
    "vervaldag": "2026-12-01",
@@ -297,28 +275,6 @@
    "referentie": "27B0044083",
    "open": 40.84,
    "origineel": 40.84,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "8d416bb7-726f-416c-b64d-3237101c7c4b",
-   "datum": "2026-11-30",
-   "vervaldag": "2026-12-08",
-   "contact": "Findajob",
-   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
-   "referentie": "F001/202600871",
-   "open": 473.61,
-   "origineel": 473.61,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
-   "datum": "2026-11-30",
-   "vervaldag": "2026-12-30",
-   "contact": "Bpost",
-   "omschrijving": "Factuur van Bpost, Portkosten",
-   "referentie": "267024380",
-   "open": 75.54,
-   "origineel": 75.54,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -341,6 +297,17 @@
    "referentie": "2603993296",
    "open": 1.22,
    "origineel": 1.22,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "ac239ce1-cb0e-460f-9012-73439241f7e9",
+   "datum": "2026-11-30",
+   "vervaldag": "2026-12-30",
+   "contact": "Bpost",
+   "omschrijving": "Factuur van Bpost, Portkosten",
+   "referentie": "267024380",
+   "open": 75.54,
+   "origineel": 75.54,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -3724,6 +3691,41 @@
    "omschrijving": "Factuur van Widem Logistics, TRANSPORTEN AAN DERDEN",
    "bedrag": 61.63,
    "contact": "Widem Logistics"
+  },
+  {
+   "id": "6738bd99-2211-40ce-b5e6-d6142d69e72f",
+   "datum": "2026-12-11",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 473,610 : | Overschrijving of storting met een gestructureerde mededeling: 001260087186 | Findajob",
+   "bedrag": 473.61,
+   "contact": "Findajob"
+  },
+  {
+   "id": "0d285b56-c23d-4146-a9e9-260a2032faca",
+   "datum": "2026-12-11",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 557,970 : 20244190 | Pro-Count",
+   "bedrag": 557.97,
+   "contact": "Pro-Count"
+  },
+  {
+   "id": "92d3b32b-d7fe-412c-ab61-42b40c426310",
+   "datum": "2026-12-11",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 242,000 : | Overschrijving of storting met een gestructureerde mededeling: 260100345155 | Pro-Count",
+   "bedrag": 242.0,
+   "contact": "Pro-Count"
+  },
+  {
+   "id": "045cedd4-f541-43e8-9e19-828d6fc1b2d5",
+   "datum": "2026-12-11",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 242,000 : | Overschrijving of storting met een gestructureerde mededeling: 260100710119 | Pro-Count",
+   "bedrag": 242.0,
+   "contact": "Pro-Count"
+  },
+  {
+   "id": "32e40226-2fb1-4c02-b298-9686707596f9",
+   "datum": "2026-12-11",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 304,000 : | Overschrijving of storting met een gestructureerde mededeling: 250102496147 | Pro-Count",
+   "bedrag": 304.0,
+   "contact": "Pro-Count"
   }
  ],
  "leveranciers_van": "2026-04-01",
