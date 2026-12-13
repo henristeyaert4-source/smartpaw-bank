@@ -1,27 +1,27 @@
 {
- "_bron": "Shopify Analytics, opgehaald 12/12/2026, 1/10 t/m 11/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway). '(geen land ingevuld)' = vooral kassaverkopen (Point of Sale, 6/12) en €0-pre-orderverzendingen.",
+ "_bron": "Shopify Analytics, opgehaald 13/12/2026, 1/10 t/m 12/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway). '(geen land ingevuld)' = vooral kassaverkopen (Point of Sale, 6/12 en 12/12) en €0-pre-orderverzendingen.",
  "per_land": [
   {
    "land": "België",
-   "orders": 386,
-   "bruto": 37459.05,
-   "korting": -7281.47,
+   "orders": 392,
+   "bruto": 38248.35,
+   "korting": -7323.36,
    "retours": -1312.88,
-   "netto": 28864.7,
+   "netto": 29612.11,
    "verzending": 156.33,
-   "btw": 6077.29,
-   "totaal": 35098.32
+   "btw": 6234.26,
+   "totaal": 36002.7
   },
   {
    "land": "(geen land ingevuld)",
-   "orders": 332,
-   "bruto": 29865.41,
-   "korting": -28806.34,
+   "orders": 340,
+   "bruto": 30502.55,
+   "korting": -28864.57,
    "retours": 0,
-   "netto": 1059.07,
+   "netto": 1637.98,
    "verzending": 0,
-   "btw": 222.42,
-   "totaal": 1281.49
+   "btw": 343.98,
+   "totaal": 1981.96
   },
   {
    "land": "Nederland",
@@ -49,9 +49,9 @@
  "per_betaalwijze": [
   {
    "betaalwijze": "Shopify Payments (kaart, Bancontact, Klarna, …)",
-   "bruto": 39493.37,
+   "bruto": 41098.22,
    "terugbetaald": -1704.74,
-   "netto": 37788.63
+   "netto": 39393.48
   },
   {
    "betaalwijze": "Contant (kassa)",
@@ -70,7 +70,7 @@
   "2026-10": 256.77,
   "2026-11": 362.77,
   "_bron": "TrueProfit transactionFees (okt volledig); nov en dec 2,5% van total_sales (TrueProfit opgezegd)",
-  "2026-12": 184.94
+  "2026-12": 225.06
  },
  "oss_eu_b2c": {
   "_uitleg": "Netto verkoop excl. btw aan klanten in andere EU-landen (Shopify, factuurland). bol.com niet inbegrepen (land per bestelling onbekend).",
@@ -93,7 +93,7 @@
    "11": 380.75,
    "12": 81.29
   },
-  "2026 (t/m 11/12)": {
+  "2026 (t/m 12/12)": {
    "Nederland": 6675.55,
    "Frankrijk": 13.08,
    "Luxemburg": 117.54,
