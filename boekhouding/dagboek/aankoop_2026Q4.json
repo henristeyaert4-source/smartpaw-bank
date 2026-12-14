@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 50,
   "te boeken": 18,
-  "factuur ontbreekt": 4
+  "factuur ontbreekt": 5
  },
  "bedrag": {
   "in Yuki": 37236.64,
   "te boeken": 8067.99,
-  "factuur ontbreekt": 237.87
+  "factuur ontbreekt": 241.4
  },
  "per_rekening": [
   {
@@ -110,6 +110,13 @@
    "aantal": 1,
    "maatstaf": 33.75,
    "btw": 7.09
+  },
+  {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 1,
+   "maatstaf": 3.53,
+   "btw": 0.0
   }
  ],
  "lijnen": [
@@ -328,6 +335,32 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-08)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "ponto-02facaf8-31a4-45e3-912b-0fe82d6151de",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-13",
+   "betaald_op": "2026-12-13",
+   "leverancier": "ISABEL NV",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "ISABEL NV Domiciliëring SDD26319799-5640542547 2011033020261025 SCOR B",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 3.53,
+   "maatstaf": 3.53,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
   },
   {
    "id": "ponto-9764646e-3062-4a34-8d21-87b6c2fe8997",
