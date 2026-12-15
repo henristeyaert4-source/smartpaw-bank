@@ -3,12 +3,12 @@
  "van": "2026-07-01",
  "tot": "2026-09-30",
  "telling": {
-  "in Yuki": 92,
+  "in Yuki": 91,
   "te boeken": 5,
   "factuur ontbreekt": 7
  },
  "bedrag": {
-  "in Yuki": 51154.13,
+  "in Yuki": 50839.53,
   "te boeken": 1632.65,
   "factuur ontbreekt": 868.1
  },
@@ -75,13 +75,6 @@
    "aantal": 3,
    "maatstaf": 600.0,
    "btw": 126.0
-  },
-  {
-   "rekening": "615300",
-   "naam": "Overige erelonen",
-   "aantal": 1,
-   "maatstaf": 260.0,
-   "btw": 54.6
   },
   {
    "rekening": "611200",
@@ -151,33 +144,6 @@
    "verlegde_btw": 0.0,
    "betaald_via": "",
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-16)",
-   "nakijken": false,
-   "onbetaald": true
-  },
-  {
-   "id": "yuki-f1c3bfd3-1654-4093-811d-98be5bdf208d",
-   "status": "in Yuki",
-   "yuki_id": "f1c3bfd3-1654-4093-811d-98be5bdf208d",
-   "factuurdatum": "2026-09-10",
-   "betaald_op": "",
-   "leverancier": "Almost 3000",
-   "btw_nummer": "",
-   "factuurnummer": "Almost3000BV-011",
-   "document": "",
-   "asset_id": null,
-   "omschrijving": "Factuur van Almost 3000, Overige erelonen",
-   "rekening": "615300",
-   "rekening_naam": "Overige erelonen",
-   "rekening_bron": "Yuki: Almost 3000 = Overige erelonen",
-   "btw_code": "BE21",
-   "btw_uitleg": "Yuki: 21%",
-   "roosters": "82 · 59",
-   "incl": 314.6,
-   "maatstaf": 260.0,
-   "btw": 54.6,
-   "verlegde_btw": 0.0,
-   "betaald_via": "",
-   "betaald_via_naam": "nog te betalen (vervalt 2026-10-18)",
    "nakijken": false,
    "onbetaald": true
   },

@@ -179,17 +179,6 @@
    "betaalwijze": "Creditcard"
   },
   {
-   "id": "34d58ed0-444d-4015-b2be-92bdd3253546",
-   "datum": "2026-10-10",
-   "vervaldag": "",
-   "contact": "GoDaddy Europe Limited",
-   "omschrijving": "Factuur van GoDaddy Europe Limited, SOFTWARE KOSTEN",
-   "referentie": "7038004865",
-   "open": 167.76,
-   "origineel": 167.76,
-   "betaalwijze": "Creditcard"
-  },
-  {
    "id": "1ef7d4a9-a0b1-46c8-bad6-1b5b527849d1",
    "datum": "2026-10-10",
    "vervaldag": "2026-10-10",
@@ -199,6 +188,17 @@
    "open": 62.47,
    "origineel": 62.47,
    "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "34d58ed0-444d-4015-b2be-92bdd3253546",
+   "datum": "2026-10-10",
+   "vervaldag": "",
+   "contact": "GoDaddy Europe Limited",
+   "omschrijving": "Factuur van GoDaddy Europe Limited, SOFTWARE KOSTEN",
+   "referentie": "7038004865",
+   "open": 167.76,
+   "origineel": 167.76,
+   "betaalwijze": "Creditcard"
   },
   {
    "id": "55e05e1b-5d50-4439-847d-01d66777f9cc",
@@ -352,6 +352,28 @@
    "referentie": "26711098",
    "open": -61.63,
    "origineel": -61.63,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "8aac66da-ce02-41f0-a645-4566293a1e1a",
+   "datum": "2026-12-15",
+   "vervaldag": "2026-12-23",
+   "contact": "Findajob",
+   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
+   "referentie": "F001/202600908",
+   "open": 435.72,
+   "origineel": 435.72,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "195e1d89-c6bb-43a4-b377-03b119078da6",
+   "datum": "2026-12-15",
+   "vervaldag": "2027-01-05",
+   "contact": "BELGIAN DOGGOS",
+   "omschrijving": "Factuur van BELGIAN DOGGOS, Beroepsbijdragen",
+   "referentie": "RINV/2026/00055",
+   "open": -50.0,
+   "origineel": -50.0,
    "betaalwijze": "Overschrijving"
   }
  ],
@@ -3726,6 +3748,20 @@
    "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 304,000 : | Overschrijving of storting met een gestructureerde mededeling: 250102496147 | Pro-Count",
    "bedrag": 304.0,
    "contact": "Pro-Count"
+  },
+  {
+   "id": "195e1d89-c6bb-43a4-b377-03b119078da6",
+   "datum": "2026-12-15",
+   "omschrijving": "Factuur van BELGIAN DOGGOS, Beroepsbijdragen",
+   "bedrag": 50.0,
+   "contact": "BELGIAN DOGGOS"
+  },
+  {
+   "id": "8aac66da-ce02-41f0-a645-4566293a1e1a",
+   "datum": "2026-12-15",
+   "omschrijving": "Factuur van Findajob, Uitzendkrachten",
+   "bedrag": -435.72,
+   "contact": "Findajob"
   }
  ],
  "leveranciers_van": "2026-04-01",

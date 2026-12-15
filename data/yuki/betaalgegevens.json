@@ -430,5 +430,13 @@
   "bedrag": 242.0,
   "datum": "2026-12-07",
   "yuki_document": "0973e88b-dc88-46ba-91c6-7ae59f3c71b9"
+ },
+ "F001/202600908": {
+  "contact": "Findajob",
+  "iban": "BE28736038650120",
+  "ogm": "001260090826",
+  "bedrag": 435.72,
+  "datum": "2026-12-15",
+  "yuki_document": "f515f52e-559a-4bd8-8e9e-88d1c27f813e"
  }
 }

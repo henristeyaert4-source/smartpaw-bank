@@ -231,12 +231,13 @@
   },
   {
    "maand": "2026-12",
-   "Omzet webshop (Shopify)": 9352.67,
-   "Te bekijken": -3.53,
+   "Te bekijken": -318.13,
+   "Verzending & retours (overig)": -98.45,
+   "Omzet webshop (Shopify)": 10030.44,
+   "Btw": -2291.08,
    "Boekhouder": -1345.97,
    "Personeel (student)": -473.61,
    "Bankkosten": -35.0,
-   "Verzending & retours (overig)": -72.36,
    "Markten & events": -108.9,
    "Administratie & lidmaatschappen": -45.58,
    "Software & abonnementen": -94.05,
@@ -337,6 +338,13 @@
    "mededeling": "7CATS2026111102"
   },
   {
+   "datum": "2026-12-14",
+   "bron": "KBC",
+   "bedrag": -314.6,
+   "tegenpartij": "Almost 3000",
+   "mededeling": "000011206328"
+  },
+  {
    "datum": "2026-12-13",
    "bron": "KBC",
    "bedrag": -3.53,
@@ -344,5 +352,5 @@
    "mededeling": "ISABEL NV Domiciliëring SDD26319799-5640542547 2011033020261025 SCOR BBA 202630444654"
   }
  ],
- "bijgewerkt": "2026-12-15T04:55:55+00:00"
+ "bijgewerkt": "2026-12-15T22:57:03+00:00"
 }
