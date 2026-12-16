@@ -1,5 +1,17 @@
 [
  {
+  "id": "ponto-9da22191-8233-409b-84a5-fc3ae138f686",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-15",
+  "bedrag": -588.87,
+  "munt": "EUR",
+  "tegenpartij": "SMARTPAW VOF",
+  "tegenrekening": "BE29420695088364",
+  "mededeling": "Betaling Investeringskrediet Referentie 420-6950883-64 Kapitaal 533,88 Rente 54,99",
+  "soort": "LDAS-FTLN-PPAY"
+ },
+ {
   "id": "ponto-e962e5de-82a0-491c-9ecb-1d95fbbcd70c",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
