@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 52,
   "te boeken": 19,
-  "factuur ontbreekt": 5
+  "factuur ontbreekt": 6
  },
  "bedrag": {
   "in Yuki": 37986.96,
   "te boeken": 8078.7,
-  "factuur ontbreekt": 241.4
+  "factuur ontbreekt": 398.1
  },
  "per_rekening": [
   {
@@ -44,8 +44,8 @@
   {
    "rekening": "611080",
    "naam": "ABONNEMENTEN",
-   "aantal": 20,
-   "maatstaf": 1994.86,
+   "aantal": 21,
+   "maatstaf": 2151.56,
    "btw": 34.82
   },
   {
@@ -337,6 +337,32 @@
    "onbetaald": true
   },
   {
+   "id": "ponto-ca0c7d3c-f6da-4531-bcd3-8e49dbeca997",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-15",
+   "betaald_op": "2026-12-15",
+   "leverancier": "HIGGSFIELD INC. US94105 SAN FRANCISCO Betaling met",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "HIGGSFIELD INC. US94105 SAN FRANCISCO Betaling met M4M - MDES for merc",
+   "rekening": "611080",
+   "rekening_naam": "ABONNEMENTEN",
+   "rekening_bron": "Yuki: online abonnementen = ABONNEMENTEN",
+   "btw_code": "NEUDV",
+   "btw_uitleg": "Yuki: btw verlegd (dienst buiten EU)",
+   "roosters": "87 · 56 · 59",
+   "incl": 156.7,
+   "maatstaf": 156.7,
+   "btw": 0.0,
+   "verlegde_btw": 32.91,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": false
+  },
+  {
    "id": "ponto-e962e5de-82a0-491c-9ecb-1d95fbbcd70c",
    "status": "in Yuki",
    "yuki_id": "f1c3bfd3-1654-4093-811d-98be5bdf208d",
@@ -391,13 +417,13 @@
   {
    "id": "ponto-360ed184-2115-4c7c-99a2-c70de423bb04",
    "status": "in Yuki",
-   "yuki_id": "36d97a9a-9e40-42cf-8c76-812e930f880b",
+   "yuki_id": "2d7e0a51-9ffc-423d-9540-06182ae7f80e",
    "factuurdatum": "2026-12-14",
    "betaald_op": "2026-12-14",
    "leverancier": "Bpost",
    "btw_nummer": "",
-   "factuurnummer": "2026-10-31",
-   "document": "in Yuki: Bpost (2026-10-31)",
+   "factuurnummer": "2026-12-15",
+   "document": "in Yuki: Bpost (2026-12-15)",
    "asset_id": null,
    "omschrijving": "026702114833",
    "rekening": "611030",

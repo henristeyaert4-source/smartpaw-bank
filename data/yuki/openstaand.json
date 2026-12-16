@@ -135,17 +135,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "f1c3bfd3-1654-4093-811d-98be5bdf208d",
-   "datum": "2026-09-10",
-   "vervaldag": "2026-10-18",
-   "contact": "Almost 3000",
-   "omschrijving": "Factuur van Almost 3000, Overige erelonen",
-   "referentie": "Almost3000BV-011",
-   "open": 314.6,
-   "origineel": 314.6,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "f7964cda-0a4e-4019-8005-7214e96a657f",
    "datum": "2026-09-16",
    "vervaldag": "2026-10-16",
@@ -179,17 +168,6 @@
    "betaalwijze": "Creditcard"
   },
   {
-   "id": "1ef7d4a9-a0b1-46c8-bad6-1b5b527849d1",
-   "datum": "2026-10-10",
-   "vervaldag": "2026-10-10",
-   "contact": "Klaviyo",
-   "omschrijving": "Factuur van Klaviyo, SOFTWARE KOSTEN",
-   "referentie": "T9T7QHZO-0015",
-   "open": 62.47,
-   "origineel": 62.47,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "34d58ed0-444d-4015-b2be-92bdd3253546",
    "datum": "2026-10-10",
    "vervaldag": "",
@@ -199,6 +177,17 @@
    "open": 167.76,
    "origineel": 167.76,
    "betaalwijze": "Creditcard"
+  },
+  {
+   "id": "1ef7d4a9-a0b1-46c8-bad6-1b5b527849d1",
+   "datum": "2026-10-10",
+   "vervaldag": "2026-10-10",
+   "contact": "Klaviyo",
+   "omschrijving": "Factuur van Klaviyo, SOFTWARE KOSTEN",
+   "referentie": "T9T7QHZO-0015",
+   "open": 62.47,
+   "origineel": 62.47,
+   "betaalwijze": "Overschrijving"
   },
   {
    "id": "55e05e1b-5d50-4439-847d-01d66777f9cc",
@@ -253,17 +242,6 @@
    "referentie": "26019558",
    "open": 2336.76,
    "origineel": 2336.76,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "36d97a9a-9e40-42cf-8c76-812e930f880b",
-   "datum": "2026-10-31",
-   "vervaldag": "2026-11-30",
-   "contact": "Bpost",
-   "omschrijving": "Factuur van Bpost, Portkosten",
-   "referentie": "267021148",
-   "open": 15.38,
-   "origineel": 15.38,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -3750,11 +3728,25 @@
    "contact": "Pro-Count"
   },
   {
+   "id": "2e12fd80-c73f-4003-9fcb-e9327eae0c06",
+   "datum": "2026-12-15",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 314,600 : | Overschrijving of storting met een gestructureerde mededeling: 000011206328 | Almost 3000",
+   "bedrag": 314.6,
+   "contact": "Almost 3000"
+  },
+  {
    "id": "195e1d89-c6bb-43a4-b377-03b119078da6",
    "datum": "2026-12-15",
    "omschrijving": "Factuur van BELGIAN DOGGOS, Beroepsbijdragen",
    "bedrag": 50.0,
    "contact": "BELGIAN DOGGOS"
+  },
+  {
+   "id": "2d7e0a51-9ffc-423d-9540-06182ae7f80e",
+   "datum": "2026-12-15",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Enkelvoudige overschrijving | Netto bedrag: 15,380 : | Overschrijving of storting met een gestructureerde mededeling: 026702114833 | Bpost",
+   "bedrag": 15.38,
+   "contact": "Bpost"
   },
   {
    "id": "8aac66da-ce02-41f0-a645-4566293a1e1a",

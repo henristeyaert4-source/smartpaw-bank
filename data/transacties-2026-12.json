@@ -1,5 +1,29 @@
 [
  {
+  "id": "ponto-ca0c7d3c-f6da-4531-bcd3-8e49dbeca997",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-15",
+  "bedrag": -156.7,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "HIGGSFIELD INC. US94105 SAN FRANCISCO Betaling met M4M - MDES for merchants via Debit Mastercard 15-12-2026 om 11.10 uur 5559 20XX XXXX 6564 5372 28XX XXXX 2446 STEYAERT HENRI",
+  "soort": "PMNT-CCRD-POSD"
+ },
+ {
+  "id": "ponto-c2046075-60a3-46a4-9b82-12138a680c6d",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-15",
+  "bedrag": 50.0,
+  "munt": "EUR",
+  "tegenpartij": "BELGIAN DOGGOS",
+  "tegenrekening": "BE43068945087801",
+  "mededeling": "BELGIAN DOGGOS Overschrijving BE43 0689 4508 7801 BIC: GKCCBEBB RINV/2026/00055",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
   "id": "ponto-9da22191-8233-409b-84a5-fc3ae138f686",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
@@ -10,6 +34,18 @@
   "tegenrekening": "BE29420695088364",
   "mededeling": "Betaling Investeringskrediet Referentie 420-6950883-64 Kapitaal 533,88 Rente 54,99",
   "soort": "LDAS-FTLN-PPAY"
+ },
+ {
+  "id": "ponto-9a8b2886-2555-46a9-8b0b-1c8ae8edcbc0",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-15",
+  "bedrag": 624.42,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
  },
  {
   "id": "ponto-e962e5de-82a0-491c-9ecb-1d95fbbcd70c",

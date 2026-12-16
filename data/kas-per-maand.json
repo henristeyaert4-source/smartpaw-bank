@@ -231,19 +231,19 @@
   },
   {
    "maand": "2026-12",
+   "Marketing & content": -2061.7,
+   "Te bekijken": -268.13,
    "Aflossing KBC-krediet": -533.88,
    "Rente KBC-krediet": -54.99,
-   "Te bekijken": -318.13,
+   "Omzet webshop (Shopify)": 10654.86,
    "Verzending & retours (overig)": -98.45,
-   "Omzet webshop (Shopify)": 10030.44,
    "Btw": -2291.08,
    "Boekhouder": -1345.97,
    "Personeel (student)": -473.61,
    "Bankkosten": -35.0,
    "Markten & events": -108.9,
    "Administratie & lidmaatschappen": -45.58,
-   "Software & abonnementen": -94.05,
-   "Marketing & content": -1905.0
+   "Software & abonnementen": -94.05
   }
  ],
  "groepen": {
@@ -340,6 +340,13 @@
    "mededeling": "7CATS2026111102"
   },
   {
+   "datum": "2026-12-15",
+   "bron": "KBC",
+   "bedrag": 50.0,
+   "tegenpartij": "BELGIAN DOGGOS",
+   "mededeling": "BELGIAN DOGGOS Overschrijving BE43 0689 4508 7801 BIC: GKCCBEBB RINV/2026/00055"
+  },
+  {
    "datum": "2026-12-14",
    "bron": "KBC",
    "bedrag": -314.6,
@@ -354,5 +361,5 @@
    "mededeling": "ISABEL NV Domiciliëring SDD26319799-5640542547 2011033020261025 SCOR BBA 202630444654"
   }
  ],
- "bijgewerkt": "2026-12-16T10:21:40+00:00"
+ "bijgewerkt": "2026-12-16T14:14:49+00:00"
 }
