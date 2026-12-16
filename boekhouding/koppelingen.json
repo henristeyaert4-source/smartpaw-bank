@@ -888,5 +888,22 @@
   "soort": "uitleg",
   "label": "Pro-count factuur 262496 (€242, in Yuki) + €62 schadevergoeding (aanmaning 11/12)",
   "uitleg": "Betaling met OGM +++250/1024/96147+++ van factuur 262496 (6/7/2026, €242, staat in Yuki) plus de forfaitaire schadevergoeding van €62 uit de aanmaning van 11/12. Factuur zit al in Yuki; de €62 is een nalatigheidsvergoeding zonder btw."
+ },
+ "ponto-e962e5de-82a0-491c-9ecb-1d95fbbcd70c": {
+  "soort": "yuki",
+  "label": "in Yuki: Almost 3000 – Almost3000BV-011 (factuur 10/09, OGM +++000/0112/06328+++)",
+  "yuki_id": "f1c3bfd3-1654-4093-811d-98be5bdf208d",
+  "leverancier": "Almost 3000",
+  "datum": "2026-09-10",
+  "bedrag": -314.6
+ },
+ "ponto-6f68f2d2-9f8d-4b69-9da6-c549b041f8ed": {
+  "soort": "mail",
+  "label": "bpost-bestelling 13300095 (15/12) – retourlabel naar Retouren SmartPaw (2-5 kg, eindejaarstoeslag)",
+  "mail": "notify@bpost.be · Bevestiging van je bestelling · 2026-12-15",
+  "leverancier": "bpost",
+  "datum": "2026-12-15",
+  "bedrag": -10.71,
+  "btw": 1.86
  }
 }

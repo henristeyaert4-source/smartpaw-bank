@@ -3,14 +3,14 @@
  "van": "2026-10-01",
  "tot": "2026-12-31",
  "telling": {
-  "in Yuki": 51,
-  "te boeken": 18,
-  "factuur ontbreekt": 7
+  "in Yuki": 52,
+  "te boeken": 19,
+  "factuur ontbreekt": 5
  },
  "bedrag": {
-  "in Yuki": 37672.36,
-  "te boeken": 8067.99,
-  "factuur ontbreekt": 566.71
+  "in Yuki": 37986.96,
+  "te boeken": 8078.7,
+  "factuur ontbreekt": 241.4
  },
  "per_rekening": [
   {
@@ -44,8 +44,8 @@
   {
    "rekening": "611080",
    "naam": "ABONNEMENTEN",
-   "aantal": 19,
-   "maatstaf": 1680.26,
+   "aantal": 20,
+   "maatstaf": 1994.86,
    "btw": 34.82
   },
   {
@@ -61,13 +61,6 @@
    "aantal": 4,
    "maatstaf": 1006.02,
    "btw": 211.27
-  },
-  {
-   "rekening": "615300",
-   "naam": "Overige erelonen",
-   "aantal": 1,
-   "maatstaf": 314.6,
-   "btw": 0.0
   },
   {
    "rekening": "616501",
@@ -345,19 +338,19 @@
   },
   {
    "id": "ponto-e962e5de-82a0-491c-9ecb-1d95fbbcd70c",
-   "status": "factuur ontbreekt",
-   "yuki_id": null,
-   "factuurdatum": "2026-12-14",
+   "status": "in Yuki",
+   "yuki_id": "f1c3bfd3-1654-4093-811d-98be5bdf208d",
+   "factuurdatum": "2026-09-10",
    "betaald_op": "2026-12-14",
    "leverancier": "Almost 3000",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "3000BV-011",
+   "document": "in Yuki: Almost 3000 – Almost3000BV-011 (factuur 10/09, OGM +++000/0112/06328+++)",
    "asset_id": null,
    "omschrijving": "000011206328",
-   "rekening": "615300",
-   "rekening_naam": "Overige erelonen",
-   "rekening_bron": "Yuki: Almost 3000 = Overige erelonen",
+   "rekening": "611080",
+   "rekening_naam": "ABONNEMENTEN",
+   "rekening_bron": "Yuki: Yuki works = ABONNEMENTEN",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",
    "roosters": "?",
@@ -371,14 +364,14 @@
   },
   {
    "id": "ponto-6f68f2d2-9f8d-4b69-9da6-c549b041f8ed",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
-   "factuurdatum": "2026-12-14",
+   "factuurdatum": "2026-12-15",
    "betaald_op": "2026-12-14",
-   "leverancier": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetka",
+   "leverancier": "bpost",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "13300095",
+   "document": "bpost-bestelling 13300095 (15/12) – retourlabel naar Retouren SmartPaw (2-5 kg, eindejaarstoeslag)",
    "asset_id": null,
    "omschrijving": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Ban",
    "rekening": "611030",
