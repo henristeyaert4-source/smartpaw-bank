@@ -905,5 +905,14 @@
   "datum": "2026-12-15",
   "bedrag": -10.71,
   "btw": 1.86
+ },
+ "ponto-1e914215-b5af-4a22-9275-b1c80eddc099": {
+  "soort": "mail",
+  "label": "bpost-bestelling 13323639 (17/12) – retourlabel naar Retouren SmartPaw (2-5 kg, eindejaarstoeslag)",
+  "mail": "notify@bpost.be · Bevestiging van je bestelling · 2026-12-17",
+  "leverancier": "bpost",
+  "datum": "2026-12-17",
+  "bedrag": -10.71,
+  "btw": 1.86
  }
 }

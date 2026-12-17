@@ -4,13 +4,13 @@
  "tot": "2026-12-31",
  "telling": {
   "in Yuki": 52,
-  "te boeken": 19,
-  "factuur ontbreekt": 8
+  "te boeken": 20,
+  "factuur ontbreekt": 7
  },
  "bedrag": {
   "in Yuki": 37986.96,
-  "te boeken": 8078.7,
-  "factuur ontbreekt": 488.81
+  "te boeken": 8089.41,
+  "factuur ontbreekt": 478.1
  },
  "per_rekening": [
   {
@@ -364,14 +364,14 @@
   },
   {
    "id": "ponto-1e914215-b5af-4a22-9275-b1c80eddc099",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
-   "factuurdatum": "2026-12-16",
+   "factuurdatum": "2026-12-17",
    "betaald_op": "2026-12-16",
-   "leverancier": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetka",
+   "leverancier": "bpost",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "13323639",
+   "document": "bpost-bestelling 13323639 (17/12) – retourlabel naar Retouren SmartPaw (2-5 kg, eindejaarstoeslag)",
    "asset_id": null,
    "omschrijving": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Ban",
    "rekening": "611030",
