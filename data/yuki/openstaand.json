@@ -342,17 +342,6 @@
    "open": 435.72,
    "origineel": 435.72,
    "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "195e1d89-c6bb-43a4-b377-03b119078da6",
-   "datum": "2026-12-15",
-   "vervaldag": "2027-01-05",
-   "contact": "BELGIAN DOGGOS",
-   "omschrijving": "Factuur van BELGIAN DOGGOS, Beroepsbijdragen",
-   "referentie": "RINV/2026/00055",
-   "open": -50.0,
-   "origineel": -50.0,
-   "betaalwijze": "Overschrijving"
   }
  ],
  "debiteuren": [
@@ -3754,6 +3743,13 @@
    "omschrijving": "Factuur van Findajob, Uitzendkrachten",
    "bedrag": -435.72,
    "contact": "Findajob"
+  },
+  {
+   "id": "74e5108d-7e38-47ce-8de6-5637405743ae",
+   "datum": "2026-12-16",
+   "omschrijving": "Binnenlandse overschrijvingen - SEPA credit transfers : Overschrijving te uwen gunste | Netto bedrag: 50,000 : RINV/2026/00055 | BELGIAN DOGGOSWIJTEVELDSTRAAT         40         9552  BORSBEKE",
+   "bedrag": -50.0,
+   "contact": "BELGIAN DOGGOS"
   }
  ],
  "leveranciers_van": "2026-04-01",
