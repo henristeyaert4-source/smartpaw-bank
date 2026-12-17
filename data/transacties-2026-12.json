@@ -48,6 +48,18 @@
   "soort": "PMNT-RCDT-ESCT"
  },
  {
+  "id": "ponto-54423cf3-9cfb-47d0-bb6e-028907c73979",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-15",
+  "bedrag": 54.9,
+  "munt": "EUR",
+  "tegenpartij": "BOLCOM BV",
+  "tegenrekening": "NL45INGB0000257133",
+  "mededeling": "BOLCOM BV Overschrijving NL45 INGB 0000 2571 33 BIC: INGBNL2A BETALING BOL.COM 3916988906979. ZIE VERKOOPACCOUNT (1764709) VOOR FACTUUR.",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
   "id": "ponto-e962e5de-82a0-491c-9ecb-1d95fbbcd70c",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
