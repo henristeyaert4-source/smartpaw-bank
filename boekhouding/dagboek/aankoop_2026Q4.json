@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 52,
   "te boeken": 19,
-  "factuur ontbreekt": 6
+  "factuur ontbreekt": 8
  },
  "bedrag": {
   "in Yuki": 37986.96,
   "te boeken": 8078.7,
-  "factuur ontbreekt": 398.1
+  "factuur ontbreekt": 488.81
  },
  "per_rekening": [
   {
@@ -63,6 +63,13 @@
    "btw": 211.27
   },
   {
+   "rekening": "611030",
+   "naam": "PORTKOSTEN",
+   "aantal": 16,
+   "maatstaf": 230.54,
+   "btw": 45.07
+  },
+  {
    "rekening": "616501",
    "naam": "RECLAME ZONDER MERK",
    "aantal": 3,
@@ -70,17 +77,17 @@
    "btw": 0.0
   },
   {
-   "rekening": "611030",
-   "naam": "PORTKOSTEN",
-   "aantal": 15,
-   "maatstaf": 221.69,
-   "btw": 43.21
-  },
-  {
    "rekening": "616620",
    "naam": "Beurzen en tentoonstellingen",
    "aantal": 1,
    "maatstaf": 108.9,
+   "btw": 0.0
+  },
+  {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 2,
+   "maatstaf": 83.53,
    "btw": 0.0
   },
   {
@@ -110,13 +117,6 @@
    "aantal": 1,
    "maatstaf": 33.75,
    "btw": 7.09
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 1,
-   "maatstaf": 3.53,
-   "btw": 0.0
   }
  ],
  "lijnen": [
@@ -335,6 +335,58 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-08)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "ponto-96276ce7-85d9-47ff-a5b7-ce6298f14241",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-16",
+   "betaald_op": "2026-12-16",
+   "leverancier": "Maveda HK999077 Sheung Wan Betaling met KBC-Debetk",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Maveda HK999077 Sheung Wan Betaling met KBC-Debetkaart Business via Ba",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 80.0,
+   "maatstaf": 80.0,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
+  },
+  {
+   "id": "ponto-1e914215-b5af-4a22-9275-b1c80eddc099",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-16",
+   "betaald_op": "2026-12-16",
+   "leverancier": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetka",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Ban",
+   "rekening": "611030",
+   "rekening_naam": "PORTKOSTEN",
+   "rekening_bron": "Yuki: bpost = PORTKOSTEN",
+   "btw_code": "BE21",
+   "btw_uitleg": "Yuki: 21%",
+   "roosters": "82 · 59",
+   "incl": 10.71,
+   "maatstaf": 8.85,
+   "btw": 1.86,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": false
   },
   {
    "id": "ponto-ca0c7d3c-f6da-4531-bcd3-8e49dbeca997",

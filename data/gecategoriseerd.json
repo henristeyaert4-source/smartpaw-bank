@@ -1,5 +1,47 @@
 [
  {
+  "id": "ponto-b7552154-a554-42fd-9eeb-41e6e9a22874",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-16",
+  "bedrag": 3081.59,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT",
+  "categorie": "Omzet webshop (Shopify)",
+  "bedrag_eur": 3081.59
+ },
+ {
+  "id": "ponto-96276ce7-85d9-47ff-a5b7-ce6298f14241",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-16",
+  "bedrag": -80.0,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "Maveda HK999077 Sheung Wan Betaling met KBC-Debetkaart Business via Bancontact 17-12-2026 om 14.43 uur 5559 20XX XXXX 6896 GIELEN KAYDEE Info van de handelaar: 7M6NBNC SP MAVEDA",
+  "soort": "PMNT-CCRD-POSD",
+  "categorie": "Te bekijken",
+  "bedrag_eur": -80.0
+ },
+ {
+  "id": "ponto-1e914215-b5af-4a22-9275-b1c80eddc099",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-16",
+  "bedrag": -10.71,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "BPOST NV BE1000 BRUXELLES Betaling met KBC-Debetkaart Business via Bancontact 17-12-2026 om 10.32 uur 5559 20XX XXXX 6564 STEYAERT HENRI Info van de handelaar: 331893390443 by Multisafepay",
+  "soort": "PMNT-CCRD-POSD",
+  "categorie": "Verzending & retours (overig)",
+  "bedrag_eur": -10.71
+ },
+ {
   "id": "ponto-ca0c7d3c-f6da-4531-bcd3-8e49dbeca997",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
