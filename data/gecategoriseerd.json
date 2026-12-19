@@ -25,7 +25,7 @@
   "mededeling": "Facebook",
   "soort": "card_payment",
   "status": "pending",
-  "categorie": "Te bekijken",
+  "categorie": "Ads Meta",
   "bedrag_eur": -800.59
  },
  {
@@ -55,7 +55,7 @@
   "mededeling": "Facebook",
   "soort": "card_payment",
   "status": "declined",
-  "categorie": "Te bekijken",
+  "categorie": "Intern (geweigerd, geen beweging)",
   "bedrag_eur": -800.0
  },
  {
@@ -959,7 +959,7 @@
   "mededeling": "Facebook",
   "soort": "card_payment",
   "status": "completed",
-  "categorie": "Te bekijken",
+  "categorie": "Ads Meta",
   "bedrag_eur": -700.25
  },
  {
@@ -974,7 +974,7 @@
   "mededeling": "Facebook",
   "soort": "card_payment",
   "status": "completed",
-  "categorie": "Te bekijken",
+  "categorie": "Ads Meta",
   "bedrag_eur": 0.0
  },
  {

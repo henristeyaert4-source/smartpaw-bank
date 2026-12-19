@@ -919,5 +919,14 @@
   "soort": "uitleg",
   "label": "Terugstorting bpost-betaling 267021148 (€15,38, MultiSafepay 17/12)",
   "uitleg": "MultiSafepay (betaaldienst van bpost) stortte de betaling van 14/12 (€15,38, factuur bpost 267021148) terug 'ivm geen kenmerk betaling'. Geen kost of opbrengst; de factuur staat weer open en moet opnieuw betaald worden."
+ },
+ "rev-057eae94-c1f4-e316-02c0-046a6efff127-057eae94-c1f4-e316-0000-046a6efff127": {
+  "soort": "meta",
+  "label": "Meta-kwitantie 30043330545352316-29917417991276900 (2026-12-19)",
+  "transactie_id": "30043330545352316-29917417991276900",
+  "leverancier": "Meta Platforms Ireland",
+  "datum": "2026-12-19",
+  "bedrag": 800.59,
+  "btw_type": "EU (verlegd)"
  }
 }

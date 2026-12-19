@@ -675,7 +675,7 @@
    "maand": "2026-12",
    "orders": 128,
    "stuks": 472,
-   "omzet_shopify": 12020.34,
+   "omzet_shopify": 11809.1,
    "omzet_bol": 45.37,
    "bol": {
     "bron": "raming uit bankuitbetalingen",
@@ -684,14 +684,14 @@
     "bijdrage": 24.95
    },
    "korting": 20164.52,
-   "retours": 556.61,
+   "retours": 767.85,
    "kostprijs": 3925.91,
    "fulfilment": 1494.54,
    "fulfilment_bron": "raming: tarieven × 0.799 (gekalibreerd op de laatste Widem-facturen); opslag en admin bij de vaste kosten",
    "fulfilment_widem": null,
-   "betaalkosten": 365.98,
-   "brutomarge": 6279.29,
-   "ads_meta": 2915.73,
+   "betaalkosten": 360.7,
+   "brutomarge": 6073.33,
+   "ads_meta": 2916.2,
    "ads_google": 0,
    "vaste_kosten": 4185.31,
    "vaste_detail": {
@@ -706,8 +706,8 @@
     "Verzending & retours (overig)": 90.21,
     "Widem opslag + admin (raming, tot de factuur er is)": 210.0
    },
-   "resultaat": -821.75,
-   "roas": 5.02,
+   "resultaat": -1028.18,
+   "roas": 4.95,
    "trueprofit": null,
    "verschil_tp": null
   }
@@ -719,10 +719,10 @@
    "omzet": 82067.91,
    "kostprijs": 27945.34,
    "fulfilment": 8697.46,
-   "betaalkosten": 3299.81,
-   "marge_voor_ads": 42125.3,
-   "ads": 43043.92,
-   "na_ads": -918.62,
+   "betaalkosten": 3295.65,
+   "marge_voor_ads": 42129.46,
+   "ads": 43044.29,
+   "na_ads": -914.83,
    "roas_nodig": 2.36,
    "roas": 2.31
   },
@@ -732,25 +732,25 @@
    "omzet": 30256.03,
    "kostprijs": 10759.14,
    "fulfilment": 6594.03,
-   "betaalkosten": 1092.06,
-   "marge_voor_ads": 11810.8,
-   "ads": 13151.57,
-   "na_ads": -1340.77,
+   "betaalkosten": 1090.94,
+   "marge_voor_ads": 11811.91,
+   "ads": 13151.67,
+   "na_ads": -1339.76,
    "roas_nodig": 3.1,
    "roas": 2.78
   },
   {
    "lijn": "Voerbakken",
    "stuks": 411,
-   "omzet": 11643.8,
+   "omzet": 11432.56,
    "kostprijs": 6380.17,
    "fulfilment": 2911.53,
    "betaalkosten": 574.39,
-   "marge_voor_ads": 1777.71,
+   "marge_voor_ads": 1566.47,
    "ads": 4418.33,
-   "na_ads": -2640.62,
-   "roas_nodig": 7.93,
-   "roas": 3.19
+   "na_ads": -2851.86,
+   "roas_nodig": 8.83,
+   "roas": 3.13
   },
   {
    "lijn": "Overig",
@@ -791,9 +791,9 @@
   {
    "sku": "(oud, zonder SKU)",
    "stuks": 218,
-   "omzet": 5657.36,
+   "omzet": 5446.12,
    "kostprijs": 3173.42,
-   "marge_voor_fulfilment": 2483.94
+   "marge_voor_fulfilment": 2272.7
   },
   {
    "sku": "TK-WF007L",

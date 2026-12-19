@@ -4,13 +4,13 @@
  "tot": "2026-12-31",
  "telling": {
   "in Yuki": 52,
-  "te boeken": 20,
-  "factuur ontbreekt": 10
+  "te boeken": 21,
+  "factuur ontbreekt": 8
  },
  "bedrag": {
   "in Yuki": 37986.96,
-  "te boeken": 8089.41,
-  "factuur ontbreekt": 2188.68
+  "te boeken": 8890.0,
+  "factuur ontbreekt": 588.09
  },
  "per_rekening": [
   {
@@ -23,8 +23,8 @@
   {
    "rekening": "616502",
    "naam": "RECLAME MET MERK",
-   "aantal": 9,
-   "maatstaf": 7743.6,
+   "aantal": 10,
+   "maatstaf": 8544.19,
    "btw": 0.0
   },
   {
@@ -47,13 +47,6 @@
    "aantal": 21,
    "maatstaf": 2151.56,
    "btw": 34.82
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 5,
-   "maatstaf": 1794.11,
-   "btw": 0.0
   },
   {
    "rekening": "615200",
@@ -81,6 +74,13 @@
    "naam": "RECLAME ZONDER MERK",
    "aantal": 3,
    "maatstaf": 227.7,
+   "btw": 0.0
+  },
+  {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 3,
+   "maatstaf": 193.52,
    "btw": 0.0
   },
   {
@@ -338,50 +338,24 @@
   },
   {
    "id": "rev-057eae94-c1f4-e316-02c0-046a6efff127-057eae94-c1f4-e316-0000-046a6efff127",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
    "factuurdatum": "2026-12-19",
    "betaald_op": "2026-12-19",
-   "leverancier": "Facebook",
+   "leverancier": "Meta Platforms Ireland",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "30043330545352316-29917417991276900",
+   "document": "Meta-kwitantie 30043330545352316-29917417991276900 (2026-12-19)",
    "asset_id": null,
    "omschrijving": "Facebook",
-   "rekening": null,
-   "rekening_naam": "?",
-   "rekening_bron": "volgens platformcategorie",
+   "rekening": "616502",
+   "rekening_naam": "RECLAME MET MERK",
+   "rekening_bron": "Yuki: Meta = RECLAME MET MERK",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",
    "roosters": "?",
    "incl": 800.59,
    "maatstaf": 800.59,
-   "btw": 0.0,
-   "verlegde_btw": 0.0,
-   "betaald_via": "550001",
-   "betaald_via_naam": "Revolut EUR",
-   "nakijken": true
-  },
-  {
-   "id": "rev-057eae2a-b492-e3ab-02c0-047812d30386-057eae2a-b492-e3ab-0000-047812d30386",
-   "status": "factuur ontbreekt",
-   "yuki_id": null,
-   "factuurdatum": "2026-12-19",
-   "betaald_op": "2026-12-19",
-   "leverancier": "Facebook",
-   "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
-   "asset_id": null,
-   "omschrijving": "Facebook",
-   "rekening": null,
-   "rekening_naam": "?",
-   "rekening_bron": "volgens platformcategorie",
-   "btw_code": "?",
-   "btw_uitleg": "btw-behandeling nakijken",
-   "roosters": "?",
-   "incl": 800.0,
-   "maatstaf": 800.0,
    "btw": 0.0,
    "verlegde_btw": 0.0,
    "betaald_via": "550001",

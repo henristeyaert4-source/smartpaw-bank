@@ -38,7 +38,7 @@ REGELS = [
     (r"WIDEM", "Widem (fulfilment, vracht, invoer)"),
     (r"BPOST|POSTNL|RETURNGO", "Verzending & retours (overig)"),
     # marketing
-    (r"FACEBK|METAPAY|FB\.ME", "Ads Meta"),
+    (r"FACEBK|METAPAY|FB\.ME|^FACEBOOK\b", "Ads Meta"),
     (r"GOOGLE ADS|GOOGLE\s*\*?ADS", "Ads Google"),
     (r"ADVANCEMEDIA|DIGITAL LEADER|FIVERR|HIGGSFIELD|DRUKBEDRIJF|PRINTDEAL|HOLO AI|VANWEZEMAEL", "Marketing & content"),
     (r"FINDAJOB", "Personeel (student)"),
@@ -78,6 +78,9 @@ HEEFT_PAYPAL = False
 
 def categorie(r):
     t = f"{r.get('tegenpartij','')} {r.get('mededeling','')}".upper().strip()
+    # 19/12: geweigerde/teruggedraaide kaartbetalingen (Revolut) zijn geen geldbeweging
+    if r.get("status") in ("declined", "reverted", "failed"):
+        return "Intern (geweigerd, geen beweging)"
     if r.get("bron") == "PayPal":
         code = r.get("soort", "")
         if code == "FEE":
