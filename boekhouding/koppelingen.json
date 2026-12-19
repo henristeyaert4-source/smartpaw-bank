@@ -914,5 +914,10 @@
   "datum": "2026-12-17",
   "bedrag": -10.71,
   "btw": 1.86
+ },
+ "ponto-f4f1075f-2542-4db0-b164-21eeb421cbe5": {
+  "soort": "uitleg",
+  "label": "Terugstorting bpost-betaling 267021148 (€15,38, MultiSafepay 17/12)",
+  "uitleg": "MultiSafepay (betaaldienst van bpost) stortte de betaling van 14/12 (€15,38, factuur bpost 267021148) terug 'ivm geen kenmerk betaling'. Geen kost of opbrengst; de factuur staat weer open en moet opnieuw betaald worden."
  }
 }
