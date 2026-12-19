@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 52,
   "te boeken": 20,
-  "factuur ontbreekt": 7
+  "factuur ontbreekt": 8
  },
  "bedrag": {
   "in Yuki": 37986.96,
   "te boeken": 8089.41,
-  "factuur ontbreekt": 478.1
+  "factuur ontbreekt": 588.09
  },
  "per_rekening": [
   {
@@ -77,17 +77,17 @@
    "btw": 0.0
   },
   {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 3,
+   "maatstaf": 193.52,
+   "btw": 0.0
+  },
+  {
    "rekening": "616620",
    "naam": "Beurzen en tentoonstellingen",
    "aantal": 1,
    "maatstaf": 108.9,
-   "btw": 0.0
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 2,
-   "maatstaf": 83.53,
    "btw": 0.0
   },
   {
@@ -335,6 +335,32 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-08)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "ponto-5df0eda3-9100-4def-afa1-731a8fa6bc8d",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-17",
+   "betaald_op": "2026-12-17",
+   "leverancier": "HENRI REVOLUT",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "HENRI REVOLUT Instantoverschrijving LT60 3250 0910 0383 7483 BIC: REVO",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 109.99,
+   "maatstaf": 109.99,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550000",
+   "betaald_via_naam": "KBC zichtrekening",
+   "nakijken": true
   },
   {
    "id": "ponto-96276ce7-85d9-47ff-a5b7-ce6298f14241",
@@ -2183,7 +2209,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-18",
+ "yuki_opgehaald": "2026-12-19",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-18"
+ "bijgewerkt": "2026-12-19"
 }

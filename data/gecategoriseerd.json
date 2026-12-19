@@ -1,5 +1,47 @@
 [
  {
+  "id": "ponto-f4f1075f-2542-4db0-b164-21eeb421cbe5",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-17",
+  "bedrag": 15.38,
+  "munt": "EUR",
+  "tegenpartij": "STICHTING INZAKE MULTISAFEPAY",
+  "tegenrekening": "NL89DEUT0319887812",
+  "mededeling": "STICHTING INZAKE MULTISAFEPAY Overschrijving NL89 DEUT 0319 8878 12 BIC: DEUTNL2AXXX 100101 TXID 1797413019105316 TERUGSTORTING IVM GEEN KENMERK BETALING",
+  "soort": "PMNT-RCDT-ESCT",
+  "categorie": "Te bekijken",
+  "bedrag_eur": 15.38
+ },
+ {
+  "id": "ponto-5df0eda3-9100-4def-afa1-731a8fa6bc8d",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-17",
+  "bedrag": -109.99,
+  "munt": "EUR",
+  "tegenpartij": "HENRI REVOLUT",
+  "tegenrekening": "LT603250091003837483",
+  "mededeling": "HENRI REVOLUT Instantoverschrijving LT60 3250 0910 0383 7483 BIC: REVOLT21XXX Capcutpro 15.11 uur KBC Mobile",
+  "soort": "PMNT-IRCT-ESCT",
+  "categorie": "Te bekijken",
+  "bedrag_eur": -109.99
+ },
+ {
+  "id": "ponto-213e8c1c-e789-4950-8424-77705ba420fb",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-17",
+  "bedrag": 621.0,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT",
+  "categorie": "Omzet webshop (Shopify)",
+  "bedrag_eur": 621.0
+ },
+ {
   "id": "ponto-b7552154-a554-42fd-9eeb-41e6e9a22874",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",

@@ -231,8 +231,8 @@
   },
   {
    "maand": "2026-12",
-   "Omzet webshop (Shopify)": 13736.45,
-   "Te bekijken": -348.13,
+   "Te bekijken": -442.74,
+   "Omzet webshop (Shopify)": 14357.45,
    "Verzending & retours (overig)": -109.16,
    "Marketing & content": -2061.7,
    "Aflossing KBC-krediet": -533.88,
@@ -341,6 +341,20 @@
    "mededeling": "7CATS2026111102"
   },
   {
+   "datum": "2026-12-17",
+   "bron": "KBC",
+   "bedrag": 15.38,
+   "tegenpartij": "STICHTING INZAKE MULTISAFEPAY",
+   "mededeling": "STICHTING INZAKE MULTISAFEPAY Overschrijving NL89 DEUT 0319 8878 12 BIC: DEUTNL2AXXX 100101 TXID 1797413019105316 TERUGSTORTING IVM GEEN KENMERK BETALING"
+  },
+  {
+   "datum": "2026-12-17",
+   "bron": "KBC",
+   "bedrag": -109.99,
+   "tegenpartij": "HENRI REVOLUT",
+   "mededeling": "HENRI REVOLUT Instantoverschrijving LT60 3250 0910 0383 7483 BIC: REVOLT21XXX Capcutpro 15.11 uur KBC Mobile"
+  },
+  {
    "datum": "2026-12-16",
    "bron": "KBC",
    "bedrag": -80.0,
@@ -369,5 +383,5 @@
    "mededeling": "ISABEL NV Domiciliëring SDD26319799-5640542547 2011033020261025 SCOR BBA 202630444654"
   }
  ],
- "bijgewerkt": "2026-12-18T09:28:41+00:00"
+ "bijgewerkt": "2026-12-19T04:56:01+00:00"
 }
