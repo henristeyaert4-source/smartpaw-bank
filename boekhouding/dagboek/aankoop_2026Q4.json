@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 52,
   "te boeken": 20,
-  "factuur ontbreekt": 8
+  "factuur ontbreekt": 10
  },
  "bedrag": {
   "in Yuki": 37986.96,
   "te boeken": 8089.41,
-  "factuur ontbreekt": 588.09
+  "factuur ontbreekt": 2188.68
  },
  "per_rekening": [
   {
@@ -49,6 +49,13 @@
    "btw": 34.82
   },
   {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 5,
+   "maatstaf": 1794.11,
+   "btw": 0.0
+  },
+  {
    "rekening": "615200",
    "naam": "Erelonen boekhouders en accountants",
    "aantal": 5,
@@ -74,13 +81,6 @@
    "naam": "RECLAME ZONDER MERK",
    "aantal": 3,
    "maatstaf": 227.7,
-   "btw": 0.0
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 3,
-   "maatstaf": 193.52,
    "btw": 0.0
   },
   {
@@ -335,6 +335,58 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-08)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "rev-057eae94-c1f4-e316-02c0-046a6efff127-057eae94-c1f4-e316-0000-046a6efff127",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-19",
+   "betaald_op": "2026-12-19",
+   "leverancier": "Facebook",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Facebook",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 800.59,
+   "maatstaf": 800.59,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550001",
+   "betaald_via_naam": "Revolut EUR",
+   "nakijken": true
+  },
+  {
+   "id": "rev-057eae2a-b492-e3ab-02c0-047812d30386-057eae2a-b492-e3ab-0000-047812d30386",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-19",
+   "betaald_op": "2026-12-19",
+   "leverancier": "Facebook",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Facebook",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 800.0,
+   "maatstaf": 800.0,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550001",
+   "betaald_via_naam": "Revolut EUR",
+   "nakijken": true
   },
   {
    "id": "ponto-5df0eda3-9100-4def-afa1-731a8fa6bc8d",
