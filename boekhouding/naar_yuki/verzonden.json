@@ -181,5 +181,15 @@
   "bedrag": 800.0,
   "map": 1,
   "betaalwijze": 4
+ },
+ "0ca11509b1dcda687d94fd9f310c016f": {
+  "yuki_document": "0407664f-b73d-4211-a6ea-ad60e9b69fdb",
+  "op": "2026-12-22",
+  "regels": [
+   "ponto-60931dbd-0598-4dbb-9021-178bfa26c537"
+  ],
+  "bedrag": 108.9,
+  "map": 1,
+  "betaalwijze": 4
  }
 }

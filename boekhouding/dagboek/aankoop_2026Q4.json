@@ -3,13 +3,13 @@
  "van": "2026-10-01",
  "tot": "2026-12-31",
  "telling": {
-  "in Yuki": 52,
-  "te boeken": 21,
+  "in Yuki": 53,
+  "te boeken": 20,
   "factuur ontbreekt": 8
  },
  "bedrag": {
-  "in Yuki": 37986.96,
-  "te boeken": 8890.0,
+  "in Yuki": 38095.86,
+  "te boeken": 8781.1,
   "factuur ontbreekt": 588.09
  },
  "per_rekening": [
@@ -728,8 +728,8 @@
   },
   {
    "id": "ponto-60931dbd-0598-4dbb-9021-178bfa26c537",
-   "status": "te boeken",
-   "yuki_id": null,
+   "status": "in Yuki",
+   "yuki_id": "0407664f-b73d-4211-a6ea-ad60e9b69fdb",
    "factuurdatum": "2026-11-24",
    "betaald_op": "2026-12-07",
    "leverancier": "Gentrepreneur (BE0633.692.189)",
