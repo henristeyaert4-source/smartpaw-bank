@@ -691,7 +691,7 @@
    "fulfilment_widem": null,
    "betaalkosten": 459.33,
    "brutomarge": 7864.97,
-   "ads_meta": 3383.02,
+   "ads_meta": 3383.25,
    "ads_google": 0,
    "vaste_kosten": 4185.31,
    "vaste_detail": {
@@ -706,7 +706,7 @@
     "Verzending & retours (overig)": 90.21,
     "Widem opslag + admin (raming, tot de factuur er is)": 210.0
    },
-   "resultaat": 296.64,
+   "resultaat": 296.41,
    "roas": 5.43,
    "trueprofit": null,
    "verschil_tp": null
@@ -721,8 +721,8 @@
    "fulfilment": 8941.97,
    "betaalkosten": 3382.24,
    "marge_voor_ads": 43739.78,
-   "ads": 43511.21,
-   "na_ads": 228.57,
+   "ads": 43511.44,
+   "na_ads": 228.34,
    "roas_nodig": 2.35,
    "roas": 2.36
   },
