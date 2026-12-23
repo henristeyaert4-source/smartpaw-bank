@@ -1,5 +1,17 @@
 [
  {
+  "id": "ponto-42a5657b-cf21-4e9d-82d4-e9b89fe8dd36",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-21",
+  "bedrag": 1027.6,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
   "id": "ponto-9241318c-1be8-4f2a-af0b-b99a09949e08",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",
