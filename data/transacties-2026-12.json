@@ -1,5 +1,29 @@
 [
  {
+  "id": "ponto-782edd9e-a6e1-487d-8824-cc2eba2c7b63",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-22",
+  "bedrag": 80.0,
+  "munt": "EUR",
+  "tegenpartij": "PPRO PAYMENT SERVICES SA",
+  "tegenrekening": "BE19739020856112",
+  "mededeling": "PPRO PAYMENT SERVICES SA Overschrijving BE19 7390 2085 6112 BIC: KREDBEBB REFUND Opdrachtref.: 7IATCPY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
+  "id": "ponto-730e728a-d5cf-48bc-b9f1-c0dbcaa2852a",
+  "bron": "KBC",
+  "rekening": "SMARTPAW VOF",
+  "datum": "2026-12-22",
+  "bedrag": 1574.57,
+  "munt": "EUR",
+  "tegenpartij": "STRIPE",
+  "tegenrekening": "NL41CITI2032304805",
+  "mededeling": "STRIPE Overschrijving NL41 CITI 2032 3048 05 BIC: CITINL2X SHOPIFY",
+  "soort": "PMNT-RCDT-ESCT"
+ },
+ {
   "id": "ponto-42a5657b-cf21-4e9d-82d4-e9b89fe8dd36",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",

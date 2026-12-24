@@ -232,9 +232,9 @@
   },
   {
    "maand": "2026-12",
-   "Omzet webshop (Shopify)": 16024.07,
+   "Te bekijken": -362.74,
+   "Omzet webshop (Shopify)": 17598.64,
    "Ads Meta": -800.59,
-   "Te bekijken": -442.74,
    "Verzending & retours (overig)": -109.16,
    "Marketing & content": -2061.7,
    "Aflossing KBC-krediet": -533.88,
@@ -329,6 +329,13 @@
    "mededeling": "7CATS2026111102"
   },
   {
+   "datum": "2026-12-22",
+   "bron": "KBC",
+   "bedrag": 80.0,
+   "tegenpartij": "PPRO PAYMENT SERVICES SA",
+   "mededeling": "PPRO PAYMENT SERVICES SA Overschrijving BE19 7390 2085 6112 BIC: KREDBEBB REFUND Opdrachtref.: 7IATCPY"
+  },
+  {
    "datum": "2026-12-17",
    "bron": "KBC",
    "bedrag": 15.38,
@@ -371,5 +378,5 @@
    "mededeling": "ISABEL NV Domiciliëring SDD26319799-5640542547 2011033020261025 SCOR BBA 202630444654"
   }
  ],
- "bijgewerkt": "2026-12-23T09:52:20+00:00"
+ "bijgewerkt": "2026-12-24T04:56:18+00:00"
 }
