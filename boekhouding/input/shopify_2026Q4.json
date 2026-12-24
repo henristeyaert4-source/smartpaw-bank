@@ -1,16 +1,16 @@
 {
- "_bron": "Shopify Analytics, opgehaald 23/12/2026, 1/10 t/m 22/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway). '(geen land ingevuld)' = vooral kassaverkopen (Point of Sale, 6/12 en 12/12) en €0-pre-orderverzendingen.",
+ "_bron": "Shopify Analytics, opgehaald 24/12/2026, 1/10 t/m 23/12 (FROM sales ... GROUP BY billing_country; FROM payments ... GROUP BY payment_gateway). '(geen land ingevuld)' = vooral kassaverkopen (Point of Sale, 6/12 en 12/12) en €0-pre-orderverzendingen.",
  "per_land": [
   {
    "land": "België",
-   "orders": 467,
-   "bruto": 46999.4,
-   "korting": -7923.22,
+   "orders": 472,
+   "bruto": 47725.27,
+   "korting": -7966.25,
    "retours": -1961.95,
-   "netto": 37114.23,
+   "netto": 37797.07,
    "verzending": 193.54,
-   "btw": 7953.75,
-   "totaal": 45261.52
+   "btw": 8097.16,
+   "totaal": 46087.77
   },
   {
    "land": "(geen land ingevuld)",
@@ -25,14 +25,14 @@
   },
   {
    "land": "Nederland",
-   "orders": 28,
-   "bruto": 2604.01,
+   "orders": 29,
+   "bruto": 2705.87,
    "korting": -404.44,
    "retours": -565.88,
-   "netto": 1633.69,
+   "netto": 1735.55,
    "verzending": 14.88,
-   "btw": 374.56,
-   "totaal": 2023.13
+   "btw": 395.94,
+   "totaal": 2146.37
   },
   {
    "land": "Portugal",
@@ -49,9 +49,9 @@
  "per_betaalwijze": [
   {
    "betaalwijze": "Shopify Payments (kaart, Bancontact, Klarna, …)",
-   "bruto": 51525.09,
+   "bruto": 52474.58,
    "terugbetaald": -2353.81,
-   "netto": 49171.28
+   "netto": 50120.77
   },
   {
    "betaalwijze": "Contant (kassa)",
@@ -70,7 +70,7 @@
   "2026-10": 256.77,
   "2026-11": 362.77,
   "_bron": "TrueProfit transactionFees (okt volledig); nov en dec 2,5% van total_sales (TrueProfit opgezegd)",
-  "2026-12": 469.51
+  "2026-12": 493.24
  },
  "oss_eu_b2c": {
   "_uitleg": "Netto verkoop excl. btw aan klanten in andere EU-landen (Shopify, factuurland). bol.com niet inbegrepen (land per bestelling onbekend).",
@@ -91,10 +91,10 @@
    "09": 3257.23,
    "10": 866.08,
    "11": 380.75,
-   "12": 386.86
+   "12": 488.72
   },
-  "2026 (t/m 22/12)": {
-   "Nederland": 6981.12,
+  "2026 (t/m 23/12)": {
+   "Nederland": 7082.98,
    "Frankrijk": 13.08,
    "Luxemburg": 117.54,
    "Portugal": 19.82

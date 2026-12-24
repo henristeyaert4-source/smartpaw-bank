@@ -673,9 +673,9 @@
   },
   {
    "maand": "2026-12",
-   "orders": 162,
-   "stuks": 590,
-   "omzet_shopify": 15405.05,
+   "orders": 168,
+   "stuks": 612,
+   "omzet_shopify": 16189.75,
    "omzet_bol": 45.37,
    "bol": {
     "bron": "raming uit bankuitbetalingen",
@@ -683,15 +683,15 @@
     "kostprijs_fulfilment": 20.42,
     "bijdrage": 24.95
    },
-   "korting": 20358.47,
+   "korting": 20401.5,
    "retours": 767.85,
-   "kostprijs": 5047.23,
-   "fulfilment": 1884.64,
+   "kostprijs": 5294.45,
+   "fulfilment": 1954.92,
    "fulfilment_bron": "raming: tarieven × 0.799 (gekalibreerd op de laatste Widem-facturen); opslag en admin bij de vaste kosten",
    "fulfilment_widem": null,
-   "betaalkosten": 469.51,
-   "brutomarge": 8049.04,
-   "ads_meta": 3523.42,
+   "betaalkosten": 493.24,
+   "brutomarge": 8492.51,
+   "ads_meta": 3683.59,
    "ads_google": 0,
    "vaste_kosten": 4185.31,
    "vaste_detail": {
@@ -706,8 +706,8 @@
     "Verzending & retours (overig)": 90.21,
     "Widem opslag + admin (raming, tot de factuur er is)": 210.0
    },
-   "resultaat": 340.31,
-   "roas": 5.33,
+   "resultaat": 623.61,
+   "roas": 5.36,
    "trueprofit": null,
    "verschil_tp": null
   }
@@ -715,53 +715,53 @@
  "lijnen": [
   {
    "lijn": "FurVac",
-   "stuks": 1874,
-   "omzet": 85131.77,
-   "kostprijs": 28895.74,
-   "fulfilment": 8961.14,
-   "betaalkosten": 3389.96,
-   "marge_voor_ads": 43884.93,
-   "ads": 43651.61,
-   "na_ads": 233.32,
+   "stuks": 1884,
+   "omzet": 85791.13,
+   "kostprijs": 29106.34,
+   "fulfilment": 9011.52,
+   "betaalkosten": 3410.47,
+   "marge_voor_ads": 44262.8,
+   "ads": 43811.78,
+   "na_ads": 451.02,
    "roas_nodig": 2.35,
-   "roas": 2.36
+   "roas": 2.37
   },
   {
    "lijn": "Fonteinen",
-   "stuks": 2171,
-   "omzet": 30720.53,
-   "kostprijs": 10900.06,
-   "fulfilment": 6682.86,
-   "betaalkosten": 1105.44,
-   "marge_voor_ads": 12032.16,
+   "stuks": 2176,
+   "omzet": 30822.39,
+   "kostprijs": 10936.68,
+   "fulfilment": 6687.78,
+   "betaalkosten": 1108.66,
+   "marge_voor_ads": 12089.27,
    "ads": 13151.57,
-   "na_ads": -1119.41,
-   "roas_nodig": 3.09,
-   "roas": 2.83
+   "na_ads": -1062.3,
+   "roas_nodig": 3.08,
+   "roas": 2.84
   },
   {
    "lijn": "Voerbakken",
-   "stuks": 412,
-   "omzet": 11495.36,
+   "stuks": 413,
+   "omzet": 11518.84,
    "kostprijs": 6410.17,
-   "fulfilment": 2920.62,
+   "fulfilment": 2929.72,
    "betaalkosten": 574.39,
-   "marge_voor_ads": 1590.18,
+   "marge_voor_ads": 1604.57,
    "ads": 4418.33,
-   "na_ads": -2828.15,
-   "roas_nodig": 8.75,
+   "na_ads": -2813.76,
+   "roas_nodig": 8.69,
    "roas": 3.15
   },
   {
    "lijn": "Overig",
-   "stuks": 245,
+   "stuks": 251,
    "omzet": 31.07,
    "kostprijs": 412.0,
-   "fulfilment": 240.78,
+   "fulfilment": 246.68,
    "betaalkosten": 2.02,
-   "marge_voor_ads": -623.73,
+   "marge_voor_ads": -629.63,
    "ads": 4.34,
-   "na_ads": -628.07,
+   "na_ads": -633.97,
    "roas_nodig": null,
    "roas": 8.67
   }
@@ -769,10 +769,10 @@
  "producten": [
   {
    "sku": "Furvac",
-   "stuks": 477,
-   "omzet": 55378.34,
-   "kostprijs": 20465.8,
-   "marge_voor_fulfilment": 34912.54
+   "stuks": 482,
+   "omzet": 56013.84,
+   "kostprijs": 20669.8,
+   "marge_voor_fulfilment": 35344.04
   },
   {
    "sku": "BaseUnit",
@@ -790,10 +790,10 @@
   },
   {
    "sku": "(oud, zonder SKU)",
-   "stuks": 218,
-   "omzet": 5446.12,
+   "stuks": 219,
+   "omzet": 5469.6,
    "kostprijs": 3173.42,
-   "marge_voor_fulfilment": 2272.7
+   "marge_voor_fulfilment": 2296.18
   },
   {
    "sku": "TK-WF007L",
@@ -804,10 +804,10 @@
   },
   {
    "sku": "WF315",
-   "stuks": 81,
-   "omzet": 4354.97,
-   "kostprijs": 2221.02,
-   "marge_voor_fulfilment": 2133.95
+   "stuks": 82,
+   "omzet": 4414.71,
+   "kostprijs": 2248.44,
+   "marge_voor_fulfilment": 2166.27
   },
   {
    "sku": "Needle Comb",
@@ -887,18 +887,18 @@
    "marge_voor_fulfilment": 1222.16
   },
   {
+   "sku": "FF015",
+   "stuks": 119,
+   "omzet": 1286.2,
+   "kostprijs": 273.7,
+   "marge_voor_fulfilment": 1012.5
+  },
+  {
    "sku": "Anti-static Brush",
    "stuks": 113,
    "omzet": 1260.01,
    "kostprijs": 234.55,
    "marge_voor_fulfilment": 1025.46
-  },
-  {
-   "sku": "FF015",
-   "stuks": 115,
-   "omzet": 1244.08,
-   "kostprijs": 264.5,
-   "marge_voor_fulfilment": 979.58
   },
   {
    "sku": "FF015-PRE",
@@ -916,10 +916,10 @@
   },
   {
    "sku": "Hepa-filter",
-   "stuks": 170,
-   "omzet": 944.32,
-   "kostprijs": 224.4,
-   "marge_voor_fulfilment": 719.92
+   "stuks": 175,
+   "omzet": 968.18,
+   "kostprijs": 231.0,
+   "marge_voor_fulfilment": 737.18
   },
   {
    "sku": "FF007-PRE",
@@ -1056,7 +1056,7 @@
   },
   {
    "sku": "FANTAIL-BOT",
-   "stuks": 114,
+   "stuks": 120,
    "omzet": 0.0,
    "kostprijs": 0.0,
    "marge_voor_fulfilment": 0.0
