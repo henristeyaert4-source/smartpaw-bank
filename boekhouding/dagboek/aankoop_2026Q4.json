@@ -5,12 +5,12 @@
  "telling": {
   "in Yuki": 53,
   "te boeken": 20,
-  "factuur ontbreekt": 8
+  "factuur ontbreekt": 9
  },
  "bedrag": {
   "in Yuki": 38095.86,
   "te boeken": 8781.1,
-  "factuur ontbreekt": 588.09
+  "factuur ontbreekt": 12353.88
  },
  "per_rekening": [
   {
@@ -19,6 +19,13 @@
    "aantal": 5,
    "maatstaf": 15428.82,
    "btw": 2022.08
+  },
+  {
+   "rekening": null,
+   "naam": "?",
+   "aantal": 4,
+   "maatstaf": 11959.31,
+   "btw": 0.0
   },
   {
    "rekening": "616502",
@@ -74,13 +81,6 @@
    "naam": "RECLAME ZONDER MERK",
    "aantal": 3,
    "maatstaf": 227.7,
-   "btw": 0.0
-  },
-  {
-   "rekening": null,
-   "naam": "?",
-   "aantal": 3,
-   "maatstaf": 193.52,
    "btw": 0.0
   },
   {
@@ -335,6 +335,32 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-08)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "rev-0580491a-20db-e316-02c0-0424463036bf-0580491a-20db-e316-0000-0424463036bf",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-24",
+   "betaald_op": "2026-12-24",
+   "leverancier": "PI CPS20261222 30% deposit SmartPaw",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "PI CPS20261222 30% deposit SmartPaw",
+   "rekening": null,
+   "rekening_naam": "?",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 11765.79,
+   "maatstaf": 11765.79,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550001",
+   "betaald_via_naam": "Revolut EUR",
+   "nakijken": true
   },
   {
    "id": "rev-057eae94-c1f4-e316-02c0-046a6efff127-057eae94-c1f4-e316-0000-046a6efff127",

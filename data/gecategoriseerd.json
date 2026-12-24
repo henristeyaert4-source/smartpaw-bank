@@ -1,5 +1,35 @@
 [
  {
+  "id": "rev-0580491a-20db-e316-02c0-0424463036bf-0580491a-20db-e316-0000-0424463036bf",
+  "bron": "Revolut",
+  "rekening": "EUR",
+  "datum": "2026-12-24",
+  "bedrag": -11765.79,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "PI CPS20261222 30% deposit SmartPaw",
+  "soort": "transfer",
+  "status": "completed",
+  "categorie": "Te bekijken",
+  "bedrag_eur": -11765.79
+ },
+ {
+  "id": "rev-058048fa-23da-e372-02c0-047d8b6144a0-058048fa-23da-e372-0000-047d8b6144a0",
+  "bron": "Revolut",
+  "rekening": "EUR",
+  "datum": "2026-12-24",
+  "bedrag": 14000.0,
+  "munt": "EUR",
+  "tegenpartij": "",
+  "tegenrekening": "",
+  "mededeling": "Producten",
+  "soort": "topup",
+  "status": "completed",
+  "categorie": "Te bekijken",
+  "bedrag_eur": 14000.0
+ },
+ {
   "id": "ponto-782edd9e-a6e1-487d-8824-cc2eba2c7b63",
   "bron": "KBC",
   "rekening": "SMARTPAW VOF",

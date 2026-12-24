@@ -232,7 +232,7 @@
   },
   {
    "maand": "2026-12",
-   "Te bekijken": -362.74,
+   "Te bekijken": 1871.47,
    "Omzet webshop (Shopify)": 17598.64,
    "Ads Meta": -800.59,
    "Verzending & retours (overig)": -109.16,
@@ -329,6 +329,20 @@
    "mededeling": "7CATS2026111102"
   },
   {
+   "datum": "2026-12-24",
+   "bron": "Revolut",
+   "bedrag": -11765.79,
+   "tegenpartij": "",
+   "mededeling": "PI CPS20261222 30% deposit SmartPaw"
+  },
+  {
+   "datum": "2026-12-24",
+   "bron": "Revolut",
+   "bedrag": 14000.0,
+   "tegenpartij": "",
+   "mededeling": "Producten"
+  },
+  {
    "datum": "2026-12-22",
    "bron": "KBC",
    "bedrag": 80.0,
@@ -378,5 +392,5 @@
    "mededeling": "ISABEL NV Domiciliëring SDD26319799-5640542547 2011033020261025 SCOR BBA 202630444654"
   }
  ],
- "bijgewerkt": "2026-12-24T04:56:18+00:00"
+ "bijgewerkt": "2026-12-24T10:12:00+00:00"
 }
