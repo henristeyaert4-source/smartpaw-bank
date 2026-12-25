@@ -5,19 +5,19 @@
  "telling": {
   "in Yuki": 53,
   "te boeken": 20,
-  "factuur ontbreekt": 9
+  "factuur ontbreekt": 11
  },
  "bedrag": {
   "in Yuki": 38095.86,
   "te boeken": 8781.1,
-  "factuur ontbreekt": 12353.88
+  "factuur ontbreekt": 25998.07
  },
  "per_rekening": [
   {
    "rekening": "604000",
    "naam": "Aankopen van handelsgoederen",
-   "aantal": 5,
-   "maatstaf": 15428.82,
+   "aantal": 6,
+   "maatstaf": 28273.01,
    "btw": 2022.08
   },
   {
@@ -30,8 +30,8 @@
   {
    "rekening": "616502",
    "naam": "RECLAME MET MERK",
-   "aantal": 10,
-   "maatstaf": 8544.19,
+   "aantal": 11,
+   "maatstaf": 9344.19,
    "btw": 0.0
   },
   {
@@ -335,6 +335,58 @@
    "betaald_via_naam": "nog te betalen (vervalt 2026-10-08)",
    "nakijken": false,
    "onbetaald": true
+  },
+  {
+   "id": "rev-05806155-c1e9-e3c5-02c0-04680e3b51cd-05806155-c1e9-e3c5-0000-04680e3b51cd",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-25",
+   "betaald_op": "2026-12-25",
+   "leverancier": "Facebook",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "Facebook",
+   "rekening": "616502",
+   "rekening_naam": "RECLAME MET MERK",
+   "rekening_bron": "volgens platformcategorie",
+   "btw_code": "?",
+   "btw_uitleg": "btw-behandeling nakijken",
+   "roosters": "?",
+   "incl": 800.0,
+   "maatstaf": 800.0,
+   "btw": 0.0,
+   "verlegde_btw": 0.0,
+   "betaald_via": "550001",
+   "betaald_via_naam": "Revolut EUR",
+   "nakijken": true
+  },
+  {
+   "id": "rev-05806255-44ed-e3f3-02c0-04a41f876643-05806255-44ed-e3f3-0000-04a41f876643",
+   "status": "factuur ontbreekt",
+   "yuki_id": null,
+   "factuurdatum": "2026-12-24",
+   "betaald_op": "2026-12-24",
+   "leverancier": "PI PET2026102601 balance SmartPaw",
+   "btw_nummer": "",
+   "factuurnummer": "",
+   "document": "",
+   "asset_id": null,
+   "omschrijving": "PI PET2026102601 balance SmartPaw",
+   "rekening": "604000",
+   "rekening_naam": "Aankopen van handelsgoederen",
+   "rekening_bron": "Yuki: fabriek = Aankopen van handelsgoederen",
+   "btw_code": "INVOER",
+   "btw_uitleg": "Yuki: invoer met verlegging (art. 41, invoeraangifte Widem)",
+   "roosters": "87 · 56 · 59 (op invoeraangifte)",
+   "incl": 12844.19,
+   "maatstaf": 12844.19,
+   "btw": 0.0,
+   "verlegde_btw": 2697.28,
+   "betaald_via": "550001",
+   "betaald_via_naam": "Revolut EUR",
+   "nakijken": false
   },
   {
    "id": "rev-0580491a-20db-e316-02c0-0424463036bf-0580491a-20db-e316-0000-0424463036bf",
@@ -2261,7 +2313,7 @@
    "nakijken": false
   }
  ],
- "yuki_opgehaald": "2026-12-24",
+ "yuki_opgehaald": "2026-12-25",
  "uitleg": "Elke aankoop met boekingsvoorstel. 'In Yuki' = Pro-count heeft ze al (enkel controle). 'Te boeken' = wij hebben het document, Yuki nog niet. Grootboekrekeningen volgen Pro-count's eigen boekingen; btw-codes zijn eigen codes tot Pro-count hun Yuki-codes bezorgt.",
- "bijgewerkt": "2026-12-24"
+ "bijgewerkt": "2026-12-25"
 }
