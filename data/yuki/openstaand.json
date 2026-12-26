@@ -1,6 +1,6 @@
 {
  "fouten": [],
- "opgehaald": "2026-12-25",
+ "opgehaald": "2026-12-26",
  "crediteuren": [
   {
    "id": "4d9b547c-7975-4294-9410-22fa5fec7d58",
@@ -434,17 +434,6 @@
    "betaalwijze": "Overschrijving"
   },
   {
-   "id": "2cb48375-6675-473f-be9d-b5855c386f50",
-   "datum": "2026-03-31",
-   "vervaldag": "",
-   "contact": "",
-   "omschrijving": "PayPal 01/01>31/03/26 - 30/01",
-   "referentie": "",
-   "open": -45.9,
-   "origineel": -45.9,
-   "betaalwijze": "Overschrijving"
-  },
-  {
    "id": "f9c46cf5-5e57-4f35-bac6-e8b3c6af9302",
    "datum": "2026-03-31",
    "vervaldag": "",
@@ -497,6 +486,17 @@
    "referentie": "",
    "open": -81.26,
    "origineel": -81.26,
+   "betaalwijze": "Overschrijving"
+  },
+  {
+   "id": "2cb48375-6675-473f-be9d-b5855c386f50",
+   "datum": "2026-03-31",
+   "vervaldag": "",
+   "contact": "",
+   "omschrijving": "PayPal 01/01>31/03/26 - 30/01",
+   "referentie": "",
+   "open": -45.9,
+   "origineel": -45.9,
    "betaalwijze": "Overschrijving"
   },
   {
@@ -1105,6 +1105,17 @@
    "betaalwijze": "Overschrijving"
   },
   {
+   "id": "aca136f8-a595-4437-b6a6-686eddee2509",
+   "datum": "2026-10-31",
+   "vervaldag": "2026-11-14",
+   "contact": "Carine Dubois",
+   "omschrijving": "Bestelling 2531",
+   "referentie": "2531",
+   "open": 67.15,
+   "origineel": 67.15,
+   "betaalwijze": "Overschrijving"
+  },
+  {
    "id": "fbb8dd1b-3aa3-437e-9ddb-a252c9c45798",
    "datum": "2026-10-31",
    "vervaldag": "2026-11-14",
@@ -1124,28 +1135,6 @@
    "referentie": "2540",
    "open": 116.98,
    "origineel": 116.98,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "aca136f8-a595-4437-b6a6-686eddee2509",
-   "datum": "2026-10-31",
-   "vervaldag": "2026-11-14",
-   "contact": "Carine Dubois",
-   "omschrijving": "Bestelling 2531",
-   "referentie": "2531",
-   "open": 67.15,
-   "origineel": 67.15,
-   "betaalwijze": "Overschrijving"
-  },
-  {
-   "id": "f5d972b3-aaed-4ff6-8204-2ea6c481c665",
-   "datum": "2026-12-03",
-   "vervaldag": "2027-01-02",
-   "contact": "De Snoeck, Lewis",
-   "omschrijving": "Factuur voor De Snoeck, Lewis",
-   "referentie": "SP260001",
-   "open": 765.39,
-   "origineel": 765.39,
    "betaalwijze": "Overschrijving"
   },
   {
