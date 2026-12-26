@@ -3,21 +3,28 @@
  "van": "2026-10-01",
  "tot": "2026-12-31",
  "telling": {
-  "in Yuki": 53,
-  "te boeken": 20,
-  "factuur ontbreekt": 11
+  "in Yuki": 54,
+  "te boeken": 21,
+  "factuur ontbreekt": 9
  },
  "bedrag": {
-  "in Yuki": 38095.86,
-  "te boeken": 8781.1,
-  "factuur ontbreekt": 25998.07
+  "in Yuki": 50940.05,
+  "te boeken": 9581.1,
+  "factuur ontbreekt": 12353.88
  },
  "per_rekening": [
   {
+   "rekening": "406000",
+   "naam": "Vooruitbetalingen",
+   "aantal": 5,
+   "maatstaf": 19722.28,
+   "btw": 0.0
+  },
+  {
    "rekening": "604000",
    "naam": "Aankopen van handelsgoederen",
-   "aantal": 6,
-   "maatstaf": 28273.01,
+   "aantal": 5,
+   "maatstaf": 15428.82,
    "btw": 2022.08
   },
   {
@@ -40,13 +47,6 @@
    "aantal": 4,
    "maatstaf": 7116.85,
    "btw": 1494.53
-  },
-  {
-   "rekening": "406000",
-   "naam": "Vooruitbetalingen",
-   "aantal": 4,
-   "maatstaf": 6878.09,
-   "btw": 0.0
   },
   {
    "rekening": "611080",
@@ -338,19 +338,19 @@
   },
   {
    "id": "rev-05806155-c1e9-e3c5-02c0-04680e3b51cd-05806155-c1e9-e3c5-0000-04680e3b51cd",
-   "status": "factuur ontbreekt",
+   "status": "te boeken",
    "yuki_id": null,
-   "factuurdatum": "2026-12-25",
+   "factuurdatum": "2026-12-24",
    "betaald_op": "2026-12-25",
-   "leverancier": "Facebook",
+   "leverancier": "Meta Platforms Ireland",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
+   "factuurnummer": "29890050954013611-30120321230986576",
+   "document": "Meta-kwitantie 29890050954013611-30120321230986576 (2026-12-24)",
    "asset_id": null,
    "omschrijving": "Facebook",
    "rekening": "616502",
    "rekening_naam": "RECLAME MET MERK",
-   "rekening_bron": "volgens platformcategorie",
+   "rekening_bron": "Yuki: Meta = RECLAME MET MERK",
    "btw_code": "?",
    "btw_uitleg": "btw-behandeling nakijken",
    "roosters": "?",
@@ -364,26 +364,26 @@
   },
   {
    "id": "rev-05806255-44ed-e3f3-02c0-04a41f876643-05806255-44ed-e3f3-0000-04a41f876643",
-   "status": "factuur ontbreekt",
-   "yuki_id": null,
+   "status": "in Yuki",
+   "yuki_id": "d2b5ec40-7fdf-49b6-823f-a741e411c92c",
    "factuurdatum": "2026-12-24",
    "betaald_op": "2026-12-24",
-   "leverancier": "PI PET2026102601 balance SmartPaw",
+   "leverancier": "Shenzhen Chongxin (Jess)",
    "btw_nummer": "",
-   "factuurnummer": "",
-   "document": "",
-   "asset_id": null,
-   "omschrijving": "PI PET2026102601 balance SmartPaw",
-   "rekening": "604000",
-   "rekening_naam": "Aankopen van handelsgoederen",
-   "rekening_bron": "Yuki: fabriek = Aankopen van handelsgoederen",
-   "btw_code": "INVOER",
-   "btw_uitleg": "Yuki: invoer met verlegging (art. 41, invoeraangifte Widem)",
-   "roosters": "87 · 56 · 59 (op invoeraangifte)",
+   "factuurnummer": "PET2026102601",
+   "document": "2026-10-27_ShenzhenChongxin_PI-PET2026102601.pdf",
+   "asset_id": "c67de2a67b38a9dfa0d075d132c2d654",
+   "omschrijving": "Saldo zeedeel via Revolut (mededeling 'PI PET2026102601 balance SmartPaw'). Totaal order $21.298; de proforma van 27/10 ",
+   "rekening": "406000",
+   "rekening_naam": "Vooruitbetalingen",
+   "rekening_bron": "voorschot op proforma: Vooruitbetalingen tot de factuur er is",
+   "btw_code": "GEEN",
+   "btw_uitleg": "Yuki: geen btw / vrijgesteld",
+   "roosters": "82",
    "incl": 12844.19,
    "maatstaf": 12844.19,
    "btw": 0.0,
-   "verlegde_btw": 2697.28,
+   "verlegde_btw": 0.0,
    "betaald_via": "550001",
    "betaald_via_naam": "Revolut EUR",
    "nakijken": false

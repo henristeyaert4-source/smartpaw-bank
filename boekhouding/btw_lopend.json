@@ -1,17 +1,17 @@
 {
  "kwartaal": "2026Q4",
  "van": "2026-10-01",
- "tot": "2026-12-23",
+ "tot": "2026-12-25",
  "vervaldag": "2027-01-20",
- "verschuldigd_verkopen": 8935.8,
- "waarvan_shopify": 8868.35,
+ "verschuldigd_verkopen": 9289.87,
+ "waarvan_shopify": 9222.42,
  "waarvan_bol": 67.45,
  "aftrekbaar": 2007.28,
  "aftrekbaar_betaald": 984.71,
  "aftrekbaar_open_facturen": 1022.57,
  "aftrekbaar_zonder_factuur": 0,
- "te_betalen_tot_nu": 6928.52,
- "prognose_einde_kwartaal": 7685.77,
+ "te_betalen_tot_nu": 7282.59,
+ "prognose_einde_kwartaal": 7862.02,
  "uitleg": "Btw die klanten betaalden min btw op Belgische aankopen. Buitenlandse diensten en invoer zijn verlegd (netto 0). Aftrek mag enkel met factuur.",
- "bijgewerkt": "2026-12-24"
+ "bijgewerkt": "2026-12-26"
 }

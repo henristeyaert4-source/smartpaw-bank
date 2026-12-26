@@ -673,9 +673,9 @@
   },
   {
    "maand": "2026-12",
-   "orders": 168,
-   "stuks": 612,
-   "omzet_shopify": 16189.75,
+   "orders": 184,
+   "stuks": 666,
+   "omzet_shopify": 17875.14,
    "omzet_bol": 45.37,
    "bol": {
     "bron": "raming uit bankuitbetalingen",
@@ -683,15 +683,15 @@
     "kostprijs_fulfilment": 20.42,
     "bijdrage": 24.95
    },
-   "korting": 20401.5,
+   "korting": 20532,
    "retours": 767.85,
-   "kostprijs": 5294.45,
-   "fulfilment": 1954.92,
+   "kostprijs": 5820.54,
+   "fulfilment": 2137.75,
    "fulfilment_bron": "raming: tarieven × 0.799 (gekalibreerd op de laatste Widem-facturen); opslag en admin bij de vaste kosten",
    "fulfilment_widem": null,
-   "betaalkosten": 493.24,
-   "brutomarge": 8492.51,
-   "ads_meta": 3683.59,
+   "betaalkosten": 544.25,
+   "brutomarge": 9417.98,
+   "ads_meta": 3987.81,
    "ads_google": 0,
    "vaste_kosten": 4185.31,
    "vaste_detail": {
@@ -706,8 +706,8 @@
     "Verzending & retours (overig)": 90.21,
     "Widem opslag + admin (raming, tot de factuur er is)": 210.0
    },
-   "resultaat": 623.61,
-   "roas": 5.36,
+   "resultaat": 1244.86,
+   "roas": 5.46,
    "trueprofit": null,
    "verschil_tp": null
   }
@@ -715,16 +715,16 @@
  "lijnen": [
   {
    "lijn": "FurVac",
-   "stuks": 1884,
-   "omzet": 85791.13,
-   "kostprijs": 29106.34,
-   "fulfilment": 9011.52,
-   "betaalkosten": 3410.47,
-   "marge_voor_ads": 44262.8,
-   "ads": 43811.78,
-   "na_ads": 451.02,
-   "roas_nodig": 2.35,
-   "roas": 2.37
+   "stuks": 1921,
+   "omzet": 87312.24,
+   "kostprijs": 29571.38,
+   "fulfilment": 9153.31,
+   "betaalkosten": 3460.48,
+   "marge_voor_ads": 45127.07,
+   "ads": 44116.0,
+   "na_ads": 1011.07,
+   "roas_nodig": 2.34,
+   "roas": 2.39
   },
   {
    "lijn": "Fonteinen",
@@ -732,36 +732,36 @@
    "omzet": 30822.39,
    "kostprijs": 10936.68,
    "fulfilment": 6687.78,
-   "betaalkosten": 1108.66,
-   "marge_voor_ads": 12089.27,
-   "ads": 13151.57,
-   "na_ads": -1062.3,
-   "roas_nodig": 3.08,
+   "betaalkosten": 1109.49,
+   "marge_voor_ads": 12088.44,
+   "ads": 13150.38,
+   "na_ads": -1061.94,
+   "roas_nodig": 3.09,
    "roas": 2.84
   },
   {
    "lijn": "Voerbakken",
-   "stuks": 413,
-   "omzet": 11518.84,
-   "kostprijs": 6410.17,
-   "fulfilment": 2929.72,
-   "betaalkosten": 574.39,
-   "marge_voor_ads": 1604.57,
-   "ads": 4418.33,
-   "na_ads": -2813.76,
-   "roas_nodig": 8.69,
-   "roas": 3.15
+   "stuks": 417,
+   "omzet": 11678.34,
+   "kostprijs": 6471.22,
+   "fulfilment": 2957.98,
+   "betaalkosten": 574.55,
+   "marge_voor_ads": 1674.59,
+   "ads": 4419.53,
+   "na_ads": -2744.93,
+   "roas_nodig": 8.44,
+   "roas": 3.2
   },
   {
    "lijn": "Overig",
-   "stuks": 251,
+   "stuks": 264,
    "omzet": 31.07,
    "kostprijs": 412.0,
-   "fulfilment": 246.68,
+   "fulfilment": 259.45,
    "betaalkosten": 2.02,
-   "marge_voor_ads": -629.63,
+   "marge_voor_ads": -642.41,
    "ads": 4.34,
-   "na_ads": -633.97,
+   "na_ads": -646.74,
    "roas_nodig": null,
    "roas": 8.67
   }
@@ -769,17 +769,17 @@
  "producten": [
   {
    "sku": "Furvac",
-   "stuks": 482,
-   "omzet": 56013.84,
-   "kostprijs": 20669.8,
-   "marge_voor_fulfilment": 35344.04
+   "stuks": 490,
+   "omzet": 57009.88,
+   "kostprijs": 20996.2,
+   "marge_voor_fulfilment": 36013.68
   },
   {
    "sku": "BaseUnit",
-   "stuks": 271,
-   "omzet": 15028.63,
-   "kostprijs": 4739.52,
-   "marge_voor_fulfilment": 10289.11
+   "stuks": 276,
+   "omzet": 15313.03,
+   "kostprijs": 4836.52,
+   "marge_voor_fulfilment": 10476.51
   },
   {
    "sku": "TK-WF119L",
@@ -790,7 +790,7 @@
   },
   {
    "sku": "(oud, zonder SKU)",
-   "stuks": 219,
+   "stuks": 220,
    "omzet": 5469.6,
    "kostprijs": 3173.42,
    "marge_voor_fulfilment": 2296.18
@@ -811,17 +811,17 @@
   },
   {
    "sku": "Needle Comb",
-   "stuks": 270,
-   "omzet": 3331.85,
-   "kostprijs": 592.85,
-   "marge_voor_fulfilment": 2739.0
+   "stuks": 275,
+   "omzet": 3395.81,
+   "kostprijs": 604.6,
+   "marge_voor_fulfilment": 2791.21
   },
   {
    "sku": "Deshedding Brush",
-   "stuks": 239,
-   "omzet": 2999.18,
-   "kostprijs": 498.73,
-   "marge_voor_fulfilment": 2500.45
+   "stuks": 245,
+   "omzet": 3078.02,
+   "kostprijs": 512.11,
+   "marge_voor_fulfilment": 2565.91
   },
   {
    "sku": "Furvac-PRE",
@@ -881,10 +881,10 @@
   },
   {
    "sku": "Massage Comb",
-   "stuks": 147,
-   "omzet": 1349.91,
-   "kostprijs": 127.75,
-   "marge_voor_fulfilment": 1222.16
+   "stuks": 151,
+   "omzet": 1388.8,
+   "kostprijs": 131.47,
+   "marge_voor_fulfilment": 1257.33
   },
   {
    "sku": "FF015",
@@ -895,10 +895,10 @@
   },
   {
    "sku": "Anti-static Brush",
-   "stuks": 113,
-   "omzet": 1260.01,
-   "kostprijs": 234.55,
-   "marge_voor_fulfilment": 1025.46
+   "stuks": 114,
+   "omzet": 1272.26,
+   "kostprijs": 236.78,
+   "marge_voor_fulfilment": 1035.48
   },
   {
    "sku": "FF015-PRE",
@@ -916,10 +916,10 @@
   },
   {
    "sku": "Hepa-filter",
-   "stuks": 175,
-   "omzet": 968.18,
-   "kostprijs": 231.0,
-   "marge_voor_fulfilment": 737.18
+   "stuks": 183,
+   "omzet": 1014.91,
+   "kostprijs": 241.56,
+   "marge_voor_fulfilment": 773.35
   },
   {
    "sku": "FF007-PRE",
@@ -937,10 +937,17 @@
   },
   {
    "sku": "DESBAG",
-   "stuks": 99,
-   "omzet": 737.41,
-   "kostprijs": 232.65,
-   "marge_voor_fulfilment": 504.76
+   "stuks": 100,
+   "omzet": 746.5,
+   "kostprijs": 235.0,
+   "marge_voor_fulfilment": 511.5
+  },
+  {
+   "sku": "PF09 white",
+   "stuks": 9,
+   "omzet": 433.97,
+   "kostprijs": 298.44,
+   "marge_voor_fulfilment": 135.53
   },
   {
    "sku": "PF07 black L",
@@ -948,13 +955,6 @@
    "omzet": 380.97,
    "kostprijs": 204.32,
    "marge_voor_fulfilment": 176.65
-  },
-  {
-   "sku": "PF09 white",
-   "stuks": 8,
-   "omzet": 351.33,
-   "kostprijs": 265.28,
-   "marge_voor_fulfilment": 86.05
   },
   {
    "sku": "Care-bundel-PRE",
@@ -985,6 +985,13 @@
    "marge_voor_fulfilment": 130.59
   },
   {
+   "sku": "PF07 white",
+   "stuks": 2,
+   "omzet": 131.41,
+   "kostprijs": 51.08,
+   "marge_voor_fulfilment": 80.33
+  },
+  {
    "sku": "FF-WF117B",
    "stuks": 19,
    "omzet": 125.61,
@@ -1004,13 +1011,6 @@
    "omzet": 83.9,
    "kostprijs": 38.28,
    "marge_voor_fulfilment": 45.62
-  },
-  {
-   "sku": "PF07 white",
-   "stuks": 1,
-   "omzet": 63.64,
-   "kostprijs": 25.54,
-   "marge_voor_fulfilment": 38.1
   },
   {
    "sku": "Deshedding Brush-PRE",
@@ -1056,7 +1056,7 @@
   },
   {
    "sku": "FANTAIL-BOT",
-   "stuks": 120,
+   "stuks": 133,
    "omzet": 0.0,
    "kostprijs": 0.0,
    "marge_voor_fulfilment": 0.0
